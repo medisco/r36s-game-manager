@@ -6,6 +6,12 @@ delete ROMs, and see what the gamelist claims versus what is actually on the car
 
 Built with Electron, React, TypeScript and Vite.
 
+![R36S Game Manager showing the Nintendo DS library with the console preview pane open](screenshot.png)
+
+Above: the console preview for a Nintendo DS game, alongside the library list. Green
+dots mark entries whose box art resolves to a real file; red strikethrough marks
+entries whose ROM is listed in `gamelist.xml` but missing from the card.
+
 ## Quick start
 
 ```bash

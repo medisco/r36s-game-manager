@@ -1,0 +1,90 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  # A newer push to the same ref supersedes an in-flight run.
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      # Report every platform's result, rather than cancelling siblings on
+      # the first failure — path handling is the most OS-sensitive part of
+      # this codebase, so a Windows-only failure is worth seeing in full.
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Fixtures are byte-exact copies of real gamelists; psx.xml uses CRLF
+          # and must not be normalised by the checkout.
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+
+      - name: Verify fixtures survived checkout
+        # The round-trip guarantee is meaningless if git normalised the fixtures on
+        # the way in. psx.xml is the canary: a UTF-8 BOM and CRLF throughout, unlike
+        # the other 23. Done in Node so the check behaves identically on all three
+        # runners, rather than depending on each one's grep and od.
+        run: |
+          node -e "
+            const fs = require('node:fs');
+            const file = 'test/fixtures/gamelists/psx.xml';
+            const b = fs.readFileSync(file);
+            const fail = (m) => { console.error('FAIL: ' + m); process.exit(1); };
+            if (b[0] !== 0xef || b[1] !== 0xbb || b[2] !== 0xbf) fail('psx.xml lost its UTF-8 BOM');
+            let crlf = 0, bare = 0;
+            for (let i = 0; i < b.length; i++) {
+              if (b[i] === 0x0a) (i > 0 && b[i - 1] === 0x0d) ? crlf++ : bare++;
+            }
+            if (crlf === 0) fail('psx.xml lost its CRLF line endings');
+            if (bare !== 0) fail('psx.xml gained ' + bare + ' bare LF endings');
+            console.log('psx.xml intact: BOM present, ' + crlf + ' CRLF, 0 bare LF');
+            const count = fs.readdirSync('test/fixtures/gamelists').filter(f => f.endsWith('.xml')).length;
+            if (count !== 24) fail('expected 24 fixtures, found ' + count);
+            console.log(count + ' fixtures present');
+          "
+
+      - name: Install dependencies
+        # The Electron binary is a ~100 MB download used only to launch the app.
+        # Nothing in typecheck, test, or bundle needs it.
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: 1
+        run: npm ci --no-fund --no-audit
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        # Card integration tests skip automatically when no card is attached,
+        # which is always the case on a runner.
+        run: npm test
+
+      - name: Build bundles
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: 1
+        run: npx electron-vite build
+
+      - name: Confirm bundles were emitted
+        shell: bash
+        run: |
+          for f in out/main/index.js out/preload/index.js out/renderer/index.html; do
+            if [ ! -s "$f" ]; then echo "missing or empty: $f"; exit 1; fi
+            echo "ok: $f"
+          done

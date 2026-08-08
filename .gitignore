@@ -2,7 +2,6 @@ node_modules/
 out/
 dist/
 release/
-app-window.png
 .vite/
 *.log
 npm-debug.log*
