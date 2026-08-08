@@ -31,15 +31,23 @@ function parseFixture(system: string) {
   return { buffer, doc: parseGamelist(text, hasBom, system, `${system}/gamelist.xml`) }
 }
 
-/** Game counts measured directly from the card with an independent regex scan. */
+/**
+ * Game counts measured from the fixtures by counting `</game>` closing tags — a check
+ * independent of the parser's own tag scanning.
+ *
+ * Counting `<game>` instead would undercount badly: `megadrive` writes 99 bare
+ * `<game>` opens and 796 of the form `<game id="394" source="ScreenScraper.fr">`,
+ * and `n64` splits 212/114 the same way. Those attributes are part of the entry and
+ * are preserved on save.
+ */
 const EXPECTED_GAME_COUNTS: Record<string, number> = {
   mame: 1888,
   gba: 1886,
   gb: 3675,
   gbc: 2099,
-  megadrive: 99,
+  megadrive: 895,
   famicom: 1637,
-  n64: 212,
+  n64: 326,
   pcengine: 359,
   gamegear: 263,
   snes: 1332,
@@ -196,7 +204,7 @@ describe('hostile real-world cases', () => {
   })
 
   it('keeps the psx BOM and its standalone declaration', () => {
-    const { buffer, doc } = parseFixture('psx')
+    const { doc } = parseFixture('psx')
     expect(doc.hasBom).toBe(true)
 
     doc.entries[0] = editEntry(doc.entries[0]!, { name: 'RENAMED' }, doc.fingerprint, 'psx')
@@ -231,6 +239,27 @@ describe('hostile real-world cases', () => {
     const before = (original.match(/<scrap /g) ?? []).length
     const after = (updated.match(/<scrap /g) ?? []).length
     expect(after).toBe(before)
+  })
+
+  it('keeps scraper attributes on the <game> element itself across an edit', () => {
+    const { buffer, doc } = parseFixture('megadrive')
+    const original = buffer.toString('utf8')
+
+    // megadrive mixes bare <game> with <game id="394" source="ScreenScraper.fr">.
+    const attributed = doc.entries.filter((e) => e.raw.startsWith('<game '))
+    expect(attributed.length).toBeGreaterThan(700)
+
+    const target = attributed[0]!
+    const index = doc.entries.indexOf(target)
+    doc.entries[index] = editEntry(target, { genre: 'Platform' }, doc.fingerprint, 'megadrive')
+
+    const updated = serializeGamelist(doc)
+    const before = (original.match(/<game id="/g) ?? []).length
+    const after = (updated.match(/<game id="/g) ?? []).length
+    expect(after).toBe(before)
+
+    // The edited entry keeps its own attributes.
+    expect(doc.entries[index]!.raw).toMatch(/^<game id="\d+" source="/)
   })
 
   it('handles ROM paths inside folder groups', () => {
