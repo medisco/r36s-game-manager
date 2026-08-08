@@ -165,11 +165,28 @@ export function appendEntry(doc: GamelistDocument, entry: DocEntry): void {
   const fp = doc.fingerprint
 
   if (doc.entries.length === 0) {
-    // No sibling to copy spacing from; derive it from the fingerprint.
-    const tail = doc.gaps[0] ?? ''
-    doc.gaps[0] = tail
+    // With no entries, gaps[0] is the whole file — including `</gameList>`. The entry
+    // has to be spliced in *before* that closing tag, or it lands outside the root and
+    // the console sees an empty system.
+    const text = doc.gaps[0] ?? ''
+    const close = text.toLowerCase().lastIndexOf('</gamelist')
+
+    if (close === -1) {
+      // No root element to insert into; nothing sensible to do but append.
+      doc.entries.push(entry)
+      doc.gaps.push('')
+      return
+    }
+
+    // Cut at the start of the closing tag's own line so its indentation is preserved.
+    let cut = close
+    while (cut > 0 && (text[cut - 1] === ' ' || text[cut - 1] === '\t')) cut--
+
+    let prologue = text.slice(0, cut)
+    if (!prologue.endsWith('\n')) prologue += fp.eol
+
+    doc.gaps = [prologue + fp.entryIndent, fp.eol + text.slice(cut)]
     doc.entries.push(entry)
-    doc.gaps.push(`${fp.eol}`)
     return
   }
 
@@ -182,13 +199,35 @@ export function appendEntry(doc: GamelistDocument, entry: DocEntry): void {
   doc.gaps.push(lastGap)
 }
 
-/** Remove an entry by id, collapsing its surrounding gaps into one. */
+/**
+ * Remove an entry by id, collapsing its surrounding gaps into one.
+ *
+ * Entry `i` sits between `gaps[i]` and `gaps[i+1]`, and exactly one of those must go.
+ * Which one is not arbitrary: `gaps[0]` carries the XML declaration and the
+ * `<gameList>` open tag, and the final gap carries `</gameList>`. Dropping the wrong
+ * one produces a file the console cannot parse.
+ */
 export function removeEntry(doc: GamelistDocument, entryId: string): boolean {
   const index = doc.entries.findIndex((e) => e.id === entryId)
   if (index === -1) return false
 
+  const isFirst = index === 0
+  const isLast = index === doc.entries.length - 1
+
   doc.entries.splice(index, 1)
-  // Entry i sat between gaps[i] and gaps[i+1]; keep the leading one.
-  doc.gaps.splice(index + 1, 1)
+
+  if (isFirst && isLast) {
+    // The only entry: both the prologue and the epilogue have to survive.
+    const prologue = doc.gaps[0] ?? ''
+    const epilogue = doc.gaps[1] ?? ''
+    doc.gaps = [prologue.replace(/[ \t]+$/, '') + epilogue]
+  } else if (isLast) {
+    // Drop the separator that preceded it; the epilogue holds </gameList>.
+    doc.gaps.splice(index, 1)
+  } else {
+    // Drop the separator that followed it; the gap before may be the prologue.
+    doc.gaps.splice(index + 1, 1)
+  }
+
   return true
 }
