@@ -113,8 +113,12 @@ export interface SystemInfo {
   absPath: string
   hasGamelist: boolean
   gameCount: number
-  /** Entries whose `<image>` resolves to a file that exists. */
-  withArtCount: number
+  /**
+   * Entries whose `<image>` resolves to a file that exists.
+   * Undefined until the system is opened — verifying art means stat-ing every
+   * referenced file, which is far too slow to do for all ~110 systems up front.
+   */
+  withArtCount?: number
 }
 
 export interface CardInfo {

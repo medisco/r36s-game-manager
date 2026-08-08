@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-ink-900 text-slate-200 antialiased;
+    overflow: hidden;
+  }
+
+  /* Scrollbars that read as part of the shell rather than the OS. */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-ink-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ink-500 rounded;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-400;
+  }
+}
+
+@layer components {
+  .field-label {
+    @apply block text-xs font-medium uppercase tracking-wide text-slate-500 mb-1;
+  }
+
+  .field-input {
+    @apply w-full rounded border border-ink-500 bg-ink-800 px-2 py-1.5 text-sm text-slate-200
+           outline-none focus:border-accent focus:ring-1 focus:ring-accent disabled:opacity-50;
+  }
+
+  .btn {
+    @apply rounded px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-40
+           disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent-muted text-white hover:bg-accent;
+  }
+
+  .btn-ghost {
+    @apply btn border border-ink-500 text-slate-300 hover:bg-ink-700;
+  }
+
+  .btn-danger {
+    @apply btn border border-red-900 text-red-300 hover:bg-red-950;
+  }
+}
