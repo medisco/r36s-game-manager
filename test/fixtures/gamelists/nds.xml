@@ -1,0 +1,352 @@
+<?xml version="1.0"?>
+<gameList>
+	<provider>
+		<system>nds</system>
+		<software>ARRM</software>
+		<web>http://jujuvincebros.fr/wiki/arrm/doku.php</web>
+	</provider>
+	<game>
+		<path>./Grand Theft Auto - Chinatown Wars.zip</path>
+		<name>GRAND THEFT AUTO - CHINATOWN WARS</name>
+		<sortname>02 =-  GRAND THEFT AUTO - CHINATOWN WARS</sortname>
+		<desc>Grand Theft Auto: Chinatown Wars is an entirely original entry into the critically acclaimed Grand Theft Auto series, and brings a new level of interactivity to its sprawling open environments. With the use of the DS touch screen, players navigate their way through the streets as they uncover the truth behind an epic tale of crime and corruption within the Triad crime syndicate, delivering the unprecedented amount of depth that has become a true trademark of the franchise.</desc>
+		<rating>0.8</rating>
+		<releasedate>20090317T000000</releasedate>
+		<developer>Rockstar Leeds</developer>
+		<publisher>Rockstar Games</publisher>
+		<genre>Luta</genre>
+		<players>1</players>
+		<image>./downloaded_images/Grand Theft Auto - Chinatown Wars.png</image>
+		<mix>./downloaded_images/Grand Theft Auto - Chinatown Wars.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>68a507e2b2e4765bbad368e54cfe33d7</md5>
+		<hash>DAC9EE13</hash>
+	</game>
+	<game>
+		<path>./LEGO Batman 2 - DC Super Heroes.zip</path>
+		<name>LEGO BATMAN 2 - DC SUPER HEROES</name>
+		<sortname>03 =-  LEGO BATMAN 2 - DC SUPER HEROES</sortname>
+		<desc>Lego Batman 2 : DC Super Heroes est un jeu mêlant action, aventure et exploration disponible sur DS. Incarnez Batman et Robin au cours de missions permettant d'arrêter les machinations du Joker et de Lex Luthor, et débloquez des personnages de la ligue des justiciers ainsi que des super-vilains pour rejouer en mode Libre !</desc>
+		<rating>0.6</rating>
+		<releasedate>20120621T000000</releasedate>
+		<developer>Travellers Tales</developer>
+		<publisher>Warner Brothers</publisher>
+		<genre>Ação / Aventura-Ação</genre>
+		<players />
+		<image>./downloaded_images/LEGO Batman 2 - DC Super Heroes.png</image>
+		<mix>./downloaded_images/LEGO Batman 2 - DC Super Heroes.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>91dc93eb181921b4b5eda6f7ef85a567</md5>
+		<hash>4410F271</hash>
+	</game>
+	<game>
+		<path>./LEGO Harry Potter.zip</path>
+		<name>LEGO HARRY POTTER - YEARS 1-4</name>
+		<sortname>04 =-  LEGO HARRY POTTER - YEARS 1-4</sortname>
+		<desc>Lego Harry Potter : Years 1-4 sur DS est un jeu d'action/aventure qui vous propose de revivre les aventures du jeune sorcier Harry Potter. Magies, potions et sortilèges sont omniprésents dans ce soft dont l'histoire recouvre les quatre premiers volets de la saga à succès.</desc>
+		<rating>0.8</rating>
+		<releasedate>20100624T000000</releasedate>
+		<developer>Warner Brothers</developer>
+		<publisher>TT Games</publisher>
+		<genre>Aventura</genre>
+		<players />
+		<image>./downloaded_images/LEGO Harry Potter.png</image>
+		<mix>./downloaded_images/LEGO Harry Potter.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>3a62eda042014d16c7aa16564f8d1f74</md5>
+		<hash>4591A35A</hash>
+	</game>
+	<game>
+		<path>./Mario &amp; Luigi - Partners in Time.zip</path>
+		<name>MARIO &amp; LUIGI - PARTNERS IN TIME</name>
+		<sortname>06 =-  MARIO &amp; LUIGI - PARTNERS IN TIME</sortname>
+		<desc>The famous Mario Brothers return in this sequel to the humorous Superstar Saga. In this adventure, Princess Peach takes a trip in a time machine, but when it returns, there's only a monster inside! The heroic brothers travel back in time only to discover that evil alien life forms known as the Shroobs have taken over the Mushroom Kingdom, and no-one is safe! They soon meet up with their younger selves, and set out to stop the alien menace, not to mention rescue the Princess!</desc>
+		<rating>0.9</rating>
+		<releasedate>20051128T000000</releasedate>
+		<developer>Alpha Dream</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Esporte-Jogos de RPG</genre>
+		<players>1</players>
+		<image>./downloaded_images/Mario &amp; Luigi - Partners in Time.png</image>
+		<mix>./downloaded_images/Mario &amp; Luigi - Partners in Time.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>1ad164aa7fd13bdf00f79ecbe5f3836b</md5>
+		<hash>885E88AF</hash>
+	</game>
+	<game>
+		<path>./Need for Speed - Underground 2.zip</path>
+		<name>NEED FOR SPEED - UNDERGROUND 2</name>
+		<sortname>08 =-  NEED FOR SPEED - UNDERGROUND 2</sortname>
+		<desc>This installment in the Need for Speed series, Underground 2 is a racing game based on illicit, night time races, with the player gaining street credit, cash and access to unique tuner parts by schooling the competition.  Taking place in a massive, open city, NFS Underground 2 allows players to explore the city at will, engaging random challengers and moving into the coveted Underground Racing League. Once in the Underground Racing League, the player advances first by race wins, then with building up their tuner car and taking on tougher opponents. The objective is to win all Underground Racing League engagements and trick out your car to the max.  The PC version is the only version that allows the user to save magazine screen shots of your tricked out car to disk.</desc>
+		<rating>0.4</rating>
+		<releasedate>20050510T000000</releasedate>
+		<developer>Electronic Arts</developer>
+		<publisher>Electronic Arts</publisher>
+		<genre>Corrida, Pilotagem</genre>
+		<players>4</players>
+		<image>./downloaded_images/Need for Speed - Underground 2.png</image>
+		<mix>./downloaded_images/Need for Speed - Underground 2.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>274ba58e4d52f01981d46f5a9b61a747</md5>
+		<hash>C37AB273</hash>
+	</game>
+	<game>
+		<path>./Pokemon - Black Version.zip</path>
+		<name>POKÉMON: BLACK VERSION</name>
+		<sortname>10 =-  POKÉMON: BLACK VERSION</sortname>
+		<desc>Pokémon Black Version and Pokémon White Version feature new Pokémon that players can catch, train and battle as they progress through the game, and some Pokémon can only be caught in one version of the game. For example, the Legendary Pokémon Reshiram can only be caught in Pokémon Black Version, while the Legendary Pokémon Zekrom can only be caught in Pokémon White Version. Additionally, the two games feature different areas for the first time in the series, with the game world of Pokémon Black Version featuring a unique metropolitan area called Black City, and a lush, green area named White Forest only found in Pokémon White Version. Pokémon Black Version and Pokémon White Version also mark the first time in a Pokémon video game that the seasons will change in the game world. Certain Pokémon appear more frequently during different seasons, and players can only access some areas during a specific season.</desc>
+		<rating>0.8</rating>
+		<releasedate>20110306T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Aventura-Jogos de RPG</genre>
+		<players>1</players>
+		<image>./downloaded_images/Pokemon - Black Version.png</image>
+		<mix>./downloaded_images/Pokemon - Black Version.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>ee1b6bd0f149dbe8a8669a65b701ea55</md5>
+		<hash>1783390</hash>
+	</game>
+	<game>
+		<path>./Pokemon Diamond.zip</path>
+		<name>POKEMON - DIAMOND VERSION</name>
+		<sortname>11 =-  POKEMON - DIAMOND VERSION</sortname>
+		<desc>Pokémon Diamond Version introduce Trainers to a different land and many Pokémon to catch! Explore the lakes, forests, and mountains of the Sinnoh region, seeking out Pokémon such as the Bug-type Kricketot or the hard-headed Rock- and Steel-type Shieldon. And if you're lucky, you might bump into Legendary Pokémon Palkia or Dialga! There are more than 490 Pokémon in Pokémon Diamond and Pokémon Pearl. But be on the lookout for Team Galactic, a dastardly group that is trying to kidnap Pokémon.</desc>
+		<rating>0.8</rating>
+		<releasedate>20070422T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Jogos de RPG</genre>
+		<players>1-8</players>
+		<image>./downloaded_images/Pokemon Diamond.png</image>
+		<mix>./downloaded_images/Pokemon Diamond.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>b0797572cdaa48e455bdc2ce5abfae80</md5>
+		<hash>84427823</hash>
+	</game>
+	<game>
+		<path>./Spider-Man 2.zip</path>
+		<name>SPIDER-MAN 2</name>
+		<sortname>13 =-  SPIDER-MAN 2</sortname>
+		<desc>A pseudo 3D (game is played on a 2D plane, but the stages will rotate around Spider-Man at certain points) beat-em-up/adventure game. Vicarious Visions' first title on the Nintendo DS, the game puts the player into the role of Peter Parker (AKA Spider-Man) playing through various missions with varying objectives and pitting him against the likes of Mysterio, The Vulture, and the main villain, Doctor Octavius. The missions themselves vary from missions requiring you to find all hostages to bomb defusal missions and fast paced boss battles.</desc>
+		<rating>0.6</rating>
+		<releasedate>20050324T000000</releasedate>
+		<developer>Activision</developer>
+		<publisher>Vicarious Visions</publisher>
+		<genre>Ação</genre>
+		<players>1</players>
+		<image>./downloaded_images/Spider-Man 2.png</image>
+		<mix>./downloaded_images/Spider-Man 2.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>919ee3efd1da4a30459c59d61a05bc20</md5>
+		<hash>3B275B19</hash>
+	</game>
+	<game>
+		<path>./Star Wars Episode III - Revenge of the Sith.zip</path>
+		<name>STAR WARS EPISODE III: REVENGE OF THE SITH</name>
+		<sortname>14 =-  STAR WARS EPISODE III: REVENGE OF THE SITH</sortname>
+		<desc>Star Wars Episode III : La Revanche des Sith sur DS vous entraîne au coeur de la trame obscure du film, aux côtés d'Obi-wan Kenobi ou d'Anakin Skywalker. Force et sabres lasers seront de mise, face à des hordes d'ennemis prêts à en découdre. Votre personnage évolue grâce à des points d'expérience octroyés à la fin de chaque niveau.</desc>
+		<rating>0.7</rating>
+		<releasedate>20050506T000000</releasedate>
+		<developer>Ubisoft</developer>
+		<publisher>Ubisoft</publisher>
+		<genre />
+		<players>1</players>
+		<image>./downloaded_images/Star Wars Episode III - Revenge of the Sith.png</image>
+		<mix>./downloaded_images/Star Wars Episode III - Revenge of the Sith.png</mix>
+		<playcount>0</playcount>
+		<lastplayed />
+		<md5>848146231dda9bfc32c62585b666cdd2</md5>
+		<hash>905F8907</hash>
+	</game>
+	<game>
+		<path>./New Super Mario Bros.nds.zip</path>
+		<name>New Super Mario Bros.nds</name>
+		<playcount>1</playcount>
+		<lastplayed>20200319T183725</lastplayed>
+		<gametime>146</gametime>
+	</game>
+	<game>
+		<path>./Assassin's Creed - Altair's Chronicles.zip</path>
+		<name>ASSASSIN'S CREED - ALTAIR'S CHRONICLES</name>
+		<desc>Set in 1190, AltaÃ¯r's Chronicles is conceived as a prequel to the versions for the PS3 and Xbox 360. This time, we learn how AltaÃ¯r becomes an assassin while looking for an artifact through different cities. It is said that this artifact, known as "the</desc>
+		<image>./downloaded_images/Assassin's Creed - Altair's Chronicles.png</image>
+		<rating>0.5</rating>
+		<releasedate>20080205T000000</releasedate>
+		<developer>Gameloft</developer>
+		<publisher>Ubisoft</publisher>
+		<genre>Esporte</genre>
+		<playcount>1</playcount>
+		<lastplayed>20200319T184618</lastplayed>
+		<md5>4cfd7af37dfb210270643cdffca337bd</md5>
+		<gametime>143</gametime>
+	</game>
+	<game>
+		<path>./Super Mario 64 DS.zip</path>
+		<name>SUPER MARIO 64 DS</name>
+		<desc>Mario, Luigi, and Wario have all gone to the Mushroom Palace for some of Princess Peach's famous home made cake. However, when they don't return its up to the heroic dino Yoshi to find out what's wrong.  In this portable remake of the original Super Mario 64 You' are able to play as different characters from the Mario franchise. Wario, Yoshi, Luigi, and of course Mario. Each character has different abilities to be made use of during the games expanded quest.   The game now features 150 Stars to collect up from the previous 120, new stages with new bosses, changes to old stages and bosses, and a multiplayer in which player compete to get the most stars.  The game also includes over two dozen mini games that make use of both screens and the touch pad.  The DS touch screen can be used to mimic analog control.</desc>
+		<image>./downloaded_images/Super Mario 64 DS.png</image>
+		<rating>0.7</rating>
+		<releasedate>20041120T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Quebra-cabeças-Ação</genre>
+		<playcount>3</playcount>
+		<lastplayed>20200319T202713</lastplayed>
+		<md5>305cd464e92f51e2537dd20743a27aa2</md5>
+		<gametime>183</gametime>
+	</game>
+	<game>
+		<path>./LEGO Star Wars III - The Clone Wars.zip</path>
+		<name>LEGO STAR WARS III : THE CLONE WARS</name>
+		<desc>Lego Star Wars III sur Nintendo DS est un jeu d'action plates-formes dans lequel vous allez pouvoir incarner la plupart des personnages de la série animée The Clone Wars. En utilisant vos pouvoirs de Jedi, votre sabre laser ou vos blasters, vous devrez vous frayer un chemin afin d'éradiquer le mal de la galaxie.</desc>
+		<image>./downloaded_images/LEGO Star Wars III - The Clone Wars.png</image>
+		<rating>0.7</rating>
+		<releasedate>20110322T000000</releasedate>
+		<developer>Activision</developer>
+		<publisher>Travellers Tales</publisher>
+		<genre>Plataforma</genre>
+		<players />
+		<playcount>1</playcount>
+		<lastplayed>20150101T080205</lastplayed>
+		<md5>101610143484bf9eac5a2ca00239a553</md5>
+		<gametime>13</gametime>
+	</game>
+	<game>
+		<path>./New Super Mario Bros.zip</path>
+		<name>NEW SUPER MARIO BROS</name>
+		<desc>In an all new 2D side-scrolling adventure, Mario and Luigi return after nearly fifteen years. The first traditional Mario Bros. game since Super Mario World.    The character models are rendered in real time 3D, allowing for a far greater number of moves ever before seen in a Mario Bros. title. Also as the game is on DS, the touch screen allows players to store an additional power-up and view the distance still to go in a level.</desc>
+		<image>./downloaded_images/New Super Mario Bros.png</image>
+		<rating>0.8</rating>
+		<releasedate>20060515T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Quebra-cabeças-Ação</genre>
+		<players>2-4</players>
+		<playcount>10</playcount>
+		<lastplayed>20190411T195939</lastplayed>
+	</game>
+	<game>
+		<path>./Mario Kart DS.zip</path>
+		<name>MARIO KART DS</name>
+		<desc>Mario Kart DS is the continuation of the long running racing game series that began on the Super Nintendo. It features 16 new tracks as well as 16 tracks from the previous 4 games, with each set split up into the Nitro and Retro Grand Prix respectively. Eight racers are initially available, each with two go-karts to choose from. A number of characters and additional karts are also available to unlock. New items have been added to the arsenal, including a Blooper squid that squirts ink onto the screens of other players and a Bullet Bill power up that transforms the player into a giant, fast-travelling bullet on autopilot.</desc>
+		<image>./downloaded_images/Mario Kart DS.png</image>
+		<rating>0.8</rating>
+		<releasedate>20051114T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Corrida, Pilotagem</genre>
+		<players>2-8</players>
+		<playcount>7</playcount>
+		<lastplayed>20230216T121750</lastplayed>
+		<md5>a8f404f6355fe5dae40726653e21e58a</md5>
+		<gametime>957</gametime>
+	</game>
+	<game>
+		<path>./Rayman DS.zip</path>
+		<name>RAYMAN DS</name>
+		<desc>The character with no arms and no legs makes his debut on the Nintendo DS. Rayman must defeat the pirates who have enslaved his world. As Rayman, you'll travel through magical worlds where you can explore waterfalls, sea caves, and pirate hideouts. Master Rayman's special moves to progress through each challenging level. The DS's bottom screen let you monitor your progress, track your lums, and keep an eye on Rayman's health.</desc>
+		<image>./downloaded_images/Rayman DS.png</image>
+		<rating>0.7</rating>
+		<releasedate>20050324T000000</releasedate>
+		<developer>DC Studios</developer>
+		<publisher>Ubisoft</publisher>
+		<genre>Quebra-cabeças</genre>
+		<playcount>3</playcount>
+		<lastplayed>20230216T122113</lastplayed>
+		<md5>924843d12c9e459c246c3f6984bda955</md5>
+		<gametime>178</gametime>
+	</game>
+	<game>
+		<path>./6111 - Pokemon Black 2 (US) (frieNDS).zip</path>
+		<name>POKÉMON: BLACK VERSION 2</name>
+		<desc>Pokémon Black Version 2 is a direct sequel to Pokémon Black Version, set two years later in a changed Unova region. New areas such as Virbank City, Aspertia City and the Pokéstar Studios are open for exploration, and the Pokémon League has a new roster of Gym Leaders. The player once again faces Team Plasma, now split into two factions, while the Legendary Pokémon Black Kyurem takes centre stage. New features include the Pokémon World Tournament, where Gym Leaders and Champions from every past region can be battled, the Habitat List, and Challenge Mode for a tougher experience after finishing the story.</desc>
+		<image>./downloaded_images/default_images/empty_screen.png</image>
+		<rating>0.8</rating>
+		<releasedate>20121007T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Aventura-Jogos de RPG</genre>
+		<players>1</players>
+		<playcount>0</playcount>
+		<lastplayed />
+	</game>
+	<game>
+		<path>./Legend of Zelda, The - Phantom Hourglass (USA) (En,Fr,Es).zip</path>
+		<name>THE LEGEND OF ZELDA: PHANTOM HOURGLASS</name>
+		<desc>The Legend of Zelda: Phantom Hourglass is a direct sequel to The Wind Waker, in which Link sets sail in search of Tetra after she is captured by a ghost ship. Stranded on a mysterious sea, he teams up with the fairy Ciela and the salty Captain Linebeck to recover the Spirit Flutes and defeat Bellum. The entire game is played with the stylus: Link moves, attacks and rolls at the touch of the screen, boomerang paths are drawn by hand, and players scribble notes directly onto the sea chart on the lower screen. The central Temple of the Ocean King must be revisited repeatedly, with the Phantom Hourglass keeping its sands running down as a timer.</desc>
+		<image>./downloaded_images/default_images/empty_screen.png</image>
+		<rating>0.9</rating>
+		<releasedate>20071001T000000</releasedate>
+		<developer>Nintendo EAD</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Aventura</genre>
+		<players>1-2</players>
+		<playcount>0</playcount>
+		<lastplayed />
+	</game>
+	<game>
+		<path>./New Super Mario Bros. (USA).zip</path>
+		<name>NEW SUPER MARIO BROS (USA)</name>
+		<desc>In an all new 2D side-scrolling adventure, Mario and Luigi return after nearly fifteen years. The first traditional Mario Bros. game since Super Mario World. The character models are rendered in real time 3D, allowing for a far greater number of moves ever before seen in a Mario Bros. title. New power-ups such as the Mega Mushroom, the Mini Mushroom and the Blue Koopa Shell join the classic Fire Flower, and the touch screen lets players store a spare power-up for later use.</desc>
+		<image>./downloaded_images/New Super Mario Bros.png</image>
+		<rating>0.8</rating>
+		<releasedate>20060515T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Quebra-cabeças-Ação</genre>
+		<players>2-4</players>
+		<playcount>0</playcount>
+		<lastplayed />
+	</game>
+	<game>
+		<path>./Pokemon - Diamond Version (USA) (Rev 5).zip</path>
+		<name>POKEMON - DIAMOND VERSION (REV 5)</name>
+		<desc>Pokémon Diamond Version introduces Trainers to a different land and many Pokémon to catch! Explore the lakes, forests, and mountains of the Sinnoh region, seeking out Pokémon such as the Bug-type Kricketot or the hard-headed Rock- and Steel-type Shieldon. And if you're lucky, you might bump into the Legendary Pokémon Palkia or Dialga! There are more than 490 Pokémon in Pokémon Diamond and Pokémon Pearl. But be on the lookout for Team Galactic, a dastardly group that is trying to kidnap Pokémon.</desc>
+		<image>./downloaded_images/Pokemon Diamond.png</image>
+		<rating>0.8</rating>
+		<releasedate>20070422T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Jogos de RPG</genre>
+		<players>1-8</players>
+		<playcount>0</playcount>
+		<lastplayed />
+	</game>
+	<game>
+		<path>./Pokemon - Platinum Version (USA) (Rev 1).zip</path>
+		<name>POKEMON - PLATINUM VERSION</name>
+		<desc>Pokémon Platinum Version is an expanded take on Diamond and Pearl, sending Trainers back to Sinnoh with a reworked story centred on the Distortion World and the Legendary Pokémon Giratina in its Origin Forme. The region is colder and visually reworked, new areas such as the Battle Frontier and the Distortion World are added, and many more Pokémon appear in the regional Pokédex. Wi-Fi features are expanded with the Wi-Fi Plaza and improved Global Trade Station, and the Vs. Recorder lets players save and share their battles.</desc>
+		<image>./downloaded_images/default_images/empty_screen.png</image>
+		<rating>0.9</rating>
+		<releasedate>20090322T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Jogos de RPG</genre>
+		<players>1-8</players>
+		<playcount>0</playcount>
+		<lastplayed />
+	</game>
+	<game>
+		<path>./Pokemon - SoulSilver Version (USA).zip</path>
+		<name>POKEMON - SOULSILVER VERSION</name>
+		<desc>Pokémon SoulSilver Version is an enhanced remake of the Game Boy Color classic Pokémon Silver, taking Trainers back through the Johto region and, after the Pokémon League, on to Kanto as well. The Legendary Pokémon Lugia is the mascot of this version. The lead Pokémon in the party walks behind the player on the overworld and can be interacted with, and every copy includes the Pokéwalker, a pedometer accessory that lets a Pokémon be taken along in real life to earn experience and find rare Pokémon.</desc>
+		<image>./downloaded_images/default_images/empty_screen.png</image>
+		<rating>0.9</rating>
+		<releasedate>20100314T000000</releasedate>
+		<developer>Game Freak</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Aventura-Jogos de RPG</genre>
+		<players>1-8</players>
+		<playcount>0</playcount>
+		<lastplayed />
+	</game>
+</gameList>

@@ -1,0 +1,2509 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./001 Super Mario Bros.nes</path>
+		<name>001 Super Mario Bros</name>
+		<playcount>2</playcount>
+		<lastplayed>20190411T193910</lastplayed>
+		<scrap name="HfsDB" date="20250117T032836" />	
+	</game>
+	<game>
+		<path>./002 Super Mario World.nes</path>
+		<name>002 Super Mario World</name>
+		<scrap name="HfsDB" date="20250117T032836" />	
+	</game>
+	<game>
+		<path>./003 Super Mario Bros. 3.nes</path>
+		<name>003 Super Mario Bros. 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />	
+	</game>
+	<game>
+		<path>./004 Super Mario Bros 2.nes</path>
+		<name>004 Super Mario Bros 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./005 Super Mario Bros IV.nes</path>
+		<name>005 Super Mario Bros IV</name>
+		<scrap name="HfsDB" date="20250117T032836" />	
+	</game>
+	<game>
+		<path>./006 Dr. Mario.nes</path>
+		<name>006 Dr. Mario</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./007 Super Mario Bros. 2.nes</path>
+		<name>007 Super Mario Bros. 2</name>
+		<playcount>1</playcount>
+		<lastplayed>20190411T193921</lastplayed>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./008 Mario Open Golf.nes</path>
+		<name>008 Mario Open Golf</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./009 Mario Wrecking Crew.nes</path>
+		<name>009 Mario Wrecking Crew</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./010 Mario's Time Machine!.nes</path>
+		<name>010 Mario's Time Machine!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./011 Mario Bros.nes</path>
+		<name>011 Mario Bros</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./012 Mario is Missing!.nes</path>
+		<name>012 Mario is Missing!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./013 Super Mario Bros 6.nes</path>
+		<name>013 Super Mario Bros 6</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./014 Super Mario World 9.nes</path>
+		<name>014 Super Mario World 9</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./015 Super Mario 14.nes</path>
+		<name>015 Super Mario 14</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./016 Mario 16.nes</path>
+		<name>016 Mario 16</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./017 Super Mario BT.nes</path>
+		<name>017 Super Mario BT</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./018 Kamikaze Mario Bros..nes</path>
+		<name>018 Kamikaze Mario Bros.</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./019 Kamikaze Mario Bros. 2.nes</path>
+		<name>019 Kamikaze Mario Bros. 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./020 Mario TV.nes</path>
+		<name>020 Mario TV</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./021 Contra.nes</path>
+		<name>021 Contra</name>
+		<playcount>1</playcount>
+		<lastplayed>20190411T194107</lastplayed>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./022 Super Contra.nes</path>
+		<name>022 Super Contra</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./023 Contra Force.nes</path>
+		<name>023 Contra Force</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./024 Contra-Special II.nes</path>
+		<name>024 Contra-Special II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./025 Super Contra 5.nes</path>
+		<name>025 Super Contra 5</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./026 Double Dragon.nes</path>
+		<name>026 Double Dragon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./027 Double Dragon II-The Revenge.nes</path>
+		<name>027 Double Dragon II-The Revenge</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./028 Double Dragon III-The Sacred Stones.nes</path>
+		<name>028 Double Dragon III-The Sacred Stones</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./029 Rockman 1.nes</path>
+		<name>029 Rockman 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./030 Rockman 3.nes</path>
+		<name>030 Rockman 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./031 Rockman 4.nes</path>
+		<name>031 Rockman 4</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./032 Rockman 5.nes</path>
+		<name>032 Rockman 5</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./033 Rockman 7.nes</path>
+		<name>033 Rockman 7</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./034 Battle City.nes</path>
+		<name>034 Battle City</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./035 Snow Brothers.nes</path>
+		<name>035 Snow Brothers</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./036 Power Blade 1.nes</path>
+		<name>036 Power Blade 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./037 Power Blade 2.nes</path>
+		<name>037 Power Blade 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./038 Teenage Mutant Hero Turtles.nes</path>
+		<name>038 Teenage Mutant Hero Turtles</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./039 Teenage Mutant Hero Turtles II.nes</path>
+		<name>039 Teenage Mutant Hero Turtles II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./040 Teenage Mutant Ninja Turtles III.nes</path>
+		<name>040 Teenage Mutant Ninja Turtles III</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./041 G.I. Joe-A Real American Hero.nes</path>
+		<name>041 G.I. Joe-A Real American Hero</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./042 G.I. Joe-The Atlantis Factor.nes</path>
+		<name>042 G.I. Joe-The Atlantis Factor</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./043 Kage.nes</path>
+		<name>043 Kage</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./044 The Legend of Kage.nes</path>
+		<name>044 The Legend of Kage</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./045 Tetris.nes</path>
+		<name>045 Tetris</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./046 Tetris 2.nes</path>
+		<name>046 Tetris 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./047 Tetris 2+Bombliss.nes</path>
+		<name>047 Tetris 2+Bombliss</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./048 Tetris 2 -Tengen.nes</path>
+		<name>048 Tetris 2 -Tengen</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./049 Tetris Game.nes</path>
+		<name>049 Tetris Game</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./050 Soccer.nes</path>
+		<name>050 Soccer</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./051 Tiny Toon Adventures.nes</path>
+		<name>051 Tiny Toon Adventures</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./052 Tiny Toon Adventures 2.nes</path>
+		<name>052 Tiny Toon Adventures 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./053 Bubble Bobble Part 2.nes</path>
+		<name>053 Bubble Bobble Part 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./054 Metal Storm.nes</path>
+		<name>054 Metal Storm</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./055 RoboCop.nes</path>
+		<name>055 RoboCop</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./056 RoboCop 2.nes</path>
+		<name>056 RoboCop 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./057 RoboCop Vs The Terminator.nes</path>
+		<name>057 RoboCop Vs The Terminator</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./058 Tekken 2.nes</path>
+		<name>058 Tekken 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./059 Ikari Warriors.nes</path>
+		<name>059 Ikari Warriors</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./060 Ikari Warriors 2.nes</path>
+		<name>060 Ikari Warriors 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./061 Ikari Warriors II-Victory Road.nes</path>
+		<name>061 Ikari Warriors II-Victory Road</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./062 Ikari III-The Rescue.nes</path>
+		<name>062 Ikari III-The Rescue</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./063 Journey to Silius.nes</path>
+		<name>063 Journey to Silius</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./064 Kirby's Adventure.nes</path>
+		<name>064 Kirby's Adventure</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./065 Hudson's Adventure Island.nes</path>
+		<name>065 Hudson's Adventure Island</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./066 Hudson's Adventure Island II.nes</path>
+		<name>066 Hudson's Adventure Island II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./067 Hudson's Adventure Island III.nes</path>
+		<name>067 Hudson's Adventure Island III</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./068 Kick Master.nes</path>
+		<name>068 Kick Master</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./069 Castlevania.nes</path>
+		<name>069 Castlevania</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./070 Castlevania 2.nes</path>
+		<name>070 Castlevania 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./071 Castlevania 3-Dracula's Curse.nes</path>
+		<name>071 Castlevania 3-Dracula's Curse</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./072 Ninja Gaiden 1.nes</path>
+		<name>072 Ninja Gaiden 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./073 Ninja Gaiden 2.nes</path>
+		<name>073 Ninja Gaiden 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./074 Ninja Gaiden 3.nes</path>
+		<name>074 Ninja Gaiden 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./075 Ninja Crusaders.nes</path>
+		<name>075 Ninja Crusaders</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./076 Ninja Crusaders-Ryuuga.nes</path>
+		<name>076 Ninja Crusaders-Ryuuga</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./077 Ms. Pac-Man.nes</path>
+		<name>077 Ms. Pac-Man</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./078 Pac-Land.nes</path>
+		<name>078 Pac-Land</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./079 Pokemon Blue.nes</path>
+		<name>079 Pokemon Blue</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./080 Pokemon Green.nes</path>
+		<name>080 Pokemon Green</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./081 Pokemon 2000.nes</path>
+		<name>081 Pokemon 2000</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./082 Pokemon 4in1.nes</path>
+		<name>082 Pokemon 4in1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./083 Punisher.nes</path>
+		<name>083 Punisher</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./084 Angry Birds.nes</path>
+		<name>084 Angry Birds</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./085 Angry Bird 2.nes</path>
+		<name>085 Angry Bird 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./086 Angry bird 3.nes</path>
+		<name>086 Angry bird 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./087 Angry Bird 4.nes</path>
+		<name>087 Angry Bird 4</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./088 Bomberman.nes</path>
+		<name>088 Bomberman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./089 Bomberman II.nes</path>
+		<name>089 Bomberman II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./090 Bomberman-Killerman.nes</path>
+		<name>090 Bomberman-Killerman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./091 The Battle of Valhalla-1943.nes</path>
+		<name>091 The Battle of Valhalla-1943</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./092 Cross Fire.nes</path>
+		<name>092 Cross Fire</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./093 Duck Tales 1.nes</path>
+		<name>093 Duck Tales 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./094 Duck Tales 2.nes</path>
+		<name>094 Duck Tales 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./095 Darkwing Duck.nes</path>
+		<name>095 Darkwing Duck</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./096 Mickey Mania 7.nes</path>
+		<name>096 Mickey Mania 7</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./097 Donkey Kong Jr. Math.nes</path>
+		<name>097 Donkey Kong Jr. Math</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./098 King Kong 2.nes</path>
+		<name>098 King Kong 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./099 Chip 'n Dale Rescue Rangers.nes</path>
+		<name>099 Chip 'n Dale Rescue Rangers</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./100 Exed Exes.nes</path>
+		<name>100 Exed Exes</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./101 Fire 'n Ice.nes</path>
+		<name>101 Fire 'n Ice</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./102 Shadow of the Ninja.nes</path>
+		<name>102 Shadow of the Ninja</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./103 Airwolf.nes</path>
+		<name>103 Airwolf</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./104 Silk Worm.nes</path>
+		<name>104 Silk Worm</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./105 Batman.nes</path>
+		<name>105 Batman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./106 Dynamite Batman.nes</path>
+		<name>106 Dynamite Batman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./107 Batman Returns.nes</path>
+		<name>107 Batman Returns</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./108 Cobra Command.nes</path>
+		<name>108 Cobra Command</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./109 Spider-Man-Return of the Sinister Six.nes</path>
+		<name>109 Spider-Man-Return of the Sinister Six</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./110 Little Nemo-The Dream Master.nes</path>
+		<name>110 Little Nemo-The Dream Master</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./111 Alien 3.nes</path>
+		<name>111 Alien 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./112 Astro Robo Sasa.nes</path>
+		<name>112 Astro Robo Sasa</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./113 Back to the Future.nes</path>
+		<name>113 Back to the Future</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./114 Back to the Future Part II &amp; III.nes</path>
+		<name>114 Back to the Future Part II &amp; III</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./115 Bad Dudes.nes</path>
+		<name>115 Bad Dudes</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./116 Battletoads &amp; Double Dragon-The Ultimate Team.nes</path>
+		<name>116 Battletoads &amp; Double Dragon-The Ultimate Team</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./117 Battletoads.nes</path>
+		<name>117 Battletoads</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./118 Bee 52.nes</path>
+		<name>118 Bee 52</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./119 Blaster Master.nes</path>
+		<name>119 Blaster Master</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./120 B-Wings.nes</path>
+		<name>120 B-Wings</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./121 Road Runner.nes</path>
+		<name>121 Road Runner</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./122 Lode Runner.nes</path>
+		<name>122 Lode Runner</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./123 Lode Runner 2.nes</path>
+		<name>123 Lode Runner 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./124 Jackie Chan's Action Kung Fu.nes</path>
+		<name>124 Jackie Chan's Action Kung Fu</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./125 Kung Fu.nes</path>
+		<name>125 Kung Fu</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./126 Dig Dug II.nes</path>
+		<name>126 Dig Dug II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./127 RoadBlasters.nes</path>
+		<name>127 RoadBlasters</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./128 Tom &amp; Jerry (and Tuffy).nes</path>
+		<name>128 Tom &amp; Jerry (and Tuffy)</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./129 Tom &amp; Jerry 3.nes</path>
+		<name>129 Tom &amp; Jerry 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./130 Captain America and The Avengers.nes</path>
+		<name>130 Captain America and The Avengers</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./131 Captain Planet and the Planeteers.nes</path>
+		<name>131 Captain Planet and the Planeteers</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./132 Street Fighter 12 Peoples.nes</path>
+		<name>132 Street Fighter 12 Peoples</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./133 Street Fighter 16 Peoples.nes</path>
+		<name>133 Street Fighter 16 Peoples</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./134 Street Fighter 2010-The Final Fight.nes</path>
+		<name>134 Street Fighter 2010-The Final Fight</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./135 Street Fighter III(13 Peoples).nes</path>
+		<name>135 Street Fighter III(13 Peoples)</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./136 Street Fighter V(10 Peoples).NES</path>
+		<name>136 Street Fighter V(10 Peoples)</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./137 ce Hockey.nes</path>
+		<name>137 ce Hockey</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./138 S.C.A.T.-Special Cybernetic Attack Team.nes</path>
+		<name>138 S.C.A.T.-Special Cybernetic Attack Team</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./139 Kyuukyoku Tiger.nes</path>
+		<name>139 Kyuukyoku Tiger</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./140 Eliminator Boat Duel.nes</path>
+		<name>140 Eliminator Boat Duel</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./141 100 Man Dollar Kid-Maboroshi no Teiou Hen.nes</path>
+		<name>141 100 Man Dollar Kid-Maboroshi no Teiou Hen</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./142 8 Eyes.nes</path>
+		<name>142 8 Eyes</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./143 A Boy and His Blob-Trouble on Blobolonia.nes</path>
+		<name>143 A Boy and His Blob-Trouble on Blobolonia</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./144 Abado X.nes</path>
+		<name>144 Abado X</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./145 Adventures in the Magic Kingdom.nes</path>
+		<name>145 Adventures in the Magic Kingdom</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./146 Adventures of Lolo 1.nes</path>
+		<name>146 Adventures of Lolo 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./147 Adventures of Lolo 2.nes</path>
+		<name>147 Adventures of Lolo 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./148 Adventures of Lolo 3.nes</path>
+		<name>148 Adventures of Lolo 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./149 Adventures of Rad Gravity.nes</path>
+		<name>149 Adventures of Rad Gravity</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./150 After Burner.nes</path>
+		<name>150 After Burner</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./151 Air Fortress.nes</path>
+		<name>151 Air Fortress</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./152 Aladdin 3.nes</path>
+		<name>152 Aladdin 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./153 Alfred Chicken.nes</path>
+		<name>153 Alfred Chicken</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./154 Alien Syndrome.nes</path>
+		<name>154 Alien Syndrome</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./155 Alpha Mission.nes</path>
+		<name>155 Alpha Mission</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./156 Amagon.nes</path>
+		<name>156 Amagon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./157 American Dream.nes</path>
+		<name>157 American Dream</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./158 American Gladiators.nes</path>
+		<name>158 American Gladiators</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./159 Antarctic Adventure.nes</path>
+		<name>159 Antarctic Adventure</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./160 Arch Rivals-A Basket Brawl!.nes</path>
+		<name>160 Arch Rivals-A Basket Brawl!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./161 Arctic.nes</path>
+		<name>161 Arctic</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./162 Argos no Senshi.nes</path>
+		<name>162 Argos no Senshi</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./163 Arkanoid 1.nes</path>
+		<name>163 Arkanoid 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./164 Arkanoid 2.nes</path>
+		<name>164 Arkanoid 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./165 Arkista's Ring.nes</path>
+		<name>165 Arkista's Ring</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./166 Armadillo.nes</path>
+		<name>166 Armadillo</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./167 Asmik-kun Land.nes</path>
+		<name>167 Asmik-kun Land</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./168 Athena.nes</path>
+		<name>168 Athena</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./169 Attack Animal Gakuen.nes</path>
+		<name>169 Attack Animal Gakuen</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./170 Attack of the Killer Tomatoes.nes</path>
+		<name>170 Attack of the Killer Tomatoes</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./171 Bad Street Brawler.nes</path>
+		<name>171 Bad Street Brawler</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./172 Ballblazer.nes</path>
+		<name>172 Ballblazer</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./173 Baltron.nes</path>
+		<name>173 Baltron</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./174 Banana Prince.nes</path>
+		<name>174 Banana Prince</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./175 Banana.nes</path>
+		<name>175 Banana</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./176 Bandai Golf-Challenge Pebble Beach.nes</path>
+		<name>176 Bandai Golf-Challenge Pebble Beach</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./177 Barbie.nes</path>
+		<name>177 Barbie</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./178 Baseball Fighter.nes</path>
+		<name>178 Baseball Fighter</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./179 Baseball Simulator 1.000.nes</path>
+		<name>179 Baseball Simulator 1.000</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./180 Baseball.nes</path>
+		<name>180 Baseball</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./181 Bases Loaded.nes</path>
+		<name>181 Bases Loaded</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./182 Batsu &amp; Terry.nes</path>
+		<name>182 Batsu &amp; Terry</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./183 Battle Chess.nes</path>
+		<name>183 Battle Chess</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./184 Battle Fleet.nes</path>
+		<name>184 Battle Fleet</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./185 Battle Formula.nes</path>
+		<name>185 Battle Formula</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./186 Battle of Midway1942.nes</path>
+		<name>186 Battle of Midway1942</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./187 Battle Storm.nes</path>
+		<name>187 Battle Storm</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./188 Battleship.nes</path>
+		<name>188 Battleship</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./189 Battletank.nes</path>
+		<name>189 Battletank</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./190 Beetlejuice.nes</path>
+		<name>190 Beetlejuice</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./191 Bible Adventures.nes</path>
+		<name>191 Bible Adventures</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./192 Big Nose the Caveman.nes</path>
+		<name>192 Big Nose the Caveman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./193 Bionic Commando.nes</path>
+		<name>193 Bionic Commando</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./194 Bird Week.nes</path>
+		<name>194 Bird Week</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./195 Blodia Land-Puzzle Quest.nes</path>
+		<name>195 Blodia Land-Puzzle Quest</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./196 Bokosuka Wars.nes</path>
+		<name>196 Bokosuka Wars</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./197 Bonk's Adventure.nes</path>
+		<name>197 Bonk's Adventure</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./198 Boulder Dash.nes</path>
+		<name>198 Boulder Dash</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./199 Break Time-The National Pool Tour.nes</path>
+		<name>199 Break Time-The National Pool Tour</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./200 BreakThru.nes</path>
+		<name>200 BreakThru</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./201 Brush Roller.nes</path>
+		<name>201 Brush Roller</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./202 Bucky O'Hare.nes</path>
+		<name>202 Bucky O'Hare</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./203 Bugs Bunny Blowout.nes</path>
+		<name>203 Bugs Bunny Blowout</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./204 Bugs Bunny Fun House.nes</path>
+		<name>204 Bugs Bunny Fun House</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./205 Bump'n'Jump.nes</path>
+		<name>205 Bump'n'Jump</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./206 Burger Time.nes</path>
+		<name>206 Burger Time</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./207 Cabal.nes</path>
+		<name>207 Cabal</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./208 Cadillac.nes</path>
+		<name>208 Cadillac</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./209 Capcom Barcelona'92.nes</path>
+		<name>209 Capcom Barcelona'92</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./210 Captain Saver.nes</path>
+		<name>210 Captain Saver</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./211 Captain Tsubasa 2.nes</path>
+		<name>211 Captain Tsubasa 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./212 Captain Tsubasa.nes</path>
+		<name>212 Captain Tsubasa</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./213 Casino Derby.nes</path>
+		<name>213 Casino Derby</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./214 Casino Kid 2.nes</path>
+		<name>214 Casino Kid 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./215 Casino Kid.nes</path>
+		<name>215 Casino Kid</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./216 Castle Excellent.nes</path>
+		<name>216 Castle Excellent</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./217 Castle of Deceit.nes</path>
+		<name>217 Castle of Deceit</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./218 Castle of Dragon.nes</path>
+		<name>218 Castle of Dragon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./219 Caveman Games.nes</path>
+		<name>219 Caveman Games</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./220 Chack 'n Pop.nes</path>
+		<name>220 Chack 'n Pop</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./221 Challenge of the Dragon.nes</path>
+		<name>221 Challenge of the Dragon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./222 Challenger.nes</path>
+		<name>222 Challenger</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./223 Championship Bowling.nes</path>
+		<name>223 Championship Bowling</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./224 Championship Pool.nes</path>
+		<name>224 Championship Pool</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./225 Cheetahmen II.nes</path>
+		<name>225 Cheetahmen II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./226 Chester Field.nes</path>
+		<name>226 Chester Field</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./227 Chitei Senkuu Vazolder.nes</path>
+		<name>227 Chitei Senkuu Vazolder</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./228 Choujin Sentai-Jetman.nes</path>
+		<name>228 Choujin Sentai-Jetman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./229 Chubby Cherub.nes</path>
+		<name>229 Chubby Cherub</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./230 Circus Caper.nes</path>
+		<name>230 Circus Caper</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./231 City Adventure Touch-Mystery of Triangle.nes</path>
+		<name>231 City Adventure Touch-Mystery of Triangle</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./232 Clash at Demonhead.nes</path>
+		<name>232 Clash at Demonhead</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./233 Cliffhanger.nes</path>
+		<name>233 Cliffhanger</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./234 Clu Clu Land.nes</path>
+		<name>234 Clu Clu Land</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./235 Color a Dinosaur.nes</path>
+		<name>235 Color a Dinosaur</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./236 Columbus-Ougon no Yoake.nes</path>
+		<name>236 Columbus-Ougon no Yoake</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./237 Commando.nes</path>
+		<name>237 Commando</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./238 Conan.nes</path>
+		<name>238 Conan</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./239 Conquest of the Crystal Palace.nes</path>
+		<name>239 Conquest of the Crystal Palace</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./240 Cosmo Genesis.nes</path>
+		<name>240 Cosmo Genesis</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./241 Crackout.nes</path>
+		<name>241 Crackout</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./242 Crash 'n the Boys-Street Challenge.nes</path>
+		<name>242 Crash 'n the Boys-Street Challenge</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./243 Crash Dummies.nes</path>
+		<name>243 Crash Dummies</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./244 Crayon Shin-Chan-Ora to Poi Poi.nes</path>
+		<name>244 Crayon Shin-Chan-Ora to Poi Poi</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./245 Crazy Climber.nes</path>
+		<name>245 Crazy Climber</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./246 Cyberball.nes</path>
+		<name>246 Cyberball</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./247 Cybernoid-The Fighting Machine.nes</path>
+		<name>247 Cybernoid-The Fighting Machine</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./248 Daiva-Imperial of Nirsartia.nes</path>
+		<name>248 Daiva-Imperial of Nirsartia</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./249 Darkman.nes</path>
+		<name>249 Darkman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./250 Dash Galaxy in the Alien Asylum.nes</path>
+		<name>250 Dash Galaxy in the Alien Asylum</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./251 Deblock.nes</path>
+		<name>251 Deblock</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./252 Defender II.nes</path>
+		<name>252 Defender II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./253 Defenders of Dynatron City.nes</path>
+		<name>253 Defenders of Dynatron City</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./254 Demon Sword.nes</path>
+		<name>254 Demon Sword</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./255 Destination Earthstar.nes</path>
+		<name>255 Destination Earthstar</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./256 Dick Tracy.nes</path>
+		<name>256 Dick Tracy</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./257 Die Hard.nes</path>
+		<name>257 Die Hard</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./258 Digger T. Rock-The Legend of the Lost City.nes</path>
+		<name>258 Digger T. Rock-The Legend of the Lost City</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./259 Dirty Harry.nes</path>
+		<name>259 Dirty Harry</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./260 Don Doko Don.nes</path>
+		<name>260 Don Doko Don</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./261 Door Door.nes</path>
+		<name>261 Door Door</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./262 Double Dare.nes</path>
+		<name>262 Double Dare</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./263 Double Dribble.nes</path>
+		<name>263 Double Dribble</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./264 Dough Boy.nes</path>
+		<name>264 Dough Boy</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./265 Downtown Special.nes</path>
+		<name>265 Downtown Special</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./266 Dr. Jekyll and Mr. Hyde.nes</path>
+		<name>266 Dr. Jekyll and Mr. Hyde</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./267 Dragon Ball 3-Gokuu Den.nes</path>
+		<name>267 Dragon Ball 3-Gokuu Den</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./268 Dragon Ball Party 4 In 1.nes</path>
+		<name>268 Dragon Ball Party 4 In 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./269 Dragon Ball Z-Kyoushuu! Saiya Jin.nes</path>
+		<name>269 Dragon Ball Z-Kyoushuu! Saiya Jin</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./270 Dragon Buster 4.nes</path>
+		<name>270 Dragon Buster 4</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./271 Dragon Buster II.nes</path>
+		<name>271 Dragon Buster II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./272 Dragon Fighter.nes</path>
+		<name>272 Dragon Fighter</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./273 Dragon Scroll-Yomigaerishi Maryuu.nes</path>
+		<name>273 Dragon Scroll-Yomigaerishi Maryuu</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./274 Dragon Spirit-Aratanaru Densetsu.nes</path>
+		<name>274 Dragon Spirit-Aratanaru Densetsu</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./275 Dragon Spirit-The New Legend.nes</path>
+		<name>275 Dragon Spirit-The New Legend</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./276 Dragon Warrior-Part II.nes</path>
+		<name>276 Dragon Warrior-Part II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./277 Dragon's Lair 1.nes</path>
+		<name>277 Dragon's Lair 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./278 Dropzone.nes</path>
+		<name>278 Dropzone</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./279 Duck Maze.nes</path>
+		<name>279 Duck Maze</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./280 Dudes With Attitude.nes</path>
+		<name>280 Dudes With Attitude</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./281 Dusty Diamond's All-Star Softball.nes</path>
+		<name>281 Dusty Diamond's All-Star Softball</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./282 Dynablaster.nes</path>
+		<name>282 Dynablaster</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./283 Dynamite Bowl.nes</path>
+		<name>283 Dynamite Bowl</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./284 Dynowarz-Destruction of Spondylus.nes</path>
+		<name>284 Dynowarz-Destruction of Spondylus</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./285 Earthwhorm Jim 3.nes</path>
+		<name>285 Earthwhorm Jim 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./286 Eggerland-Meikyuu no Fukkatsu.nes</path>
+		<name>286 Eggerland-Meikyuu no Fukkatsu</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./287 Egypt.nes</path>
+		<name>287 Egypt</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./288 Elevator Action.nes</path>
+		<name>288 Elevator Action</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./289 Erika to Satoru no Yume Bouken.nes</path>
+		<name>289 Erika to Satoru no Yume Bouken</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./290 Erunaaku no Zaihou.nes</path>
+		<name>290 Erunaaku no Zaihou</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./291 Esper Bouken Tai.nes</path>
+		<name>291 Esper Bouken Tai</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./292 Excitebike.nes</path>
+		<name>292 Excitebike</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./293 Exciting Boxing.nes</path>
+		<name>293 Exciting Boxing</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./294 Exciting Rally - World Rally Championship.nes</path>
+		<name>294 Exciting Rally - World Rally Championship</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./295 Exerion.nes</path>
+		<name>295 Exerion</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./296 Exodus-Journey to the Promised Land.nes</path>
+		<name>296 Exodus-Journey to the Promised Land</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./297 F-15 Strike Eagle.nes</path>
+		<name>297 F-15 Strike Eagle</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./298 Famicom Doubutsu Seitai Zukan!.nes</path>
+		<name>298 Famicom Doubutsu Seitai Zukan!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./299 Family Pinball.nes</path>
+		<name>299 Family Pinball</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./300 Fantastic Adventures of Dizzy.nes</path>
+		<name>300 Fantastic Adventures of Dizzy</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./301 Fantasy Zone.nes</path>
+		<name>301 Fantasy Zone</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./302 Fatal Fury Special.nes</path>
+		<name>302 Fatal Fury Special</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./303 Felix the Cat.nes</path>
+		<name>303 Felix the Cat</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./304 Field Combat.nes</path>
+		<name>304 Field Combat</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./305 Fisher-Price-Firehouse Rescue.nes</path>
+		<name>305 Fisher-Price-Firehouse Rescue</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./306 Fisher-Price-I Can Remember.nes</path>
+		<name>306 Fisher-Price-I Can Remember</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./307 Fisher-Price-Perfect Fit.nes</path>
+		<name>307 Fisher-Price-Perfect Fit</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./308 Fishwar.nes</path>
+		<name>308 Fishwar</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./309 Flappy.nes</path>
+		<name>309 Flappy</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./310 Flintstones, The Rescue of Dino &amp; Hoppy.nes</path>
+		<name>310 Flintstones, The Rescue of Dino &amp; Hoppy</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./311 Flipull-An Exciting Cube Game.nes</path>
+		<name>311 Flipull-An Exciting Cube Game</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./312 Formation Z.nes</path>
+		<name>312 Formation Z</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./313 Friday the 13th.nes</path>
+		<name>313 Friday the 13th</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./314 Galactic Crusader.nes</path>
+		<name>314 Galactic Crusader</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./315 Gauntlet.nes</path>
+		<name>315 Gauntlet</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./316 Geimos.nes</path>
+		<name>316 Geimos</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./317 Gekitotsu Yonku Battle.nes</path>
+		<name>317 Gekitotsu Yonku Battle</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./318 Gekitou Stadium!!.nes</path>
+		<name>318 Gekitou Stadium!!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./319 George Foreman's KO Boxing.nes</path>
+		<name>319 George Foreman's KO Boxing</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./320 Getsufuu Maden.nes</path>
+		<name>320 Getsufuu Maden</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./321 Ghostbusters 1.nes</path>
+		<name>321 Ghostbusters 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./322 Ghostbusters 2.nes</path>
+		<name>322 Ghostbusters 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./323 Ghosts'n Goblins.nes</path>
+		<name>323 Ghosts'n Goblins</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./324 Ghoul School.nes</path>
+		<name>324 Ghoul School</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./325 Gird Dance.nes</path>
+		<name>325 Gird Dance</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./326 Golgo 13-Top Secret Episode.nes</path>
+		<name>326 Golgo 13-Top Secret Episode</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./327 Goonies II.nes</path>
+		<name>327 Goonies II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./328 Gorby no Pipeline Daisakusen.nes</path>
+		<name>328 Gorby no Pipeline Daisakusen</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./329 Grand Master.nes</path>
+		<name>329 Grand Master</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./330 Great Battle Cyber.nes</path>
+		<name>330 Great Battle Cyber</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./331 Great Tank.nes</path>
+		<name>331 Great Tank</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./332 Gremlins 2-The New Batch.nes</path>
+		<name>332 Gremlins 2-The New Batch</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./333 Gremlins 2.nes</path>
+		<name>333 Gremlins 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./334 Gun Nac.nes</path>
+		<name>334 Gun Nac</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./335 Gun-Dec.nes</path>
+		<name>335 Gun-Dec</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./336 Gyrodine.nes</path>
+		<name>336 Gyrodine</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./337 Gyromite.nes</path>
+		<name>337 Gyromite</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./338 Gyruss.nes</path>
+		<name>338 Gyruss</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./339 Hammerin' Harry.nes</path>
+		<name>339 Hammerin' Harry</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./340 Hana no Star Kaidou.nes</path>
+		<name>340 Hana no Star Kaidou</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./341 Happy Birthday Bugs.nes</path>
+		<name>341 Happy Birthday Bugs</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./342 Hassle.nes</path>
+		<name>342 Hassle</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./343 Hatris.nes</path>
+		<name>343 Hatris</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./344 Heavy Barrel.nes</path>
+		<name>344 Heavy Barrel</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./345 Hebereke.nes</path>
+		<name>345 Hebereke</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./346 Hector 87.nes</path>
+		<name>346 Hector 87</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./347 Hell Fighter.nes</path>
+		<name>347 Hell Fighter</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./348 High Speed.nes</path>
+		<name>348 High Speed</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./349 Holy Diver.nes</path>
+		<name>349 Holy Diver</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./350 Home Alone 2.nes</path>
+		<name>350 Home Alone 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./351 Hotman.nes</path>
+		<name>351 Hotman</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./352 Hudson Hawk.nes</path>
+		<name>352 Hudson Hawk</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./353 Hyper Olympic.nes</path>
+		<name>353 Hyper Olympic</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./354 Insector X.nes</path>
+		<name>354 Insector X</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./355 Ironsword - Wizards &amp; Warriors II.nes</path>
+		<name>355 Ironsword - Wizards &amp; Warriors II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./356 Isolated Warrior.nes</path>
+		<name>356 Isolated Warrior</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./357 Jackal.nes</path>
+		<name>357 Jackal</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./358 James Bond Jr.nes</path>
+		<name>358 James Bond Jr</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./359 Jeopardy! 25th Anniversary Edition.nes</path>
+		<name>359 Jeopardy! 25th Anniversary Edition</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./360 Joe &amp; Mac-Caveman Ninja.nes</path>
+		<name>360 Joe &amp; Mac-Caveman Ninja</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./361 John Elway's Quarterback.nes</path>
+		<name>361 John Elway's Quarterback</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./362 Joshua &amp; the Battle of Jericho.nes</path>
+		<name>362 Joshua &amp; the Battle of Jericho</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./363 Jurassic Boy 2.nes</path>
+		<name>363 Jurassic Boy 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./364 Jurassic Park.nes</path>
+		<name>364 Jurassic Park</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./365 Juuouki.nes</path>
+		<name>365 Juuouki</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./366 Karate Champ.nes</path>
+		<name>366 Karate Champ</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./367 Karateka.nes</path>
+		<name>367 Karateka</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./368 Karnov.nes</path>
+		<name>368 Karnov</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./369 Kid Icarus-Angel Land Story.nes</path>
+		<name>369 Kid Icarus-Angel Land Story</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./370 Kid Klown-in Night Mayor World.nes</path>
+		<name>370 Kid Klown-in Night Mayor World</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./371 Kid Niki-Radical Ninja.nes</path>
+		<name>371 Kid Niki-Radical Ninja</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./372 King's Knight.nes</path>
+		<name>372 King's Knight</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./373 Kiwi Kraze-A Bird-Brained Adventure!.nes</path>
+		<name>373 Kiwi Kraze-A Bird-Brained Adventure!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./374 Krazy Kreatures.nes</path>
+		<name>374 Krazy Kreatures</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./375 Krion Conquest.nes</path>
+		<name>375 Krion Conquest</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./376 Krusty's Fun House.nes</path>
+		<name>376 Krusty's Fun House</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./377 Kujaku Ou 2.nes</path>
+		<name>377 Kujaku Ou 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./378 Kujaku Ou.nes</path>
+		<name>378 Kujaku Ou</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./379 Kyonsees 2.nes</path>
+		<name>379 Kyonsees 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./380 Labyrinth.nes</path>
+		<name>380 Labyrinth</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./381 Last Action Hero.nes</path>
+		<name>381 Last Action Hero</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./382 Layla.nes</path>
+		<name>382 Layla</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./383 Legendary Wings.nes</path>
+		<name>383 Legendary Wings</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./384 Lethal Weapon.nes</path>
+		<name>384 Lethal Weapon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./385 Little Samson.nes</path>
+		<name>385 Little Samson</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./386 Locksmith.nes</path>
+		<name>386 Locksmith</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./387 Lone Ranger.nes</path>
+		<name>387 Lone Ranger</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./388 Lost Word of Jenny.nes</path>
+		<name>388 Lost Word of Jenny</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./389 Low G Man-The Low Gravity Man.nes</path>
+		<name>389 Low G Man-The Low Gravity Man</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./390 Low G Man.nes</path>
+		<name>390 Low G Man</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./391 Lunar Pool.nes</path>
+		<name>391 Lunar Pool</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./392 Lupin Sansei-Pandora no Isan.nes</path>
+		<name>392 Lupin Sansei-Pandora no Isan</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./393 M.C Kids.nes</path>
+		<name>393 M.C Kids</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./394 Mach Rider.nes</path>
+		<name>394 Mach Rider</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./395 Mad Max.nes</path>
+		<name>395 Mad Max</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./396 Magic Block.nes</path>
+		<name>396 Magic Block</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./397 Magic Jewelry.nes</path>
+		<name>397 Magic Jewelry</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./398 Magmax.nes</path>
+		<name>398 Magmax</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./399 Maharaja.nes</path>
+		<name>399 Maharaja</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./400 Mahjang Companion.nes</path>
+		<name>400 Mahjang Companion</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./401 Mahjong RPG Dora 3.nes</path>
+		<name>401 Mahjong RPG Dora 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./402 Majaventure-Mahjong Senki.nes</path>
+		<name>402 Majaventure-Mahjong Senki</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./403 Mappy-Land.nes</path>
+		<name>403 Mappy-Land</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./404 Marble Madness.nes</path>
+		<name>404 Marble Madness</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./405 Master Chu &amp; Drunkard Hu-Dao Shuai.nes</path>
+		<name>405 Master Chu &amp; Drunkard Hu-Dao Shuai</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./406 Master Chu &amp; The Drunkard Hu.nes</path>
+		<name>406 Master Chu &amp; The Drunkard Hu</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./407 Master Fighter II-The Horld Harrior.nes</path>
+		<name>407 Master Fighter II-The Horld Harrior</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./408 Mechanized Attack.nes</path>
+		<name>408 Mechanized Attack</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./409 Meikyuu Jima.nes</path>
+		<name>409 Meikyuu Jima</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./410 Metal Fighter.nes</path>
+		<name>410 Metal Fighter</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./411 Metro-Cross.nes</path>
+		<name>411 Metro-Cross</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./412 Micro Machines.nes</path>
+		<name>412 Micro Machines</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./413 Mighty Bomb Jack.nes</path>
+		<name>413 Mighty Bomb Jack</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./414 Mighty Final Fight.nes</path>
+		<name>414 Mighty Final Fight</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./415 Millipede.nes</path>
+		<name>415 Millipede</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./416 Milon's Secret Castle.nes</path>
+		<name>416 Milon's Secret Castle</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./417 Miracle Ropit's Adventure in 2100.nes</path>
+		<name>417 Miracle Ropit's Adventure in 2100</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./418 Mission Impossible 1.nes</path>
+		<name>418 Mission Impossible 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./419 Mission Impossible 2.nes</path>
+		<name>419 Mission Impossible 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./420 Mito Koumon-Sekai Manyuu Ki.nes</path>
+		<name>420 Mito Koumon-Sekai Manyuu Ki</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./421 Moai Kun.nes</path>
+		<name>421 Moai Kun</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./422 Moero!! Juudou Warriors.nes</path>
+		<name>422 Moero!! Juudou Warriors</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./423 Monster Party.nes</path>
+		<name>423 Monster Party</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./424 Monster Truck Rally.nes</path>
+		<name>424 Monster Truck Rally</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./425 Mottomo Abunai Deka.nes</path>
+		<name>425 Mottomo Abunai Deka</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./426 Mr. Gimmick.nes</path>
+		<name>426 Mr. Gimmick</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./427 Mystery Quest.nes</path>
+		<name>427 Mystery Quest</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./428 NARC.nes</path>
+		<name>428 NARC</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./429 Navy Blue.nes</path>
+		<name>429 Navy Blue</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./430 Nekketsu Kouha Kunio Kun.nes</path>
+		<name>430 Nekketsu Kouha Kunio Kun</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./431 Nekketsu! Street Basket-Ganbare Dunk Heroes.nes</path>
+		<name>431 Nekketsu! Street Basket-Ganbare Dunk Heroes</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./432 New Ghostbusters II.nes</path>
+		<name>432 New Ghostbusters II</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./433 Nightshade.nes</path>
+		<name>433 Nightshade</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./434 Ninja Hattori Kun.nes</path>
+		<name>434 Ninja Hattori Kun</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./435 Ninja Kun - Ashura no Shou.nes</path>
+		<name>435 Ninja Kun - Ashura no Shou</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./436 Noah's Ark.nes</path>
+		<name>436 Noah's Ark</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./437 Nuts &amp; Milk.nes</path>
+		<name>437 Nuts &amp; Milk</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./438 Onyanko Town.nes</path>
+		<name>438 Onyanko Town</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./439 Operation Wolf.nes</path>
+		<name>439 Operation Wolf</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./440 Othello.nes</path>
+		<name>440 Othello</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./441 Over Horizon.nes</path>
+		<name>441 Over Horizon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./442 Paaman Part 2.nes</path>
+		<name>442 Paaman Part 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./443 Pachi Com.nes</path>
+		<name>443 Pachi Com</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./444 Palamedes.nes</path>
+		<name>444 Palamedes</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./445 Panic Restaurant.nes</path>
+		<name>445 Panic Restaurant</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./446 Paperboy 1.nes</path>
+		<name>446 Paperboy 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./447 Paperboy 2.nes</path>
+		<name>447 Paperboy 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./448 Parallel World.nes</path>
+		<name>448 Parallel World</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./449 Parasol Stars.nes</path>
+		<name>449 Parasol Stars</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./450 Peek-A-Boo Poker.nes</path>
+		<name>450 Peek-A-Boo Poker</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./451 Penguin Kun Wars.nes</path>
+		<name>451 Penguin Kun Wars</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./452 Perfect Bowling.nes</path>
+		<name>452 Perfect Bowling</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./453 Perman Part 2.nes</path>
+		<name>453 Perman Part 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./454 Pesterminator.nes</path>
+		<name>454 Pesterminator</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./455 Peter Pan &amp; The Pirates.nes</path>
+		<name>455 Peter Pan &amp; The Pirates</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./456 Peter Pan and The Pirates.nes</path>
+		<name>456 Peter Pan and The Pirates</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./457 Pinball.nes</path>
+		<name>457 Pinball</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./458 Pipe Dream.nes</path>
+		<name>458 Pipe Dream</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./459 Plants Vs Zomb.nes</path>
+		<name>459 Plants Vs Zomb</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./460 Plants vs. Zombies.nes</path>
+		<name>460 Plants vs. Zombies</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./461 Plasma Ball.nes</path>
+		<name>461 Plasma Ball</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./462 Platoon.nes</path>
+		<name>462 Platoon</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./463 Pocket Zaurus-Juu Ouken no Nazo.nes</path>
+		<name>463 Pocket Zaurus-Juu Ouken no Nazo</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./464 Poker III 5 in 1.nes</path>
+		<name>464 Poker III 5 in 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./465 Power Soccer.nes</path>
+		<name>465 Power Soccer</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./466 Predator.nes</path>
+		<name>466 Predator</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./467 Punch-Out!.nes</path>
+		<name>467 Punch-Out!</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./468 Puzznic.nes</path>
+		<name>468 Puzznic</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./469 Pyokotan no Dai Meiro.nes</path>
+		<name>469 Pyokotan no Dai Meiro</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./470 Q-bert.nes</path>
+		<name>470 Q-bert</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./471 Quarth.nes</path>
+		<name>471 Quarth</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./472 Quattro Adventure.nes</path>
+		<name>472 Quattro Adventure</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./473 Quattro Arcade.nes</path>
+		<name>473 Quattro Arcade</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./474 Raid on Bungeling Bay.nes</path>
+		<name>474 Raid on Bungeling Bay</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./475 Rainbow Islands.nes</path>
+		<name>475 Rainbow Islands</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./476 Rampage.nes</path>
+		<name>476 Rampage</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./477 Red Arremar 2.nes</path>
+		<name>477 Red Arremar 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./478 Red Pig.nes</path>
+		<name>478 Red Pig</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./479 Rescue-The Embassy Mission.nes</path>
+		<name>479 Rescue-The Embassy Mission</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./480 River City Ransom.nes</path>
+		<name>480 River City Ransom</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./481 Robo Warrior.nes</path>
+		<name>481 Robo Warrior</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./482 Robodemons.nes</path>
+		<name>482 Robodemons</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./483 Rocketeer.nes</path>
+		<name>483 Rocketeer</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./484 Rockin' Kats.nes</path>
+		<name>484 Rockin' Kats</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./485 Rod Land.nes</path>
+		<name>485 Rod Land</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./486 Rollerblade Racer.nes</path>
+		<name>486 Rollerblade Racer</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./487 Rollergames.nes</path>
+		<name>487 Rollergames</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./488 Rolling Thunder.nes</path>
+		<name>488 Rolling Thunder</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./489 Route-16 Turbo.nes</path>
+		<name>489 Route-16 Turbo</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./490 Rush'n Attack.nes</path>
+		<name>490 Rush'n Attack</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./491 Salamander 1.nes</path>
+		<name>491 Salamander 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./492 Salamander 2.nes</path>
+		<name>492 Salamander 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./493 Salamander 3.nes</path>
+		<name>493 Salamander 3</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./494 Samurai Zombie Nation.nes</path>
+		<name>494 Samurai Zombie Nation</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./495 Secret Ties.nes</path>
+		<name>495 Secret Ties</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./496 Seicross.nes</path>
+		<name>496 Seicross</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./497 Sesame Street Countdown.nes</path>
+		<name>497 Sesame Street Countdown</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./498 Shanghai 1.nes</path>
+		<name>498 Shanghai 1</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./499 Shanghai 2.nes</path>
+		<name>499 Shanghai 2</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+	<game>
+		<path>./500 Shatterhand.nes</path>
+		<name>500 Shatterhand</name>
+		<scrap name="HfsDB" date="20250117T032836" />
+	</game>
+</gameList>

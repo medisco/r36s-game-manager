@@ -1,0 +1,7 @@
+# General policy first — later rules win in .gitattributes.
+* text=auto eol=lf
+
+# Golden fixtures are byte-exact copies from a real SD card and must never be
+# normalised. psx.xml genuinely uses CRLF; rewriting it to LF would invalidate the
+# round-trip guarantee these files exist to prove.
+test/fixtures/** -text -diff

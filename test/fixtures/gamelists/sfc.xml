@@ -1,0 +1,3162 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./0001 Mortal Kombat.smc</path>
+		<name>0001 Mortal Kombat</name>
+		<image>./image/0001 Mortal Kombat.png</image>
+		
+	</game>
+	<game>
+		<path>./0002 Mortal Kombat 2.smc</path>
+		<name>0002 Mortal Kombat 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0002 Mortal Kombat 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0003 Mortal Kombat 3.smc</path>
+		<name>0003 Mortal Kombat 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0003 Mortal Kombat 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0004 Rockman X.smc</path>
+		<name>0004 Rockman X</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0004 Rockman X.png</image>
+		
+	</game>
+	<game>
+		<path>./0005 Rockman X 2.smc</path>
+		<name>0005 Rockman X 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0005 Rockman X 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0006 Rockman and Frudi.smc</path>
+		<name>0006 Rockman and Frudi</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0006 Rockman and Frudi.png</image>
+		
+	</game>
+	<game>
+		<path>./0007 Rockman football.smc</path>
+		<name>0007 Rockman football</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0007 Rockman football.png</image>
+		
+	</game>
+	<game>
+		<path>./0008 Super Street Fighter II.smc</path>
+		<name>0008 Super Street Fighter II</name>
+		<playcount>1</playcount>
+		<lastplayed>20190411T193458</lastplayed>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0008 Super Street Fighter II.png</image>
+		
+	</game>
+	<game>
+		<path>./0009 Super Street Fighter II - Recovery.smc</path>
+		<name>0009 Super Street Fighter II - Recovery</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0009 Super Street Fighter II - Recovery.png</image>
+		
+	</game>
+	<game>
+		<path>./0010 Super King Kong 1.smc</path>
+		<name>0010 Super King Kong 1</name>
+		<playcount>1</playcount>
+		<lastplayed>20190411T193637</lastplayed>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0010 Super King Kong 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0011 Super King Kong 2.sfc</path>
+		<name>0011 Super King Kong 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0011 Super King Kong 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0012 Super King Kong 3.sfc</path>
+		<name>0012 Super King Kong 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0012 Super King Kong 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0013 Star Kabi - Dream Journey.smc</path>
+		<name>0013 Star Kabi - Dream Journey</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0013 Star Kabi - Dream Journey.png</image>
+		
+	</game>
+	<game>
+		<path>./0014 Star of Kabi 3.smc</path>
+		<name>0014 Star of Kabi 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0014 Star of Kabi 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0015 Star Cards Super Premier Deluxe Edition.smc</path>
+		<name>0015 Star Cards Super Premier Deluxe Edition</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0015 Star Cards Super Premier Deluxe Edition.png</image>
+		
+	</game>
+	<game>
+		<path>./0016 Quick whirlwind (Chinese version).sfc</path>
+		<name>0016 Quick whirlwind (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0016 Quick whirlwind (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0017 Quick whirlwind 2.smc</path>
+		<name>0017 Quick whirlwind 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0017 Quick whirlwind 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0018 Quick whirlwind 5.smc</path>
+		<name>0018 Quick whirlwind 5</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0018 Quick whirlwind 5.png</image>
+		
+	</game>
+	<game>
+		<path>./0019 Final Fantasy 5 (Chinese version).sfc</path>
+		<name>0019 Final Fantasy 5 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0019 Final Fantasy 5 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0020 Final Fantasy 6 (Chinese version).sfc</path>
+		<name>0020 Final Fantasy 6 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0020 Final Fantasy 6 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0021 Dragon Quest 6 (Chinese version).sfc</path>
+		<name>0021 Dragon Quest 6 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0021 Dragon Quest 6 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0022 Reloaded Marines Returns (Chinese version).sfc</path>
+		<name>0022 Reloaded Marines Returns (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0022 Reloaded Marines Returns (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0023 Romantic Sharjah 3 (Chinese version).sfc</path>
+		<name>0023 Romantic Sharjah 3 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0023 Romantic Sharjah 3 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0024 Magical Machine God 1 (Chinese version).sfc</path>
+		<name>0024 Magical Machine God 1 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0024 Magical Machine God 1 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0025 Time and Space Tour (Chinese version).sfc</path>
+		<name>0025 Time and Space Tour (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0025 Time and Space Tour (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0026 Electric fine (Chinese version).sfc</path>
+		<name>0026 Electric fine (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0026 Electric fine (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0027 Frontline task (Chinese version).sfc</path>
+		<name>0027 Frontline task (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0027 Frontline task (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0028 Langurissa (Chinese version).sfc</path>
+		<name>0028 Langurissa (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0028 Langurissa (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0029 Slam Dunk 2 (Chinese version).sfc</path>
+		<name>0029 Slam Dunk 2 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0029 Slam Dunk 2 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0030 Angel Wing 5 (Chinese version).sfc</path>
+		<name>0030 Angel Wing 5 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0030 Angel Wing 5 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0031 Beidou Shenquan 7 (Chinese version).sfc</path>
+		<name>0031 Beidou Shenquan 7 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0031 Beidou Shenquan 7 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0032 Swallowing the world (Chinese version).sfc</path>
+		<name>0032 Swallowing the world (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0032 Swallowing the world (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0033 Three Kingdoms 3 (Chinese version).sfc</path>
+		<name>0033 Three Kingdoms 3 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0033 Three Kingdoms 3 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0034 Yokoyama Glory Three Kingdoms (Chinese version).sfc</path>
+		<name>0034 Yokoyama Glory Three Kingdoms (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0034 Yokoyama Glory Three Kingdoms (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0035 Ghost Boy - Fighting Thunder (Chinese version).sfc</path>
+		<name>0035 Ghost Boy - Fighting Thunder (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0035 Ghost Boy - Fighting Thunder (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0036 Dragon Ball Z Super Goku Pass - Surprise (Chinese version).sfc</path>
+		<name>0036 Dragon Ball Z Super Goku Pass - Surprise (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0036 Dragon Ball Z Super Goku Pass - Surprise (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0037 The Galaxy Warring States Group (Chinese version).sfc</path>
+		<name>0037 The Galaxy Warring States Group (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0037 The Galaxy Warring States Group (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0038 Cut3 (Chinese version).sfc</path>
+		<name>0038 Cut3 (Chinese version)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0038 Cut3 (Chinese version).png</image>
+		
+	</game>
+	<game>
+		<path>./0039 Teenage Mutant Ninja Turtle.sfc</path>
+		<name>0039 Teenage Mutant Ninja Turtle</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0039 Teenage Mutant Ninja Turtle.png</image>
+		
+	</game>
+	<game>
+		<path>./0040 Teenage Mutant Ninja Turtles 4.sfc</path>
+		<name>0040 Teenage Mutant Ninja Turtles 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0040 Teenage Mutant Ninja Turtles 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0041 Sonic speed striker.smc</path>
+		<name>0041 Sonic speed striker</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0041 Sonic speed striker.png</image>
+		
+	</game>
+	<game>
+		<path>./0042 Sonic Quick Strike 2.smc</path>
+		<name>0042 Sonic Quick Strike 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0042 Sonic Quick Strike 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0043 Shaped vs. Iron Warrior.smc</path>
+		<name>0043 Shaped vs. Iron Warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0043 Shaped vs. Iron Warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./0044 Alien 3.smc</path>
+		<name>0044 Alien 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0044 Alien 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0045 Theater 88.smc</path>
+		<name>0045 Theater 88</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0045 Theater 88.png</image>
+		
+	</game>
+	<game>
+		<path>./0046 Super double dragon.smc</path>
+		<name>0046 Super double dragon</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0046 Super double dragon.png</image>
+		
+	</game>
+	<game>
+		<path>./0047 Double dragon 5.smc</path>
+		<name>0047 Double dragon 5</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0047 Double dragon 5.png</image>
+		
+	</game>
+	<game>
+		<path>./0048 Ninja Dragon Sword.smc</path>
+		<name>0048 Ninja Dragon Sword</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0048 Ninja Dragon Sword.png</image>
+		
+	</game>
+	<game>
+		<path>./0049 Legend of Salda.smc</path>
+		<name>0049 Legend of Salda</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0049 Legend of Salda.png</image>
+		
+	</game>
+	<game>
+		<path>./0050 Hungry Wolf Legend 2.smc</path>
+		<name>0050 Hungry Wolf Legend 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0050 Hungry Wolf Legend 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0051 Hungry Wolf Legend Special Edition.smc</path>
+		<name>0051 Hungry Wolf Legend Special Edition</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0051 Hungry Wolf Legend Special Edition.png</image>
+		
+	</game>
+	<game>
+		<path>./0052 Ninja Frog and Double Dragon.smc</path>
+		<name>0052 Ninja Frog and Double Dragon</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0052 Ninja Frog and Double Dragon.png</image>
+		
+	</game>
+	<game>
+		<path>./0053 Ninja frog.sfc</path>
+		<name>0053 Ninja frog</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0053 Ninja frog.png</image>
+		
+	</game>
+	<game>
+		<path>./0054 Ranch Story.smc</path>
+		<name>0054 Ranch Story</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0054 Ranch Story.png</image>
+		
+	</game>
+	<game>
+		<path>./0055 Castlevania X Chronicles.smc</path>
+		<name>0055 Castlevania X Chronicles</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0055 Castlevania X Chronicles.png</image>
+		
+	</game>
+	<game>
+		<path>./0056 Castlevania 4.smc</path>
+		<name>0056 Castlevania 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0056 Castlevania 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0057 Amazing Spider-Man - Deadly Enemy.smc</path>
+		<name>0057 Amazing Spider-Man - Deadly Enemy</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0057 Amazing Spider-Man - Deadly Enemy.png</image>
+		
+	</game>
+	<game>
+		<path>./0058 Spiderman and Vicious - Massacre.smc</path>
+		<name>0058 Spiderman and Vicious - Massacre</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0058 Spiderman and Vicious - Massacre.png</image>
+		
+	</game>
+	<game>
+		<path>./0059 Spiderman.smc</path>
+		<name>0059 Spiderman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0059 Spiderman.png</image>
+		
+	</game>
+	<game>
+		<path>./0060 X-Men - Variant Endings.sfc</path>
+		<name>0060 X-Men - Variant Endings</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0060 X-Men - Variant Endings.png</image>
+		
+	</game>
+	<game>
+		<path>./0061 Wolverine.sfc</path>
+		<name>0061 Wolverine</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0061 Wolverine.png</image>
+		
+	</game>
+	<game>
+		<path>./0062 Superman - life in the dead.smc</path>
+		<name>0062 Superman - life in the dead</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0062 Superman - life in the dead.png</image>
+		
+	</game>
+	<game>
+		<path>./0063 Lightning Superman.sfc</path>
+		<name>0063 Lightning Superman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0063 Lightning Superman.png</image>
+		
+	</game>
+	<game>
+		<path>./0064 Justice Superman vs. Justice.smc</path>
+		<name>0064 Justice Superman vs. Justice</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0064 Justice Superman vs. Justice.png</image>
+		
+	</game>
+	<game>
+		<path>./0065 Wheel of time.smc</path>
+		<name>0065 Wheel of time</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0065 Wheel of time.png</image>
+		
+	</game>
+	<game>
+		<path>./0066 Machine Warrior 3.smc</path>
+		<name>0066 Machine Warrior 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0066 Machine Warrior 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0067 Machine Warrior VS Terminator.smc</path>
+		<name>0067 Machine Warrior VS Terminator</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0067 Machine Warrior VS Terminator.png</image>
+		
+	</game>
+	<game>
+		<path>./0068 Devil Terminator 2 - Judgment Day.smc</path>
+		<name>0068 Devil Terminator 2 - Judgment Day</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0068 Devil Terminator 2 - Judgment Day.png</image>
+		
+	</game>
+	<game>
+		<path>./0069 Bomb superman.smc</path>
+		<name>0069 Bomb superman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0069 Bomb superman.png</image>
+		
+	</game>
+	<game>
+		<path>./0070 Bomb Superman 2.smc</path>
+		<name>0070 Bomb Superman 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0070 Bomb Superman 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0071 Bomb Superman 3.smc</path>
+		<name>0071 Bomb Superman 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0071 Bomb Superman 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0072 Bomb Superman 4.sfc</path>
+		<name>0072 Bomb Superman 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0072 Bomb Superman 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0073 Bomb Superman 5.smc</path>
+		<name>0073 Bomb Superman 5</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0073 Bomb Superman 5.png</image>
+		
+	</game>
+	<game>
+		<path>./0074 Bomb Superman Puzzle.smc</path>
+		<name>0074 Bomb Superman Puzzle</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0074 Bomb Superman Puzzle.png</image>
+		
+	</game>
+	<game>
+		<path>./0075 Bomb superman square.smc</path>
+		<name>0075 Bomb superman square</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0075 Bomb superman square.png</image>
+		
+	</game>
+	<game>
+		<path>./0076 Aretha.smc</path>
+		<name>0076 Aretha</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0076 Aretha.png</image>
+		
+	</game>
+	<game>
+		<path>./0077 Aretha 2.smc</path>
+		<name>0077 Aretha 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0077 Aretha 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0078 Forever Batman.smc</path>
+		<name>0078 Forever Batman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0078 Forever Batman.png</image>
+		
+	</game>
+	<game>
+		<path>./0079 Batman and Robin Adventures.smc</path>
+		<name>0079 Batman and Robin Adventures</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0079 Batman and Robin Adventures.png</image>
+		
+	</game>
+	<game>
+		<path>./0080 Batman reproduces the rivers and lakes.smc</path>
+		<name>0080 Batman reproduces the rivers and lakes</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0080 Batman reproduces the rivers and lakes.png</image>
+		
+	</game>
+	<game>
+		<path>./0081 Top racing 1.smc</path>
+		<name>0081 Top racing 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0081 Top racing 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0082 Top racing 2.smc</path>
+		<name>0082 Top racing 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0082 Top racing 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0083 Top racing car 3000.smc</path>
+		<name>0083 Top racing car 3000</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0083 Top racing car 3000.png</image>
+		
+	</game>
+	<game>
+		<path>./0084 Demon Village rumor - heraldic articles.smc</path>
+		<name>0084 Demon Village rumor - heraldic articles</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0084 Demon Village rumor - heraldic articles.png</image>
+		
+	</game>
+	<game>
+		<path>./0085 Super Devils Village.smc</path>
+		<name>0085 Super Devils Village</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0085 Super Devils Village.png</image>
+		
+	</game>
+	<game>
+		<path>./0086 Super Adventure Island 1.sfc</path>
+		<name>0086 Super Adventure Island 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0086 Super Adventure Island 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0087 Super Adventure Island 2.sfc</path>
+		<name>0087 Super Adventure Island 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0087 Super Adventure Island 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0088 Marvel Superhero - Battle of the Secret.smc</path>
+		<name>0088 Marvel Superhero - Battle of the Secret</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0088 Marvel Superhero - Battle of the Secret.png</image>
+		
+	</game>
+	<game>
+		<path>./0089 Charles Boxing.smc</path>
+		<name>0089 Charles Boxing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0089 Charles Boxing.png</image>
+		
+	</game>
+	<game>
+		<path>./0090 Charles Boxing 2.smc</path>
+		<name>0090 Charles Boxing 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0090 Charles Boxing 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0091 Classic King Kong 1.smc</path>
+		<name>0091 Classic King Kong 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0091 Classic King Kong 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0092 Super Tetris 3.smc</path>
+		<name>0092 Super Tetris 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0092 Super Tetris 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0093 Russian flash square 2.smc</path>
+		<name>0093 Russian flash square 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0093 Russian flash square 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0094 Jerry Kid.smc</path>
+		<name>0094 Jerry Kid</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0094 Jerry Kid.png</image>
+		
+	</game>
+	<game>
+		<path>./0095 Jerry Kid 2.smc</path>
+		<name>0095 Jerry Kid 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0095 Jerry Kid 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0096 Wild commando.smc</path>
+		<name>0096 Wild commando</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0096 Wild commando.png</image>
+		
+	</game>
+	<game>
+		<path>./0097 Galaxy Flyer - Secret Mission.smc</path>
+		<name>0097 Galaxy Flyer - Secret Mission</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0097 Galaxy Flyer - Secret Mission.png</image>
+		
+	</game>
+	<game>
+		<path>./0098 Reza attack 1.smc</path>
+		<name>0098 Reza attack 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0098 Reza attack 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0099 Raisa attack 2.smc</path>
+		<name>0099 Raisa attack 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0099 Raisa attack 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0100 Thunder Mission 1.smc</path>
+		<name>0100 Thunder Mission 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0100 Thunder Mission 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0101 Thunder mission rumor.smc</path>
+		<name>0101 Thunder mission rumor</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0101 Thunder mission rumor.png</image>
+		
+	</game>
+	<game>
+		<path>./0102 Dinosaurs Team - Movie Edition.smc</path>
+		<name>0102 Dinosaurs Team - Movie Edition</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0102 Dinosaurs Team - Movie Edition.png</image>
+		
+	</game>
+	<game>
+		<path>./0103 Dinosaurs Team - King Kong vs..sfc</path>
+		<name>0103 Dinosaurs Team - King Kong vs.</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0103 Dinosaurs Team - King Kong vs..png</image>
+		
+	</game>
+	<game>
+		<path>./0104 Dinosaur team racing.sfc</path>
+		<name>0104 Dinosaur team racing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0104 Dinosaur team racing.png</image>
+		
+	</game>
+	<game>
+		<path>./0105 Dragon Warrior 1.smc</path>
+		<name>0105 Dragon Warrior 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0105 Dragon Warrior 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0106 Dragon Warrior 2.smc</path>
+		<name>0106 Dragon Warrior 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0106 Dragon Warrior 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0107 Super shaped fighter.sfc</path>
+		<name>0107 Super shaped fighter</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0107 Super shaped fighter.png</image>
+		
+	</game>
+	<game>
+		<path>./0108 Super Shaped Fighter 3.smc</path>
+		<name>0108 Super Shaped Fighter 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0108 Super Shaped Fighter 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0109 Flying dragon.smc</path>
+		<name>0109 Flying dragon</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0109 Flying dragon.png</image>
+		
+	</game>
+	<game>
+		<path>./0110 Star Wars 5 - Empire counterattack.smc</path>
+		<name>0110 Star Wars 5 - Empire counterattack</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0110 Star Wars 5 - Empire counterattack.png</image>
+		
+	</game>
+	<game>
+		<path>./0111 Star Wars 6 - Jedi Counterattack.smc</path>
+		<name>0111 Star Wars 6 - Jedi Counterattack</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0111 Star Wars 6 - Jedi Counterattack.png</image>
+		
+	</game>
+	<game>
+		<path>./0112 Captain America.smc</path>
+		<name>0112 Captain America</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0112 Captain America.png</image>
+		
+	</game>
+	<game>
+		<path>./0113 Appeal order.smc</path>
+		<name>0113 Appeal order</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0113 Appeal order.png</image>
+		
+	</game>
+	<game>
+		<path>./0114 Snoopy concert.smc</path>
+		<name>0114 Snoopy concert</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0114 Snoopy concert.png</image>
+		
+	</game>
+	<game>
+		<path>./0115 Hulk.sfc</path>
+		<name>0115 Hulk</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0115 Hulk.png</image>
+		
+	</game>
+	<game>
+		<path>./0116 Jurassic Park.sfc</path>
+		<name>0116 Jurassic Park</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0116 Jurassic Park.png</image>
+		
+	</game>
+	<game>
+		<path>./0117 Jurassic Park 2.smc</path>
+		<name>0117 Jurassic Park 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0117 Jurassic Park 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0118 Aladdin.sfc</path>
+		<name>0118 Aladdin</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0118 Aladdin.png</image>
+		
+	</game>
+	<game>
+		<path>./0119 Jungle prince.smc</path>
+		<name>0119 Jungle prince</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0119 Jungle prince.png</image>
+		
+	</game>
+	<game>
+		<path>./0120 Cartoon highlights.smc</path>
+		<name>0120 Cartoon highlights</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0120 Cartoon highlights.png</image>
+		
+	</game>
+	<game>
+		<path>./0121 Lion king.sfc</path>
+		<name>0121 Lion king</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0121 Lion king.png</image>
+		
+	</game>
+	<game>
+		<path>./0122 Tom and Jerry.smc</path>
+		<name>0122 Tom and Jerry</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0122 Tom and Jerry.png</image>
+		
+	</game>
+	<game>
+		<path>./0123 Bunny.smc</path>
+		<name>0123 Bunny</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0123 Bunny.png</image>
+		
+	</game>
+	<game>
+		<path>./0124 Naughty rabbit adventure.smc</path>
+		<name>0124 Naughty rabbit adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0124 Naughty rabbit adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0125 Toy Story.smc</path>
+		<name>0125 Toy Story</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0125 Toy Story.png</image>
+		
+	</game>
+	<game>
+		<path>./0126 Disney cartoon basketball.smc</path>
+		<name>0126 Disney cartoon basketball</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0126 Disney cartoon basketball.png</image>
+		
+	</game>
+	<game>
+		<path>./0127 Goofy dog pirate island adventure.smc</path>
+		<name>0127 Goofy dog pirate island adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0127 Goofy dog pirate island adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0128 Duffy Duck - Mars Mission.smc</path>
+		<name>0128 Duffy Duck - Mars Mission</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0128 Duffy Duck - Mars Mission.png</image>
+		
+	</game>
+	<game>
+		<path>./0129 Mickey Mouse.sfc</path>
+		<name>0129 Mickey Mouse</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0129 Mickey Mouse.png</image>
+		
+	</game>
+	<game>
+		<path>./0130 Mickey Mouse's ultimate challenge.sfc</path>
+		<name>0130 Mickey Mouse's ultimate challenge</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0130 Mickey Mouse's ultimate challenge.png</image>
+		
+	</game>
+	<game>
+		<path>./0131 Mickey Mouse and Donald Duck 3.smc</path>
+		<name>0131 Mickey Mouse and Donald Duck 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0131 Mickey Mouse and Donald Duck 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0132 Pinocchio.sfc</path>
+		<name>0132 Pinocchio</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0132 Pinocchio.png</image>
+		
+	</game>
+	<game>
+		<path>./0133 Angel Wings 4.smc</path>
+		<name>0133 Angel Wings 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0133 Angel Wings 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0134 Warrior 1.smc</path>
+		<name>0134 Warrior 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0134 Warrior 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0135 The earthworm Jim 2.smc</path>
+		<name>0135 The earthworm Jim 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0135 The earthworm Jim 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0136 Battle primitive 1.sfc</path>
+		<name>0136 Battle primitive 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0136 Battle primitive 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0137 Battle primitive 2.sfc</path>
+		<name>0137 Battle primitive 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0137 Battle primitive 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0138 Super original.sfc</path>
+		<name>0138 Super original</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0138 Super original.png</image>
+		
+	</game>
+	<game>
+		<path>./0139 Space Vikings 1.smc</path>
+		<name>0139 Space Vikings 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0139 Space Vikings 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0140 Space Viking 2.smc</path>
+		<name>0140 Space Viking 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0140 Space Viking 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0141 Odd strange world 1.smc</path>
+		<name>0141 Odd strange world 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0141 Odd strange world 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0142 Odd strange world 2-month night grass.sfc</path>
+		<name>0142 Odd strange world 2-month night grass</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0142 Odd strange world 2-month night grass.png</image>
+		
+	</game>
+	<game>
+		<path>./0143 Thief Wuyouweimen 3.smc</path>
+		<name>0143 Thief Wuyouweimen 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0143 Thief Wuyouweimen 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0144 Thief Wu Youwei 4.smc</path>
+		<name>0144 Thief Wu Youwei 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0144 Thief Wu Youwei 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0145 Four Mad God Wars 1.smc</path>
+		<name>0145 Four Mad God Wars 1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0145 Four Mad God Wars 1.png</image>
+		
+	</game>
+	<game>
+		<path>./0146 Four Mad God Wars 2.smc</path>
+		<name>0146 Four Mad God Wars 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0146 Four Mad God Wars 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0147 Yu Yu White Book.smc</path>
+		<name>0147 Yu Yu White Book</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0147 Yu Yu White Book.png</image>
+		
+	</game>
+	<game>
+		<path>./0148 Yu Yu Bai Shu - the strongest biography of the devil.smc</path>
+		<name>0148 Yu Yu Bai Shu - the strongest biography of the devil</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0148 Yu Yu Bai Shu - the strongest biography of the devil.png</image>
+		
+	</game>
+	<game>
+		<path>./0149 Yuyou White Book - Special Article.smc</path>
+		<name>0149 Yuyou White Book - Special Article</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0149 Yuyou White Book - Special Article.png</image>
+		
+	</game>
+	<game>
+		<path>./0150 Simulated city.sfc</path>
+		<name>0150 Simulated city</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0150 Simulated city.png</image>
+		
+	</game>
+	<game>
+		<path>./0151 Simulated City 2000.smc</path>
+		<name>0151 Simulated City 2000</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0151 Simulated City 2000.png</image>
+		
+	</game>
+	<game>
+		<path>./0152 Spell.smc</path>
+		<name>0152 Spell</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0152 Spell.png</image>
+		
+	</game>
+	<game>
+		<path>./0153 Deadly weapon.smc</path>
+		<name>0153 Deadly weapon</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0153 Deadly weapon.png</image>
+		
+	</game>
+	<game>
+		<path>./0154 Galaxy Ranger.smc</path>
+		<name>0154 Galaxy Ranger</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0154 Galaxy Ranger.png</image>
+		
+	</game>
+	<game>
+		<path>./0155 WWF Wrestling Wars.smc</path>
+		<name>0155 WWF Wrestling Wars</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0155 WWF Wrestling Wars.png</image>
+		
+	</game>
+	<game>
+		<path>./0156 Bergman.smc</path>
+		<name>0156 Bergman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0156 Bergman.png</image>
+		
+	</game>
+	<game>
+		<path>./0157 Madden NBA Basketball - Athletics.smc</path>
+		<name>0157 Madden NBA Basketball - Athletics</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0157 Madden NBA Basketball - Athletics.png</image>
+		
+	</game>
+	<game>
+		<path>./0158 Holy Dragon War.smc</path>
+		<name>0158 Holy Dragon War</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0158 Holy Dragon War.png</image>
+		
+	</game>
+	<game>
+		<path>./0159 Earth adventure.smc</path>
+		<name>0159 Earth adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0159 Earth adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0160 Creation of heaven and earth.smc</path>
+		<name>0160 Creation of heaven and earth</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0160 Creation of heaven and earth.png</image>
+		
+	</game>
+	<game>
+		<path>./0161 Dinosaur fighting.sfc</path>
+		<name>0161 Dinosaur fighting</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0161 Dinosaur fighting.png</image>
+		
+	</game>
+	<game>
+		<path>./0162 Weapon Master.sfc</path>
+		<name>0162 Weapon Master</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0162 Weapon Master.png</image>
+		
+	</game>
+	<game>
+		<path>./0163 Bell tower.smc</path>
+		<name>0163 Bell tower</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0163 Bell tower.png</image>
+		
+	</game>
+	<game>
+		<path>./0164 Galaxy Warrior - Mitterrod.sfc</path>
+		<name>0164 Galaxy Warrior - Mitterrod</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0164 Galaxy Warrior - Mitterrod.png</image>
+		
+	</game>
+	<game>
+		<path>./0165 Shining.smc</path>
+		<name>0165 Shining</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0165 Shining.png</image>
+		
+	</game>
+	<game>
+		<path>./0166 Evanescent darkness.sfc</path>
+		<name>0166 Evanescent darkness</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0166 Evanescent darkness.png</image>
+		
+	</game>
+	<game>
+		<path>./0167 Xilin.sfc</path>
+		<name>0167 Xilin</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0167 Xilin.png</image>
+		
+	</game>
+	<game>
+		<path>./0168 FIFA Football Match 98.smc</path>
+		<name>0168 FIFA Football Match 98</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0168 FIFA Football Match 98.png</image>
+		
+	</game>
+	<game>
+		<path>./0169 Shura Warrior - Steel.smc</path>
+		<name>0169 Shura Warrior - Steel</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0169 Shura Warrior - Steel.png</image>
+		
+	</game>
+	<game>
+		<path>./0170 Indiana Jones Adventure.smc</path>
+		<name>0170 Indiana Jones Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0170 Indiana Jones Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0171 Snoopy Haunted House Adventure.smc</path>
+		<name>0171 Snoopy Haunted House Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0171 Snoopy Haunted House Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0172 back to the start.smc</path>
+		<name>0172 back to the start</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0172 back to the start.png</image>
+		
+	</game>
+	<game>
+		<path>./0173 Babis.smc</path>
+		<name>0173 Babis</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0173 Babis.png</image>
+		
+	</game>
+	<game>
+		<path>./0174 Modern sacred.smc</path>
+		<name>0174 Modern sacred</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0174 Modern sacred.png</image>
+		
+	</game>
+	<game>
+		<path>./0175 Invincible single wheeler.sfc</path>
+		<name>0175 Invincible single wheeler</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0175 Invincible single wheeler.png</image>
+		
+	</game>
+	<game>
+		<path>./0176 Future water world.sfc</path>
+		<name>0176 Future water world</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0176 Future water world.png</image>
+		
+	</game>
+	<game>
+		<path>./0177 Maniac knight.smc</path>
+		<name>0177 Maniac knight</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0177 Maniac knight.png</image>
+		
+	</game>
+	<game>
+		<path>./0178 Pig younger Halloween adventure.sfc</path>
+		<name>0178 Pig younger Halloween adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0178 Pig younger Halloween adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0179 Maya Adventure.smc</path>
+		<name>0179 Maya Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0179 Maya Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0180 Gaia Fantasy.smc</path>
+		<name>0180 Gaia Fantasy</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0180 Gaia Fantasy.png</image>
+		
+	</game>
+	<game>
+		<path>./0181 Western Star.sfc</path>
+		<name>0181 Western Star</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0181 Western Star.png</image>
+		
+	</game>
+	<game>
+		<path>./0182 Super boxing.smc</path>
+		<name>0182 Super boxing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0182 Super boxing.png</image>
+		
+	</game>
+	<game>
+		<path>./0183 Urban attack.sfc</path>
+		<name>0183 Urban attack</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0183 Urban attack.png</image>
+		
+	</game>
+	<game>
+		<path>./0184 Metal robot battle.sfc</path>
+		<name>0184 Metal robot battle</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0184 Metal robot battle.png</image>
+		
+	</game>
+	<game>
+		<path>./0185 Fishing Taro.sfc</path>
+		<name>0185 Fishing Taro</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0185 Fishing Taro.png</image>
+		
+	</game>
+	<game>
+		<path>./0186 Zero commando.sfc</path>
+		<name>0186 Zero commando</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0186 Zero commando.png</image>
+		
+	</game>
+	<game>
+		<path>./0187 Magic bubble 2.smc</path>
+		<name>0187 Magic bubble 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0187 Magic bubble 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0188 Dragon King Five Fighters.smc</path>
+		<name>0188 Dragon King Five Fighters</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0188 Dragon King Five Fighters.png</image>
+		
+	</game>
+	<game>
+		<path>./0189 4.6 billion years of story.smc</path>
+		<name>0189 4.6 billion years of story</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0189 4.6 billion years of story.png</image>
+		
+	</game>
+	<game>
+		<path>./0190 GO!GO! Devil Boy.sfc</path>
+		<name>0190 GO!GO! Devil Boy</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0190 GO!GO! Devil Boy.png</image>
+		
+	</game>
+	<game>
+		<path>./0191 Doraemon 4.sfc</path>
+		<name>0191 Doraemon 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0191 Doraemon 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0192 Knights.smc</path>
+		<name>0192 Knights</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0192 Knights.png</image>
+		
+	</game>
+	<game>
+		<path>./0193 Monopoly 2.smc</path>
+		<name>0193 Monopoly 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0193 Monopoly 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0194 Granville Ice Hockey.sfc</path>
+		<name>0194 Granville Ice Hockey</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0194 Granville Ice Hockey.png</image>
+		
+	</game>
+	<game>
+		<path>./0195 Ninja warrior.sfc</path>
+		<name>0195 Ninja warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0195 Ninja warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./0196 Tima and Peng Peng.sfc</path>
+		<name>0196 Tima and Peng Peng</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0196 Tima and Peng Peng.png</image>
+		
+	</game>
+	<game>
+		<path>./0197 Beavis and big egg.smc</path>
+		<name>0197 Beavis and big egg</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0197 Beavis and big egg.png</image>
+		
+	</game>
+	<game>
+		<path>./0198 Royal Knights.smc</path>
+		<name>0198 Royal Knights</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0198 Royal Knights.png</image>
+		
+	</game>
+	<game>
+		<path>./0199 Beautiful new world 2.smc</path>
+		<name>0199 Beautiful new world 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0199 Beautiful new world 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0200 Super Robot Wars EX.smc</path>
+		<name>0200 Super Robot Wars EX</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0200 Super Robot Wars EX.png</image>
+		
+	</game>
+	<game>
+		<path>./0201 Super Baseball 2020.smc</path>
+		<name>0201 Super Baseball 2020</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0201 Super Baseball 2020.png</image>
+		
+	</game>
+	<game>
+		<path>./0202 Football kid.sfc</path>
+		<name>0202 Football kid</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0202 Football kid.png</image>
+		
+	</game>
+	<game>
+		<path>./0203 Iron Eagle Warrior.smc</path>
+		<name>0203 Iron Eagle Warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0203 Iron Eagle Warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./0204 Adams.sfc</path>
+		<name>0204 Adams</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0204 Adams.png</image>
+		
+	</game>
+	<game>
+		<path>./0205 Zombie neighbor.smc</path>
+		<name>0205 Zombie neighbor</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0205 Zombie neighbor.png</image>
+		
+	</game>
+	<game>
+		<path>./0206 Champion billiard.sfc</path>
+		<name>0206 Champion billiard</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0206 Champion billiard.png</image>
+		
+	</game>
+	<game>
+		<path>./0207 Creation of the world.smc</path>
+		<name>0207 Creation of the world</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0207 Creation of the world.png</image>
+		
+	</game>
+	<game>
+		<path>./0208 International superstar football.smc</path>
+		<name>0208 International superstar football</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0208 International superstar football.png</image>
+		
+	</game>
+	<game>
+		<path>./0209 Tank Battle 2.smc</path>
+		<name>0209 Tank Battle 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0209 Tank Battle 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0210 Sky Warrior - King Kalou.smc</path>
+		<name>0210 Sky Warrior - King Kalou</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0210 Sky Warrior - King Kalou.png</image>
+		
+	</game>
+	<game>
+		<path>./0211 Tianlong.sfc</path>
+		<name>0211 Tianlong</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0211 Tianlong.png</image>
+		
+	</game>
+	<game>
+		<path>./0212 Space fighter 2.smc</path>
+		<name>0212 Space fighter 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0212 Space fighter 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0213 Space master.sfc</path>
+		<name>0213 Space master</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0213 Space master.png</image>
+		
+	</game>
+	<game>
+		<path>./0214 Evil sword.smc</path>
+		<name>0214 Evil sword</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0214 Evil sword.png</image>
+		
+	</game>
+	<game>
+		<path>./0215 Combat submarine.sfc</path>
+		<name>0215 Combat submarine</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0215 Combat submarine.png</image>
+		
+	</game>
+	<game>
+		<path>./0216 Lemmings.smc</path>
+		<name>0216 Lemmings</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0216 Lemmings.png</image>
+		
+	</game>
+	<game>
+		<path>./0217 Sunset knight.smc</path>
+		<name>0217 Sunset knight</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0217 Sunset knight.png</image>
+		
+	</game>
+	<game>
+		<path>./0218 Motorized armor.smc</path>
+		<name>0218 Motorized armor</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0218 Motorized armor.png</image>
+		
+	</game>
+	<game>
+		<path>./0219 Squirrel adventure.sfc</path>
+		<name>0219 Squirrel adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0219 Squirrel adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0220 Desert storm.smc</path>
+		<name>0220 Desert storm</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0220 Desert storm.png</image>
+		
+	</game>
+	<game>
+		<path>./0221 Mars Rat Racing.smc</path>
+		<name>0221 Mars Rat Racing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0221 Mars Rat Racing.png</image>
+		
+	</game>
+	<game>
+		<path>./0222 Rocket knight.smc</path>
+		<name>0222 Rocket knight</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0222 Rocket knight.png</image>
+		
+	</game>
+	<game>
+		<path>./0223 Yujia Bear Adventure.sfc</path>
+		<name>0223 Yujia Bear Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0223 Yujia Bear Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0224 Crazy big shot.smc</path>
+		<name>0224 Crazy big shot</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0224 Crazy big shot.png</image>
+		
+	</game>
+	<game>
+		<path>./0225 True treasure beads kid.smc</path>
+		<name>0225 True treasure beads kid</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0225 True treasure beads kid.png</image>
+		
+	</game>
+	<game>
+		<path>./0226 The Dark Age of the Pig Warrior.sfc</path>
+		<name>0226 The Dark Age of the Pig Warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0226 The Dark Age of the Pig Warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./0227 Pink Silly Leopard - Hollywood Adventure.sfc</path>
+		<name>0227 Pink Silly Leopard - Hollywood Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0227 Pink Silly Leopard - Hollywood Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0228 Fancy billiards.smc</path>
+		<name>0228 Fancy billiards</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0228 Fancy billiards.png</image>
+		
+	</game>
+	<game>
+		<path>./0229 Captain Hook.sfc</path>
+		<name>0229 Captain Hook</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0229 Captain Hook.png</image>
+		
+	</game>
+	<game>
+		<path>./0230 Ant warrior.sfc</path>
+		<name>0230 Ant warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0230 Ant warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./0231 Super Dream Warrior 4.sfc</path>
+		<name>0231 Super Dream Warrior 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0231 Super Dream Warrior 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0232 Simpsons family - the nightmare of the tyrant.smc</path>
+		<name>0232 Simpsons family - the nightmare of the tyrant</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0232 Simpsons family - the nightmare of the tyrant.png</image>
+		
+	</game>
+	<game>
+		<path>./0233 Next door devil.sfc</path>
+		<name>0233 Next door devil</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0233 Next door devil.png</image>
+		
+	</game>
+	<game>
+		<path>./0234 Galaxy Storm.smc</path>
+		<name>0234 Galaxy Storm</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0234 Galaxy Storm.png</image>
+		
+	</game>
+	<game>
+		<path>./0235 Sonic rat adventure.sfc</path>
+		<name>0235 Sonic rat adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0235 Sonic rat adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0236 Dark eagle.smc</path>
+		<name>0236 Dark eagle</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0236 Dark eagle.png</image>
+		
+	</game>
+	<game>
+		<path>./0237 Triangle shooting square.sfc</path>
+		<name>0237 Triangle shooting square</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0237 Triangle shooting square.png</image>
+		
+	</game>
+	<game>
+		<path>./0238 Congo boy.smc</path>
+		<name>0238 Congo boy</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0238 Congo boy.png</image>
+		
+	</game>
+	<game>
+		<path>./0239 Superman Eggs - Going to the future.sfc</path>
+		<name>0239 Superman Eggs - Going to the future</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0239 Superman Eggs - Going to the future.png</image>
+		
+	</game>
+	<game>
+		<path>./0240 Salted Egg Superman 7.smc</path>
+		<name>0240 Salted Egg Superman 7</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0240 Salted Egg Superman 7.png</image>
+		
+	</game>
+	<game>
+		<path>./0241 Altman.sfc</path>
+		<name>0241 Altman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0241 Altman.png</image>
+		
+	</game>
+	<game>
+		<path>./0242 Cyclone robot.sfc</path>
+		<name>0242 Cyclone robot</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0242 Cyclone robot.png</image>
+		
+	</game>
+	<game>
+		<path>./0243 TV fighter.sfc</path>
+		<name>0243 TV fighter</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0243 TV fighter.png</image>
+		
+	</game>
+	<game>
+		<path>./0244 Stereo jump box 3.sfc</path>
+		<name>0244 Stereo jump box 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0244 Stereo jump box 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0245 Super bowling.sfc</path>
+		<name>0245 Super bowling</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0245 Super bowling.png</image>
+		
+	</game>
+	<game>
+		<path>./0246 Super helicopter 3.smc</path>
+		<name>0246 Super helicopter 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0246 Super helicopter 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0247 Send newsboy 2.smc</path>
+		<name>0247 Send newsboy 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0247 Send newsboy 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0248 Alien.sfc</path>
+		<name>0248 Alien</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0248 Alien.png</image>
+		
+	</game>
+	<game>
+		<path>./0249 Frog crossing the street.smc</path>
+		<name>0249 Frog crossing the street</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0249 Frog crossing the street.png</image>
+		
+	</game>
+	<game>
+		<path>./0250 SD Hero Challenge 4.smc</path>
+		<name>0250 SD Hero Challenge 4</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0250 SD Hero Challenge 4.png</image>
+		
+	</game>
+	<game>
+		<path>./0251 SD up to G century - beyond the world.smc</path>
+		<name>0251 SD up to G century - beyond the world</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0251 SD up to G century - beyond the world.png</image>
+		
+	</game>
+	<game>
+		<path>./0252 King Arthur World.smc</path>
+		<name>0252 King Arthur World</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0252 King Arthur World.png</image>
+		
+	</game>
+	<game>
+		<path>./0253 Genesis 6.smc</path>
+		<name>0253 Genesis 6</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0253 Genesis 6.png</image>
+		
+	</game>
+	<game>
+		<path>./0254 Moving book factory.smc</path>
+		<name>0254 Moving book factory</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0254 Moving book factory.png</image>
+		
+	</game>
+	<game>
+		<path>./0255 Doramie's fantasy.smc</path>
+		<name>0255 Doramie's fantasy</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0255 Doramie's fantasy.png</image>
+		
+	</game>
+	<game>
+		<path>./0256 Lucky Luke - Western Shootout.smc</path>
+		<name>0256 Lucky Luke - Western Shootout</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0256 Lucky Luke - Western Shootout.png</image>
+		
+	</game>
+	<game>
+		<path>./0257 Fight criminally - chaos.smc</path>
+		<name>0257 Fight criminally - chaos</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0257 Fight criminally - chaos.png</image>
+		
+	</game>
+	<game>
+		<path>./0258 Dinosaur Kingdom Adventure.smc</path>
+		<name>0258 Dinosaur Kingdom Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0258 Dinosaur Kingdom Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0259 Combat racing.smc</path>
+		<name>0259 Combat racing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0259 Combat racing.png</image>
+		
+	</game>
+	<game>
+		<path>./0260 Battle dodgeball.smc</path>
+		<name>0260 Battle dodgeball</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0260 Battle dodgeball.png</image>
+		
+	</game>
+	<game>
+		<path>./0261 Desert Storm-1.smc</path>
+		<name>0261 Desert Storm-1</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0261 Desert Storm-1.png</image>
+		
+	</game>
+	<game>
+		<path>./0262 Tekumo Super American Football 3.smc</path>
+		<name>0262 Tekumo Super American Football 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0262 Tekumo Super American Football 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0263 SWAT Pioneer Cat.smc</path>
+		<name>0263 SWAT Pioneer Cat</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0263 SWAT Pioneer Cat.png</image>
+		
+	</game>
+	<game>
+		<path>./0264 Barbie Holiday Adventure.smc</path>
+		<name>0264 Barbie Holiday Adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0264 Barbie Holiday Adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0265 Super hot wrestling value edition.smc</path>
+		<name>0265 Super hot wrestling value edition</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0265 Super hot wrestling value edition.png</image>
+		
+	</game>
+	<game>
+		<path>./0266 Super Chinese boxing.smc</path>
+		<name>0266 Super Chinese boxing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0266 Super Chinese boxing.png</image>
+		
+	</game>
+	<game>
+		<path>./0267 Super International Baseball.smc</path>
+		<name>0267 Super International Baseball</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0267 Super International Baseball.png</image>
+		
+	</game>
+	<game>
+		<path>./0268 Super Earth Defense Force.smc</path>
+		<name>0268 Super Earth Defense Force</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0268 Super Earth Defense Force.png</image>
+		
+	</game>
+	<game>
+		<path>./0269 Super volleyball.smc</path>
+		<name>0269 Super volleyball</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0269 Super volleyball.png</image>
+		
+	</game>
+	<game>
+		<path>./0270 Simpsons Family - Super Happy House.smc</path>
+		<name>0270 Simpsons Family - Super Happy House</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0270 Simpsons Family - Super Happy House.png</image>
+		
+	</game>
+	<game>
+		<path>./0271 Metal team.smc</path>
+		<name>0271 Metal team</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0271 Metal team.png</image>
+		
+	</game>
+	<game>
+		<path>./0272 Rennes and Historic - Crazy Family.smc</path>
+		<name>0272 Rennes and Historic - Crazy Family</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0272 Rennes and Historic - Crazy Family.png</image>
+		
+	</game>
+	<game>
+		<path>./0273 Haunted house adventure.smc</path>
+		<name>0273 Haunted house adventure</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0273 Haunted house adventure.png</image>
+		
+	</game>
+	<game>
+		<path>./0274 Magic star.smc</path>
+		<name>0274 Magic star</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0274 Magic star.png</image>
+		
+	</game>
+	<game>
+		<path>./0275 Dark kingdom.smc</path>
+		<name>0275 Dark kingdom</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0275 Dark kingdom.png</image>
+		
+	</game>
+	<game>
+		<path>./0276 SD up to 2.smc</path>
+		<name>0276 SD up to 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0276 SD up to 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0277 X revolution.smc</path>
+		<name>0277 X revolution</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0277 X revolution.png</image>
+		
+	</game>
+	<game>
+		<path>./0278 Night sniper.smc</path>
+		<name>0278 Night sniper</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0278 Night sniper.png</image>
+		
+	</game>
+	<game>
+		<path>./0279 Incredible doll.smc</path>
+		<name>0279 Incredible doll</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0279 Incredible doll.png</image>
+		
+	</game>
+	<game>
+		<path>./0280 Yi Rendao.smc</path>
+		<name>0280 Yi Rendao</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0280 Yi Rendao.png</image>
+		
+	</game>
+	<game>
+		<path>./0281 Nobunaga's wild vision.smc</path>
+		<name>0281 Nobunaga's wild vision</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0281 Nobunaga's wild vision.png</image>
+		
+	</game>
+	<game>
+		<path>./0282 Genesis - mysterious virtue 2.smc</path>
+		<name>0282 Genesis - mysterious virtue 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0282 Genesis - mysterious virtue 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0283 Sword mad 2097.smc</path>
+		<name>0283 Sword mad 2097</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0283 Sword mad 2097.png</image>
+		
+	</game>
+	<game>
+		<path>./0284 Carmen San Diego.smc</path>
+		<name>0284 Carmen San Diego</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0284 Carmen San Diego.png</image>
+		
+	</game>
+	<game>
+		<path>./0285 Double gun.smc</path>
+		<name>0285 Double gun</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0285 Double gun.png</image>
+		
+	</game>
+	<game>
+		<path>./0286 Big tank 2.smc</path>
+		<name>0286 Big tank 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0286 Big tank 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0287 Space fighter - supernova.smc</path>
+		<name>0287 Space fighter - supernova</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0287 Space fighter - supernova.png</image>
+		
+	</game>
+	<game>
+		<path>./0288 Cosmic warrior.smc</path>
+		<name>0288 Cosmic warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0288 Cosmic warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./0289 Lucky runner.smc</path>
+		<name>0289 Lucky runner</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0289 Lucky runner.png</image>
+		
+	</game>
+	<game>
+		<path>./0290 Fantasy pinball.smc</path>
+		<name>0290 Fantasy pinball</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0290 Fantasy pinball.png</image>
+		
+	</game>
+	<game>
+		<path>./0291 Fight criminally - chaos.smc</path>
+		<name>0291 Fight criminally - chaos</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0291 Fight criminally - chaos.png</image>
+		
+	</game>
+	<game>
+		<path>./0292 Nemco Baseball 5.smc</path>
+		<name>0292 Nemco Baseball 5</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0292 Nemco Baseball 5.png</image>
+		
+	</game>
+	<game>
+		<path>./0293 Space time special police.smc</path>
+		<name>0293 Space time special police</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0293 Space time special police.png</image>
+		
+	</game>
+	<game>
+		<path>./0294 Dance of death.smc</path>
+		<name>0294 Dance of death</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0294 Dance of death.png</image>
+		
+	</game>
+	<game>
+		<path>./0295 Submarine attack.smc</path>
+		<name>0295 Submarine attack</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0295 Submarine attack.png</image>
+		
+	</game>
+	<game>
+		<path>./0296 Fury kendo.smc</path>
+		<name>0296 Fury kendo</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0296 Fury kendo.png</image>
+		
+	</game>
+	<game>
+		<path>./0297 Frankenstein.smc</path>
+		<name>0297 Frankenstein</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0297 Frankenstein.png</image>
+		
+	</game>
+	<game>
+		<path>./0298 Racing Tianlong.smc</path>
+		<name>0298 Racing Tianlong</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0298 Racing Tianlong.png</image>
+		
+	</game>
+	<game>
+		<path>./0299 Beautiful girl swordsman.smc</path>
+		<name>0299 Beautiful girl swordsman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0299 Beautiful girl swordsman.png</image>
+		
+	</game>
+	<game>
+		<path>./0300 Food team.smc</path>
+		<name>0300 Food team</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0300 Food team.png</image>
+		
+	</game>
+	<game>
+		<path>./0301 Illusory dream.smc</path>
+		<name>0301 Illusory dream</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0301 Illusory dream.png</image>
+		
+	</game>
+	<game>
+		<path>./0302 Street underground fighting.smc</path>
+		<name>0302 Street underground fighting</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0302 Street underground fighting.png</image>
+		
+	</game>
+	<game>
+		<path>./0303 Street fighting.smc</path>
+		<name>0303 Street fighting</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0303 Street fighting.png</image>
+		
+	</game>
+	<game>
+		<path>./0304 Super original 2.smc</path>
+		<name>0304 Super original 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0304 Super original 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0305 Super hot wrestling 3.smc</path>
+		<name>0305 Super hot wrestling 3</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0305 Super hot wrestling 3.png</image>
+		
+	</game>
+	<game>
+		<path>./0306 Super champion football.smc</path>
+		<name>0306 Super champion football</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0306 Super champion football.png</image>
+		
+	</game>
+	<game>
+		<path>./0307 Super virtual baseball 1000.smc</path>
+		<name>0307 Super virtual baseball 1000</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0307 Super virtual baseball 1000.png</image>
+		
+	</game>
+	<game>
+		<path>./0308 Magic pile ball 2.smc</path>
+		<name>0308 Magic pile ball 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0308 Magic pile ball 2.png</image>
+		
+	</game>
+	<game>
+		<path>./0309 Magician.smc</path>
+		<name>0309 Magician</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0309 Magician.png</image>
+		
+	</game>
+	<game>
+		<path>./0310 Lubang III.smc</path>
+		<name>0310 Lubang III</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0310 Lubang III.png</image>
+		
+	</game>
+	<game>
+		<path>./0311 Theater 88.sfc</path>
+		<name>0311 Theater 88</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0311 Theater 88.png</image>
+		
+	</game>
+	<game>
+		<path>./0312 Zero chariot.smc</path>
+		<name>0312 Zero chariot</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0312 Zero chariot.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ackerman.sfc</path>
+		<name>Ackerman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ackerman.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Adventures of Batman &amp; Robin, The.smc</path>
+		<name>Adventures of Batman &amp; Robin, The</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Adventures of Batman &amp; Robin, The.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Aero Fighters (U).smc</path>
+		<name>Aero Fighters (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Aero Fighters (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Aladdin myth.sfc</path>
+		<name>Aladdin myth</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Aladdin myth.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Alien Wars.sfc</path>
+		<name>Alien Wars</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Alien Wars.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Altman - facing the future.sfc</path>
+		<name>Altman - facing the future</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Altman - facing the future.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Axelay (U).smc</path>
+		<name>Axelay (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Axelay (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Basinga Securities Regulatory Commission.sfc</path>
+		<name>Basinga Securities Regulatory Commission</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Basinga Securities Regulatory Commission.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Battle Blaze.smc</path>
+		<name>Battle Blaze</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Battle Blaze.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Battle Tycoon(J).smc</path>
+		<name>Battle Tycoon(J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Battle Tycoon(J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Battle Zeque Den.smc</path>
+		<name>Battle Zeque Den</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Battle Zeque Den.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Bio Metal (U).smc</path>
+		<name>Bio Metal (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Bio Metal (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Biography of Dragon Ball super Wukong.sfc</path>
+		<name>Biography of Dragon Ball super Wukong</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Biography of Dragon Ball super Wukong.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Bisyoujyo Senshi Sailor Moon R (J).smc</path>
+		<name>Bisyoujyo Senshi Sailor Moon R (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Bisyoujyo Senshi Sailor Moon R (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Bust-a-Move.smc</path>
+		<name>Bust-a-Move</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Bust-a-Move.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Captain Haipai .sfc</path>
+		<name>Captain Haipai </name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Captain Haipai.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Cave Ninja II.sfc</path>
+		<name>Cave Ninja II</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Cave Ninja II.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Caveman Ninja.sfc</path>
+		<name>Caveman Ninja</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Caveman Ninja.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Champion pool.sfc</path>
+		<name>Champion pool</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Champion pool.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Chrono Trigger.sfc</path>
+		<name>Chrono Trigger</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Chrono Trigger.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Cosmo Gang Video (J).smc</path>
+		<name>Cosmo Gang Video (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Cosmo Gang Video (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Dai-3-Ji Super Robot Taisen.sfc</path>
+		<name>Dai-3-Ji Super Robot Taisen</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Dai-3-Ji Super Robot Taisen.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Dai-4-Ji Super Robot Taisen.sfc</path>
+		<name>Dai-4-Ji Super Robot Taisen</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Dai-4-Ji Super Robot Taisen.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Darius Twin (U).smc</path>
+		<name>Darius Twin (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Darius Twin (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Dark half.sfc</path>
+		<name>Dark half</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Dark half.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Denji Makai (CH).sfc</path>
+		<name>Denji Makai (CH)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Denji Makai (CH).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Disney's The Lion King.sfc</path>
+		<name>Disney's The Lion King</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Disney's The Lion King.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Dora A dream IV.sfc</path>
+		<name>Dora A dream IV</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Dora A dream IV.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Double Dragon V - The Shadow Falls.smc</path>
+		<name>Double Dragon V - The Shadow Falls</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Double Dragon V - The Shadow Falls.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Double Dragon, Return of (J).smc</path>
+		<name>Double Dragon, Return of (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Double Dragon, Return of (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Dragon journey.sfc</path>
+		<name>Dragon journey</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Dragon journey.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Droiyan.sfc</path>
+		<name>Droiyan</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Droiyan.png</image>
+	</game>
+	<game>
+		<path>./Featured Games/Energy Ranger - combat racing.sfc</path>
+		<name>Energy Ranger - combat racing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Energy Ranger - combat racing.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Fast Gonzalez.sfc</path>
+		<name>Fast Gonzalez</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Fast Gonzalez.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Fighter Sub.sfc</path>
+		<name>Fighter Sub</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Fighter Sub.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Final fantasy .sfc</path>
+		<name>Final fantasy </name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/0005 Rockman X 2.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Final Fantasy VI Advance.sfc</path>
+		<name>Final Fantasy VI Advance</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Final fantasy.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Final Fight Tough (J).smc</path>
+		<name>Final Fight Tough (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Final Fight Tough (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Fire Emblem - Monshou no Nazo.sfc</path>
+		<name>Fire Emblem - Monshou no Nazo</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Fire Emblem - Monshou no Nazo.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Fire Emblem Genealogy of the Holy War.sfc</path>
+		<name>Fire Emblem Genealogy of the Holy War</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Fire Emblem Genealogy of the Holy War.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Fire Emblem Thracia 776.sfc</path>
+		<name>Fire Emblem Thracia 776</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Fire Emblem Thracia 776.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Firemen, The.smc</path>
+		<name>Firemen, The</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Firemen, The.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Front Mission.sfc</path>
+		<name>Front Mission</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Front Mission.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ghost chaser.sfc</path>
+		<name>Ghost chaser</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ghost chaser.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ginger root.sfc</path>
+		<name>Ginger root</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ginger root.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Go Go Ackman 2 (J).smc</path>
+		<name>Go Go Ackman 2 (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Go Go Ackman 2 (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Go Go Ackman.sfc</path>
+		<name>Go Go Ackman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Go Go Ackman.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Gokujyou Parodius (J).smc</path>
+		<name>Gokujyou Parodius (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Gokujyou Parodius (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Gradius III (U).smc</path>
+		<name>Gradius III (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Gradius III (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Grey Nina.sfc</path>
+		<name>Grey Nina</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Grey Nina.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Hagane.sfc</path>
+		<name>Hagane</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Hagane.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Hana no Keiji - Kumo no Kanata ni.smc</path>
+		<name>Hana no Keiji - Kumo no Kanata ni</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Hana no Keiji - Kumo no Kanata ni.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/High spirits.sfc</path>
+		<name>High spirits</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/High spirits.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Hurricane.sfc</path>
+		<name>Hurricane</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Hurricane.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ingenuity.sfc</path>
+		<name>Ingenuity</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ingenuity.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Inspector Gadget (U).smc</path>
+		<name>Inspector Gadget (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Inspector Gadget (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/International Superstar Soccer Deluxe.smc</path>
+		<name>International Superstar Soccer Deluxe</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/International Superstar Soccer Deluxe.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Iron Commando - Kotetsu no Senshi (J).smc</path>
+		<name>Iron Commando - Kotetsu no Senshi (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Iron Commando - Kotetsu no Senshi (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Jigsaw puzzle.sfc</path>
+		<name>Jigsaw puzzle</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Jigsaw puzzle.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Kiki KaiKai - Nazo no Kuro Mantle (J).smc</path>
+		<name>Kiki KaiKai - Nazo no Kuro Mantle (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Kiki KaiKai - Nazo no Kuro Mantle (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Kiki KaiKai - Tsukiyo Soushi (J).smc</path>
+		<name>Kiki KaiKai - Tsukiyo Soushi (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Kiki KaiKai - Tsukiyo Soushi (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Lange Riise.sfc</path>
+		<name>Lange Riise</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Lange Riise.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Legend III.sfc</path>
+		<name>Legend III</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Legend III.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Lucky Cookies.sfc</path>
+		<name>Lucky Cookies</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Lucky Cookies.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Makeruna Makendou 2 - Kimero Youkai Souri (J).smc</path>
+		<name>Makeruna Makendou 2 - Kimero Youkai Souri (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Makeruna Makendou 2 - Kimero Youkai Souri (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Mario missing.sfc</path>
+		<name>Mario missing</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Mario missing.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Mario preschool - Kindergarten.sfc</path>
+		<name>Mario preschool - Kindergarten</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Mario preschool - Kindergarten.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Mario time machine.sfc</path>
+		<name>Mario time machine</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Mario time machine.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Matsumura Kunihiro Den - Saikyo no Rekishi wo Kumikaero (J).smc</path>
+		<name>Matsumura Kunihiro Den - Saikyo no Rekishi wo Kumikaero (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Matsumura Kunihiro Den - Saikyo no Rekishi wo Kumikaero (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Mega Man 7 (U).smc</path>
+		<name>Mega Man 7 (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Mega Man 7 (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/METAL MAX 2.sfc</path>
+		<name>METAL MAX 2</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/METAL MAX 2.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/METAL MAX RETURN.sfc</path>
+		<name>METAL MAX RETURN</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/METAL MAX RETURN.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Natsuki Crisis Battle (J).smc</path>
+		<name>Natsuki Crisis Battle (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Natsuki Crisis Battle (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/NBA Jam (U).smc</path>
+		<name>NBA Jam (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/NBA Jam (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/NBA Jam.smc</path>
+		<name>NBA Jam</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/NBA Jam.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ninja Ryukenden Tomoe (J).smc</path>
+		<name>Ninja Ryukenden Tomoe (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ninja Ryukenden Tomoe (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Operating Sabre.sfc</path>
+		<name>Operating Sabre</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Operating Sabre.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ossu!! Karatebu (J).smc</path>
+		<name>Ossu!! Karatebu (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ossu!! Karatebu (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Pirates of Dark Water (U).smc</path>
+		<name>Pirates of Dark Water (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Pirates of Dark Water (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Police mutants.sfc</path>
+		<name>Police mutants</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Police mutants.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Primitive anger.sfc</path>
+		<name>Primitive anger</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Primitive anger.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/R-Type 3 (U).smc</path>
+		<name>R-Type 3 (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/R-Type 3 (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ranma Nibunnoichi - Chogi Ranbu Hen (J).smc</path>
+		<name>Ranma Nibunnoichi - Chogi Ranbu Hen (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ranma Nibunnoichi - Chogi Ranbu Hen (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Rockman &amp; Forte (J).smc</path>
+		<name>Rockman &amp; Forte (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Rockman &amp; Forte (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Rockman X 1 (J).smc</path>
+		<name>Rockman X 1 (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Rockman X 1 (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Rockman X 2 (J).smc</path>
+		<name>Rockman X 2 (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Rockman X 2 (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Rockman X 3 (J).smc</path>
+		<name>Rockman X 3 (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Rockman X 3 (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/rockman.sfc</path>
+		<name>rockman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/rockman.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Rushing Beat Syura (J).smc</path>
+		<name>Rushing Beat Syura (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Rushing Beat Syura (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Seifuku Densetsu Pretty Fighter (J).smc</path>
+		<name>Seifuku Densetsu Pretty Fighter (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Seifuku Densetsu Pretty Fighter (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/SFC.sfc</path>
+		<name>SFC</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/SFC.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Shien The Blade Chaser.smc</path>
+		<name>Shien The Blade Chaser</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Shien The Blade Chaser.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Sonic Blaster.sfc</path>
+		<name>Sonic Blaster</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Sonic Blaster.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Sonic Blastman 2 (J).smc</path>
+		<name>Sonic Blastman 2 (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Sonic Blastman 2 (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Space combat.sfc</path>
+		<name>Space combat</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Space combat.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Space wind boss.sfc</path>
+		<name>Space wind boss</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Space wind boss.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Spider-Man - Animated.smc</path>
+		<name>Spider-Man - Animated</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Spider-Man - Animated.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Spriggan Powered (J).smc</path>
+		<name>Spriggan Powered (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Spriggan Powered (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/squirrel-crack.sfc</path>
+		<name>squirrel-crack</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/squirrel-crack.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Street Fighter II - The World Warrior.smc</path>
+		<name>Street Fighter II - The World Warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Street Fighter II - The World Warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Street Fighter II Turbo.smc</path>
+		<name>Street Fighter II Turbo</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Street Fighter II Turbo.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Strike Gunner (U).smc</path>
+		<name>Strike Gunner (U)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Strike Gunner (U).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Adventure Island.sfc</path>
+		<name>Super Adventure Island</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Adventure Island.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super bomber.sfc</path>
+		<name>Super bomber</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super bomber.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Bowling .sfc</path>
+		<name>Super Bowling </name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Bowling.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Galaxy Warrior.sfc</path>
+		<name>Super Galaxy Warrior</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Galaxy Warrior.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Mario collection.sfc</path>
+		<name>Super Mario collection</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Mario collection.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/super mario world .sfc</path>
+		<name>super mario world </name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/super mario world.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Mario World.sfc</path>
+		<name>Super Mario World</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Mario World.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Mario World.smc</path>
+		<name>Super Mario World</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Mario World.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Mario.sfc</path>
+		<name>Super Mario</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Mario.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Ninja Kun.smc</path>
+		<name>Super Ninja Kun</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Ninja Kun.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Pang.smc</path>
+		<name>Super Pang</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Pang.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Punch-Out.smc</path>
+		<name>Super Punch-Out</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Punch-Out.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super R.sfc</path>
+		<name>Super R</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super R.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super stick.sfc</path>
+		<name>Super stick</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super stick.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Street Fighter 2 - The New Challengers.smc</path>
+		<name>Super Street Fighter 2 - The New Challengers</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Street Fighter 2 - The New Challengers.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super turbocharger .sfc</path>
+		<name>Super turbocharger </name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super turbocharger.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Super Variable Geo (J).smc</path>
+		<name>Super Variable Geo (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Super Variable Geo (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Supercomminution.sfc</path>
+		<name>Supercomminution</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Supercomminution.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Taiketsu!! Brass Numbers (J).smc</path>
+		<name>Taiketsu!! Brass Numbers (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Taiketsu!! Brass Numbers (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Teenage Mutant Ninja Turtles - Turtles in Time (J).smc</path>
+		<name>Teenage Mutant Ninja Turtles - Turtles in Time (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Teenage Mutant Ninja Turtles - Turtles in Time (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Teenage Mutant Ninja Turtles.sfc</path>
+		<name>Teenage Mutant Ninja Turtles</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Teenage Mutant Ninja Turtles.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/The dark age of soldiers.sfc</path>
+		<name>The dark age of soldiers</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/The dark age of soldiers.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/The Legend of Zelda A Link to the Past.sfc</path>
+		<name>The Legend of Zelda A Link to the Past</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/The Legend of Zelda A Link to the Past.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/The Tick.sfc</path>
+		<name>The Tick</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/The Tick.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Tianchi and kulou.sfc</path>
+		<name>Tianchi and kulou</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Tianchi and kulou.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Timing trigger.sfc</path>
+		<name>Timing trigger</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Timing trigger.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Tiny Toons Adventures - Buster Busts Loose.smc</path>
+		<name>Tiny Toons Adventures - Buster Busts Loose</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Tiny Toons Adventures - Buster Busts Loose.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/TV animation dunk II.sfc</path>
+		<name>TV animation dunk II</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/TV animation dunk II.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Ultraman.sfc</path>
+		<name>Ultraman</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Ultraman.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Undercover Cops (J).smc</path>
+		<name>Undercover Cops (J)</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Undercover Cops (J).png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/vortex.sfc</path>
+		<name>vortex</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/vortex.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Wallis IV.sfc</path>
+		<name>Wallis IV</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Wallis IV.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Woods of valorio.sfc</path>
+		<name>Woods of valorio</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Woods of valorio.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Youth Mutant Ninja turtleneck IV.sfc</path>
+		<name>Youth Mutant Ninja turtleneck IV</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Youth Mutant Ninja turtleneck IV.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Zeng kiritu's raid.sfc</path>
+		<name>Zeng kiritu's raid</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Zeng kiritu's raid.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/Zero the Shenfeng squirrel.sfc</path>
+		<name>Zero the Shenfeng squirrel</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/Zero the Shenfeng squirrel.png</image>
+		
+	</game>
+	<game>
+		<path>./Featured Games/zoom.sfc</path>
+		<name>zoom</name>
+		<scrap name="HfsDB" date="20250117T032837" />
+		<image>./image/zoom.png</image>
+		
+	</game>
+</gameList>

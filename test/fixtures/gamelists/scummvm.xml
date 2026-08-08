@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<gameList>
+    <game>
+        <path>./menu.scummvm</path>
+        <name>menu</name>
+        <playcount>2</playcount>
+        <lastplayed>20230216T121237</lastplayed>
+    </game>
+    <game>
+        <path>./Scan_for_new_games.scummvm</path>
+        <name>Scan_for_new_games</name>
+        <playcount>3</playcount>
+        <lastplayed>20230216T121436</lastplayed>
+    </game>
+</gameList>

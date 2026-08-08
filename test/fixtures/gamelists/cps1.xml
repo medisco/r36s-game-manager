@@ -1,0 +1,1578 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./forgottn.zip</path>
+		<name>023 forgottn</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/失落的世界.png</image>
+		<video>./snap/forgottn.mp4</video>
+	</game>
+	<game>
+		<path>./wofa.zip</path>
+		<name>020 wofa</name>
+		<desc>游戏资源来自网路，仅供交流、演示，请勿用于商业用途。</desc>
+		<image>./snap/三国志 II (汉化版).png</image>
+		<video>./snap/wofa.mp4</video>
+		<playcount>1</playcount>
+		<lastplayed>20200203T141022</lastplayed>
+	</game>
+	<game>
+		<path>./wofj.zip</path>
+		<name>021 wofj</name>
+		<desc>游戏资源来自网路，仅供交流、演示，请勿用于商业用途。</desc>
+		<image>./snap/三国志 II (三美版).png</image>
+		<video>./snap/wofj.mp4</video>
+		<playcount>2</playcount>
+		<lastplayed>20200203T141035</lastplayed>
+	</game>
+	<game>
+		<path>./wofch.zip</path>
+		<name>027 wofch</name>
+		<desc>游戏资源来自网路，仅供交流、演示，请勿用于商业用途。</desc>
+		<image>./snap/吞食天地 II - 赤壁之战 (家用机里技开启3P版).png</image>
+		<video>./snap/wofch.mp4</video>
+		<playcount>7</playcount>
+		<lastplayed>20190411T184327</lastplayed>
+	</game>
+	<game>
+		<path>./1941.zip</path>
+		<name>1941: Counter Attack (World 900227)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+1941 - Counter Attack (c) 1990 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "1941 - Counter Attack [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-3
+
+- TRIVIA -
+
+1941 - Counter Attack was released in February 1990 in arcades outside of Japan.
+
+In the Export releases, at the 5th position on the high score table, it says 'a02' instead of 'j01' in the original Japanese release.
+
+- UPDATES -
+
+Two version are known to exists:
+- USA 900227
+- ETC 900227
+
+- PORTS -
+
+Here is a list of ports released outside Japan. For a list of Japanese ports, please see the original Japanese version entry, "1941 - Counter Attack [B-Board 89625B-1]". 
+
+* CONSOLES: 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+Sony PlayStation 2 [AU] (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]" 
+
+* OTHERS: 
+Apple iPhone/iPod [US] (nov.4, 2010) "Capcom Arcade [Model 397347348]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69748&amp;o=2</desc>
+		<image>./images/1941-image.png</image>
+		<video>./snap/1941.mp4</video>
+		<marquee>./images/1941-marquee.png</marquee>
+		<thumbnail>./images/1941-thumb.png</thumbnail>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Flying Vertical</genre>
+		<players>2</players>
+		<playcount>17</playcount>
+		<lastplayed>20190411T182901</lastplayed>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014206" />
+	</game>
+	<game>
+		<path>./3wonders.zip</path>
+		<name>Three Wonders (World 910520)</name>
+		<desc>Arcade Video game published 34 years ago:
+
+Three Wonders (c) 1991 Capcom Company, Limited.
+
+Export releases. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Wonder 3 [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 89624B-3
+
+- TRIVIA -
+
+These Export versions have some differences to the original Japanese version:
+* The action game is called 'Midnight Wanderers' instead 'Roosters'.
+* Midnight Wanderers is slightly easier in a few ways: the stage 1 mid-boss has a lower rate of fire, the stage 1 end-boss is less aggressive by shooting more and punching less.
+
+- PORTS -
+
+Here is a list of ports released outside Japan. For Japanese ports, please see the original Japanese version entry; "Wonder 3 [B-Board 89625B-1]". 
+
+* CONSOLES: 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+Sony PlayStation 2 [AU] (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2883&amp;o=2</desc>
+		<image>./images/3wonders-image.png</image>
+		<video>./snap/3wonders.mp4</video>
+		<marquee>./images/3wonders-marquee.png</marquee>
+		<thumbnail>./images/3wonders-thumb.png</thumbnail>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>MultiGame / Compilation</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014237" />
+	</game>
+	<game>
+		<path>./captcomm.zip</path>
+		<name>Captain Commando (World 911202)</name>
+		<desc>Arcade Video game published 34 years ago:
+
+Captain Commando (c) 1991 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Captain Commando [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+B-Board #: 91635B-2
+
+- TRIVIA -
+
+In this Export release: 
+* Sho is called 'Ginzu'.
+* Jennety is called 'Mack the Knife'.
+* Hoover is called 'Baby Head'.
+
+- PORTS -
+
+Here is a list of non-Japanese ports. To see Japanese ports, please see the original Japanese version entry; "Captain Commando [B-Board 91634B-2]".
+
+* CONSOLES: 
+[EU] Nintendo SNES (1995) "Captain Commando [Model SNSP-QM-EUR]" 
+[US] Nintendo SNES (aug.1, 1995) "Captain Commando [Model SNS-QM-USA]" 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+Sony PlayStation 2 [AU] (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69764&amp;o=2</desc>
+		<image>./images/captcomm-image.png</image>
+		<video>./snap/captcomm.mp4</video>
+		<marquee>./images/captcomm-marquee.png</marquee>
+		<thumbnail>./images/captcomm-thumb.png</thumbnail>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>4</players>
+		<playcount>1</playcount>
+		<lastplayed>20170808T081337</lastplayed>
+		<gametime>60</gametime>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014325" />
+	</game>
+	<game>
+		<path>./cawing.zip</path>
+		<name>Carrier Air Wing (World 901012)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+Carrier Airwing (c) 1990 Capcom.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "U.S. Navy [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-3
+
+- TRIVIA -
+
+The guy who looks like Sean Connery looks even more like Sean Connery in the Japanese release of the game than in the Export versions (graphic changed). Maybe in the hope to avoid license problems in the U.S. ?
+
+- SERIES -
+
+1. U.N. Squadron [CP-S No. 06] (1989) 
+2. Carrier Airwing [CP-S No. 12] (1990)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=395&amp;o=2</desc>
+		<image>./images/cawing-image.png</image>
+		<video>./snap/cawing.mp4</video>
+		<marquee>./images/cawing-marquee.png</marquee>
+		<thumbnail>./images/cawing-thumb.png</thumbnail>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Flying Horizontal</genre>
+		<players>2</players>
+		<playcount>2</playcount>
+		<lastplayed>20230216T121351</lastplayed>
+		<gametime>90</gametime>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014359" />
+	</game>
+	<game>
+		<path>./dino.zip</path>
+		<name>Cadillacs and Dinosaurs (World 930201)</name>
+		<desc>Arcade Video game published 32 years ago:
+
+Cadillacs and Dinosaurs (c) 1993 Capcom.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Cadillacs Kyouryuu Shin Seiki [B-Board 91634B]".
+
+- TECHNICAL -
+
+Capcom Play System hardware (CP-S)
+B-Board #: 91635B-2
+
+- TRIVIA -
+
+Cadillacs and Dinosaurs was released in February 1993 outside Japan. It is known in Japan as "Cadillacs Kyouryuu Shin Seiki" (translated from Japanese as 'Cadillacs New Dinosaur Century').
+
+During the storyline on the original Japanese release, there is a scrolling effect on the text. All the Export versions have no such effect.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=369&amp;o=2</desc>
+		<image>./images/dino-image.png</image>
+		<video>./snap/dino.mp4</video>
+		<marquee>./images/dino-marquee.png</marquee>
+		<thumbnail>./images/dino-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>3</players>
+		<playcount>2</playcount>
+		<lastplayed>20170805T054530</lastplayed>
+		<gametime>255</gametime>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014436" />
+	</game>
+	<game>
+		<path>./dynwarjr.zip</path>
+		<name>Tenchi wo Kurau (Japan Resale Ver.)</name>
+		<desc>Arcade Video game published 34 years ago:
+
+Tenchi wo Kurau (c) 1991 Capcom Company, Limited.
+
+Re-release of "Tenchi wo Kurau [B-Board 88622B-3]". See this entry for more information about the game itself.
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 91634B-2
+
+- TRIVIA -
+
+This Re-edition was released in 1991 in Japan only.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69742&amp;o=2</desc>
+		<image>./images/dynwarjr-image.png</image>
+		<video>./snap/dynwarjr.mp4</video>
+		<marquee>./images/dynwarjr-marquee.png</marquee>
+		<thumbnail>./images/dynwarjr-thumb.png</thumbnail>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>2</players>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014507" />
+	</game>
+	<game>
+		<path>./ffight.zip</path>
+		<name>Final Fight (World, set 1)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+Final Fight (c) 1990 Capcom USA, Incorporated.
+
+Export release. Game developed in Japan. For more information about the game itself, see the original Japanese release entry; "Final Fight [B-Board 88622B-3]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-3
+
+- TRIVIA -
+
+The original Japanese version had a scene that shows Jessica in underwear on the TV in the abstract mode. This scene was removed in all Export versions.
+
+The game can be unlocked after one of the cutscenes in "Final Fight - Streetwise" for the Sony PlayStation 2 and the Microsoft XBOX.
+
+- UPDATES -
+
+First revision:
+* No Build Date screen.
+
+Second revision:
+* Buid date screen added.
+* Build date: 900112
+
+Third revision:
+* Build date: 900424
+
+Fourth revision:
+* Build date: 900613
+
+- PORTS -
+
+Here is a list of ports released outside Japan. To see Japanese ports, please see the original Japanese version entry, "Final Fight [B-Board 88622B-3]". 
+
+* CONSOLES: 
+[US] Nintendo SNES (sept.1991) "Final Fight [Model SNS-FT-USA]" 
+[AU] Nintendo SNES (1992) "Final Fight [Model SNSP-FT-AUS]" 
+[EU] Nintendo SNES (mar.20, 1992) "Final Fight Guy [Model SHVC-FY]" 
+[EU] Nintendo SNES (dec.10, 1992) "Final Fight [Model SNSP-FT-EUR]" 
+[EU] Sega Mega CD (1993) "Final Fight CD [Model 4410]" 
+[US] Sega CD (1993) "Final Fight CD [Model 4410]" 
+[US] Nintendo SNES (june.1994) "Final Fight Guy [Model SNS-FY-USA]" 
+[US] Microsoft XBOX (sept.27, 2005) "Capcom Classics Collection" 
+[US] Sony PS2 (sept.27, 2005) "Capcom Classics Collection [Model SLUS-21316]" 
+[EU] Microsoft XBOX (nov.18, 2005) "Capcom Classics Collection" 
+[EU] Sony PS2 (nov.18, 2005) "Capcom Classics Collection [Model SLES-53661]" 
+Microsoft XBOX 360 [XBLA] [EU] [KO] [US] [AU] (apr.14, 2010) "Final Fight - Double Impact" 
+Sony PlayStation 3 [PSN] [EU] [US] (apr.15, 2010) "Final Fight - Double Impact" 
+Microsoft XBOX 360 [US] (mar.27, 2012) "Capcom Digital Collection" - XBLA version 
+[AU] Microsoft XBOX 360 (mar.29, 2012) "Capcom Digital Collection" - XBLA version 
+[EU] Microsoft XBOX 360 (mar.30, 2012) "Capcom Digital Collection" - XBLA version 
+
+* HANDHELDS: 
+[US] Nintendo GBA (sept.26, 2001) "Final Fight One [Model AGB-AFFE-USA]" 
+[EU] Nintendo GBA (sept.28, 2001) "Final Fight One [Model AGB-AFFP-EUR]" 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]" 
+
+* COMPUTERS: 
+[US] Commodore C64 [EU] (1991) 
+[EU] Amstrad CPC (1991) 
+[EU] Commodore Amiga (1991) 
+[EU] Atari ST (1991) 
+[EU] Sinclair ZX Spectrum (1991) 
+
+* OTHERS: 
+Apple iPhone/iPad [US] (nov.4, 2010) "Capcom Arcade [Model 397347348]" 
+Apple iPhone/iPod [US] (sept.15, 2011) "Final Fight [Model 459663198]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69746&amp;o=2</desc>
+		<image>./images/ffight-image.png</image>
+		<video>./snap/ffight.mp4</video>
+		<marquee>./images/ffight-marquee.png</marquee>
+		<thumbnail>./images/ffight-thumb.png</thumbnail>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014529" />
+	</game>
+	<game>
+		<path>./ghouls.zip</path>
+		<name>Ghouls'n Ghosts (World)</name>
+		<desc>Arcade Video game published 37 years ago:
+
+Ghouls'n Ghosts (c) 1988 Capcom.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Daimakaimura [B-Board 88622B-2]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware
+B-Board ID 88620B-2
+B-Board PALs: DM620
+CPS-B #: CPS-B-01 DL-0411-10001
+
+There is no C-Board on these Export versions, contrary to the original Japanese release.
+
+- TRIVIA -
+
+Ghouls'n Ghosts was released in December 1988 in arcades outside of Japan. It is known in Japan as "Daimakaimura".
+
+- TIPS AND TRICKS -
+
+Debug features (US VERSION ONLY, it doesn't work on the original Japanese version): 
+How to activate the debug features.
+1) Set "Game Mode" Dip Switch to "Game".
+2) Set both "Coin A" and "Coin B" Dip Switches to 1C_1C.
+3) Reset the game.
+4) Insert a coin.
+5) Set "Game Mode" Dip Switch to "Test".
+6) Set the debug Dip Switches to what you want.
+7) Start a 1 player game.
+
+Some debug features:
+- "Armor on New Life" is effective at the beginning of a new life. Note that even when you start without armor, you need to be hit twice.
+- "Starting Weapon" is effective only when you start a new game or when you continue play.
+- "Starting Level" is effective only when you start a new game (you must NOT continue play !).
+- "Slow Motion" and "Invulnerability" can be changed at any time.
+
+- SERIES -
+
+1. Ghosts'n Goblins (1985, Arcade)
+2. Ghouls'n Ghosts [B-Board 88620B-2] (1988, Arcade)
+3. Super Ghouls'n Ghosts [Model SNS-CM-USA] (1991, SNES)
+4. Maximo - Ghosts to Glory (2002, PS2)
+5. Maximo vs. Army of Zin (2004, PS2)
+6. Ultimate Ghosts'n Goblins (2006, PSP)
+
+- PORTS -
+
+Here is a list of all ports excluding Japanese ones. To see Japanese ports, please see the original Japanese version entry; "Daimakaimura [B-Board 88622B-2]".
+
+* CONSOLES: 
+[US] Sega Genesis (1989) 
+Sega Mega Drive [BR] (1990) by Tec Toy 
+Sega Mega Drive [KO] (1990) "Daemagyecheon [Model GM-5008-JM]" 
+Sega Master System [US] [EU] (1990) "Ghouls'n Ghosts [Model 7055]" 
+Sega Master System [BR] (1990) by Tec Toy 
+[EU] Sega Mega Drive (nov.30, 1990) 
+[EU] Sony PlayStation (sept.3, 1999) "Capcom Generations 2 - Chronicles of Arthur [Capcom Generations Disc 2] [Model SLES-11881]" 
+[US] Microsoft XBOX (sept.27, 2005) "Capcom Classics Collection" 
+[US] Sony PS2 (sept.27, 2005) "Capcom Classics Collection [Model SLUS-21316]" 
+[EU] Microsoft XBOX (nov.18, 2005) "Capcom Classics Collection" 
+[EU] Sony PS2 (nov.18, 2005) "Capcom Classics Collection [Model SLES-53661]" 
+
+* HANDHELDS: 
+[US] Sony PSP (oct.24, 2006) "Capcom Classics Collection Reloaded [Model ULUS-10134]" 
+[EU] Sony PSP (nov.10, 2006) "Capcom Classics Collection Reloaded [Model ULES-00377]" 
+[AU] Sony PSP (nov.16, 2006) "Capcom Classics Collection Reloaded" 
+
+* COMPUTERS: 
+[EU] Sinclair ZX Spectrum (1989) 
+[US] Commodore C64 [EU] (1989) 
+[EU] Atari ST (1989) 
+[EU] Amstrad CPC (1989) 
+Commodore Amiga [US] (1989) "Ghouls 'n' Ghosts"
+Commodore Amiga [US] (1991) "Ghouls 'n' Ghosts &amp; Venus the Flytrap [Chart Attack]"
+Commodore Amiga [US] (199?) "Ghouls 'n' Ghosts [Platinum]"
+[EU] Amstrad CPC (1990) "Coin-Op Hits II"
+[EU] Amstrad CPC (1991) "Capcom Collection" 
+[EU] Atari ST (1991) "Capcom Collection" 
+[EU] Commodore C64 (1991) "Capcom Collection" 
+[EU] Commodore Amiga (1991) "Capcom Collection" 
+[EU] Sinclair ZX Spectrum (1991) "Capcom Collection" 
+
+* OTHERS:  
+Street Fighter II' Special Champion Edition Plug 'n Play TV Game [US] (2004) by Radica Games: Genesis version included as a bonus.
+Apple iPhone/iPod [US] (nov.4, 2010) "Capcom Arcade [Model 397347348]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=951&amp;o=2</desc>
+		<image>./images/ghouls-image.png</image>
+		<video>./snap/ghouls.mp4</video>
+		<marquee>./images/ghouls-marquee.png</marquee>
+		<thumbnail>./images/ghouls-thumb.png</thumbnail>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+		<playcount>3</playcount>
+		<lastplayed>20190411T125503</lastplayed>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014551" />
+	</game>
+	<game>
+		<path>./knights.zip</path>
+		<name>Knights of the Round (World 911127)</name>
+		<desc>Arcade Video game published 34 years ago:
+
+Knights of the Round (c) 1991 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Knights of the Round [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 91635B-2
+
+- PORTS -
+
+Here is a list of ports released outside Japan. To see Japanese ports, please see the original Japanese version entry; "Knights of the Round [B-Board 89625B-1]"
+
+* CONSOLES: 
+[EU] Nintendo SNES (1994) "Knights of the Round [Model SNSP-LO-EUR]" 
+[US] Nintendo SNES (apr.1994) "Knights of the Round [Model SNS-LO-USA]" 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+Sony PlayStation 2 [AU] (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (oct.24, 2006) "Capcom Classics Collection Reloaded [Model ULUS-10134]" 
+[EU] Sony PSP (nov.10, 2006) "Capcom Classics Collection Reloaded [Model ULES-00377]" 
+[AU] Sony PSP (nov.16, 2006) "Capcom Classics Collection Reloaded"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69766&amp;o=2</desc>
+		<image>./images/knights-image.png</image>
+		<video>./snap/knights.mp4</video>
+		<marquee>./images/knights-marquee.png</marquee>
+		<thumbnail>./images/knights-thumb.png</thumbnail>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>3</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014621" />
+	</game>
+	<game>
+		<path>./kod.zip</path>
+		<name>The King of Dragons (World 910805)</name>
+		<desc>Arcade Video game published 34 years ago:
+
+The King of Dragons (c) 1991 Capcom Company, Limited.
+
+New release. For more information about the game itself, see the original Japanese release entry; "The King of Dragons [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+B-Board #: 90629B-3
+
+It contains a 4-Mbit EPROM instead of 4x1-Mbits EPROMs on the original B-Board 89625B-1.
+
+- TRIVIA -
+
+Here is a list of features found in these new revisions:
+* A weaver effect of character sprites at the beginning of characters selection screen.
+* A different sound effect is used when a character gains a level-up, enters a stage or rises again.
+* More difficult (more enemies).
+* Enemies appearance is very different from the early 'World revision' of the game (July 1991).
+* Cleric is less powerful than in the early 'World revision'. It starts with 40 Health Point instead of 48.
+* The first extra live is at 200k points instead of 100k.
+* Time runs faster when the 'GO cursor' is flashing.
+* Count down of time starts from 30 seconds when a life is lost. This happens every time a character is killed by enemies while remaining time is less than 30 seconds.
+* Fruit restores only 12 Health Point (banana 10 Health Point, big red apple 24) instead of 16 in the early 'World revision'.
+* A dead Boss restores only 12 Health Point instead of 16 in the early 'World revision'.
+* Magic attacks and magic crystals destroy directly enemies flying objects (so you get more experience points). These are wolves archers arrows, skeletons lances and knights archers arrows.
+* Mimic Chests release a pool of acid after breaking them.
+* New enemies like green lizard spearmen and dark red lizard swordsmen.
+* Player doesn't gain the extra strawberry after the killing of the Orc King (the Boss of the first stage).
+* The gait of the Wyvern (the Boss of the third and of the fourteenth stage) is different; it has also only triple fireball/iceball attacks.
+* Back attacks of the Hydra (the Boss of the fourth stage) are more powerful.
+* Additional green apple no more available on the five stage.
+* Frontal punch attack of the Cyclops (the Boss of the sixth and fifteenth stage) is faster than in the early 'World revision'.
+* New different background music in the last duel with evil red dragon Gildiss.
+* A new Gildiss attack: an animated breath of flame after he changes the direction he's facing during the battle.
+* Added a new credit sequence with Gildiss and beauty fairy.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69763&amp;o=2</desc>
+		<image>./images/kod-image.png</image>
+		<video>./snap/kod.mp4</video>
+		<marquee>./images/kod-marquee.png</marquee>
+		<thumbnail>./images/kod-thumb.png</thumbnail>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>3</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014720" />
+	</game>
+	<game>
+		<path>./mbombrd.zip</path>
+		<name>Muscle Bomber Duo: Ultimate Team Battle (World 931206)</name>
+		<desc>Arcade Video game published 32 years ago:
+
+Muscle Bomber Duo - Ultimate Team Battle (c) 1993 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Muscle Bomber Duo - Heat Up Warriors [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+Capcom Play System Hardware (CP-S)
+B-Board #: 91635B
+
+- TRIVIA -
+
+Certain wrestlers had their names changed for non-Japanese audiences. They are as follows:
+Zalazoff - Biff Slamkovich.
+Colt - Gunloc.
+Budo - Oni.
+Stinger - El Stingray.
+Sheep - Alexander The Grater.
+Gomes - Rasta.
+Kimala - Jumbo.
+Astro - Scorpion.
+
+- SERIES -
+
+1. Muscle Bomber - The Body Explosion [CP-S No. 27] (1993)
+2. Muscle Bomber Duo - Heat Up Warriors [CP-S No. 28] (1993)
+3. Super Muscle Bomber - The International Blowout [Green Board] (1994)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=1707&amp;o=2</desc>
+		<image>./images/mbombrd-image.png</image>
+		<video>./snap/mbombrd.mp4</video>
+		<marquee>./images/mbombrd-marquee.png</marquee>
+		<thumbnail>./images/mbombrd-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>4</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014745" />
+	</game>
+	<game>
+		<path>./megaman.zip</path>
+		<name>Mega Man: The Power Battle (CPS1, USA 951006)</name>
+		<desc>Arcade Video game published 30 years ago:
+
+Mega Man - The Power Battle (c) 1995 Capcom USA, Incorporated.
+
+North American release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Rockman - The Power Battle [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 91635B-2
+
+- PORTS -
+
+* CONSOLES: 
+[US] Nintendo GBA "Mega Man Anniversary Collection": Planned, but never published. 
+[US] Nintendo GameCube (june.22, 2004) "Mega Man Anniversary Collection [Model DOL-G60E-USA]"
+[US] Sony PS2 (june.22, 2004) "Mega Man Anniversary Collection [Model SLUS-20833]"
+[US] Microsoft XBOX (mar.15, 2005) "Mega Man Anniversary Collection")
+
+* OTHERS:
+Arcade [Capcom Play System II] (1995)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69772&amp;o=2</desc>
+		<image>./images/megaman-image.png</image>
+		<video>./snap/megaman.mp4</video>
+		<marquee>./images/megaman-marquee.png</marquee>
+		<thumbnail>./images/megaman-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus Co-op</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20170923T031232</lastplayed>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014755" />
+	</game>
+	<game>
+		<path>./mercsj.zip</path>
+		<name>Senjou no Ookami II (Japan 900302)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+戦場の狼II (c) 1990 Capcom.
+(Senjou no Ookami II)
+
+The US faces a grave crisis! The former president has been kidnapped by a group of revolutionaries while on a trip on Central Africa meant to promote world peace. Take control of three highly skilled anti-terrorist soldiers and venture through enemy lines to save the former president &amp; annihilate the rebel army in the process. Features solid graphics &amp; sound, plenty of weapons &amp; vehicles to use and hulking bosses to defeat.
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware
+B-Board ID: 89625B-1
+
+Players: Up to 3
+Control per player: 8-way joystick
+Buttons per player: 2
+
+- TRIVIA -
+
+Senjou no Ookami II was released in March 1990 in Japan. It is known outside Japan as "Mercs". 
+
+The title of this game translates from Japanese as 'Wolf of the Battlefield II'.
+
+Pony Canyon / Scitron released a limited-edition soundtrack album for this game (G.S.M. Capcom 3 - PCCB-00030) on May 21, 1990.
+
+- TIPS AND TRICKS -
+
+* At the end of Stage 1, a large plane rises in front of the player. If you stand .25 to .5 inches up from the bottom of the cliff, and line up so your bullets will hit just to the right of the plane's center, it cannot hit you with its cannon. This takes practice.
+
+- SERIES -
+
+1. Senjou no Ookami (1985)
+2. Senjou no Ookami II [CP-S No. 09] (1990)
+
+- STAFF -
+
+Chief designer: S. Okano, Tokuro Fujiwara (A. Kume), Kijima
+Character designers: Hitoshi Nishio, T. Hayashi
+Sound: M. Gotoh
+Sound programmer: Yoshihiro Sakaguchi (Y. Sakaguchi)
+Programmers: M. Akahori, T. Ohta, Y. Matsui
+
+- PORTS -
+
+* CONSOLES: 
+[JP] Sega Mega Drive (sept.27, 1991) "Senjou no Ookami II [Model G-4051]" 
+[JP] Sega Saturn (nov.12, 1998) "Capcom Generation Dai 4 Shou Kokou no Eiyuu [Model T-1235G]" 
+[JP] Sony PlayStation (nov.12, 1998) "Capcom Generation Dai 4 Shou Kokou no Eiyuu [Model SLPS-01701]" 
+[JP] Sony PS2 (mar.2, 2006) "Capcom Classics Collection [Model SLPM-66317]" 
+
+* HANDHELDS: 
+[JP] Sony PSP (sept.7, 2006) "Capcom Classics Collection [Model ULJM-05104]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2392&amp;o=2</desc>
+		<image>./images/mercsj-image.png</image>
+		<video>./snap/mercsj.mp4</video>
+		<marquee>./images/mercsj-marquee.png</marquee>
+		<thumbnail>./images/mercsj-thumb.png</thumbnail>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Walking</genre>
+		<players>3</players>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014835" />
+	</game>
+	<game>
+		<path>./msword.zip</path>
+		<name>Magic Sword: Heroic Fantasy (World 900725)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+Magic Sword - Heroic Fantasy (c) 1990 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, see the original Japanese release entry; "Magic Sword - Heroic Fantasy [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-3
+
+- UPDATES -
+
+Revision 1:
+* Build date: 900623
+
+Revision 2:
+* Build date: 900725
+* Magic attacks hexagram graphic replaced by a lightning bolt.
+
+- PORTS -
+
+Here is a list of ports released outside Japan. To see Japanese ports, please see the original Japanese version entry; "Magic Sword - Heroic Fantasy [B-Board 89625B-1]".
+
+* CONSOLES:
+[US] Nintendo SNES (aug.1992) "Magic Sword [Model SNS-MD-USA]" 
+[EU] Nintendo SNES (mar.18, 1993) "Magic Sword [Model SNSP-MD-EUR]" 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+[AU] Sony PlayStation 2 (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[US] [EU] [AU] [KO] Microsoft XBOX 360 [XBLA] (apr.14, 2010) "Final Fight: Double Impact" 
+[US] [EU] Sony PlayStation 3 [PSN] (apr.15, 2010) "Final Fight: Double Impact" 
+
+* HANDHELDS: 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]"
+
+* OTHERS: 
+[US] Apple iPhone/iPad (nov.4, 2010) "Capcom Arcade [Model 397347348]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69750&amp;o=2</desc>
+		<image>./images/msword-image.png</image>
+		<video>./snap/msword.mp4</video>
+		<marquee>./images/msword-marquee.png</marquee>
+		<thumbnail>./images/msword-thumb.png</thumbnail>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014903" />
+	</game>
+	<game>
+		<path>./mtwins.zip</path>
+		<name>Mega Twins (World 900619)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+Mega Twins (c) 1990 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, see the original Japanese release entry; "Chiki Chiki Boys [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-3
+
+- TRIVIA -
+
+These Export versions are censored: the kidnapped bikini girls in the later levels don't appear.
+
+- PORTS -
+
+Ports for the Commodore C64, ZX Spectrum and Amstrad CPC were advertised, but were never published.
+
+* CONSOLES: 
+[EU] Sega Mega Drive (1992) "Chiki Chiki Boys [Model 1075-50]" 
+[BR] Sega Mega Drive (1992) "Chiki Chiki Boys" by Tec Toy 
+[AU] Sega Mega Drive(1992) "Chiki Chiki Boys"
+[US] Sega Genesis (1993) "Chiki Chiki Boys [Model 1075]" 
+[KO] Sega Mega Drive (1993) by Samsung 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+[AU] Sony PlayStation 2 (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]" 
+
+* COMPUTERS: 
+[EU] Atari ST (1991) 
+[EU] Commodore Amiga (1991)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=1596&amp;o=2</desc>
+		<image>./images/mtwins-image.png</image>
+		<video>./snap/mtwins.mp4</video>
+		<marquee>./images/mtwins-marquee.png</marquee>
+		<thumbnail>./images/mtwins-thumb.png</thumbnail>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T014914" />
+	</game>
+	<game>
+		<path>./nemo.zip</path>
+		<name>Nemo (World 901130)</name>
+		<desc>Arcade Video game published 35 years ago:
+
+Nemo (c) 1990 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Nemo [B-Board 89625B-1]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 89624B-3
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69757&amp;o=2</desc>
+		<image>./images/nemo-image.png</image>
+		<video>./snap/nemo.mp4</video>
+		<marquee>./images/nemo-marquee.png</marquee>
+		<thumbnail>./images/nemo-thumb.png</thumbnail>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015001" />
+	</game>
+	<game>
+		<path>./pang3.zip</path>
+		<name>Pang! 3 (Europe 950601)</name>
+		<desc>Arcade Video game published 30 years ago:
+
+Pang! 3 (c) 1995 Mitchell.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Pang! 3 - Kaitou Tachi no Karei na Gogo [B-Board 94916-10]".
+
+- TECHNICAL -
+
+Capcom Play System hardware (CP-S)
+B-Board #: 94916-10
+
+- TRIVIA -
+
+This game is known in North America as "Buster Buddies".
+
+Sheila Van Buren holds the official record for this game with 2,256,411 points.
+
+- SERIES -
+
+1. Pang (1989)
+2. Super Pang (1990)
+3. Pang! 3 [B-Board 94916-10] (1995)
+4. Mighty! Pang [Green Board] (2000)
+5. Pang - Magical Michael (2010, Nintendo DS)
+
+- PORTS -
+
+* CONSOLES:
+[EU] Sony PlayStation (june.1998) "Super Pang Collection [Model SLES-00043]" 
+
+* HANDHELDS: 
+[EU] Sony PSP (jul.13, 2007) "Capcom Puzzle World [Model ULES-00647]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=1931&amp;o=2</desc>
+		<image>./images/pang3-image.png</image>
+		<video>./snap/pang3.mp4</video>
+		<marquee>./images/pang3-marquee.png</marquee>
+		<thumbnail>./images/pang3-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Mitchell</publisher>
+		<genre>Shooter / 3rd Person</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015041" />
+	</game>
+	<game>
+		<path>./pnickj.zip</path>
+		<name>Pnickies (Japan 940608)</name>
+		<desc>Arcade Video game published 31 years ago:
+
+Pnickies (c) 1994 Capcom Company, Limited.
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+[B-Board #: 89625B-1
+
+Players: Up to 2 simultaneously.
+Control per player: 8-way joystick
+Buttons per player: 2
+
+- TRIVIA -
+
+Pnickies was released in June 1994 in the Japanese arcades. It was known there as the 29th video game made for this system.
+
+Developed by Compile.
+
+- SCORING -
+
+Two ball set: 100 points.
+20 ball set: 10,050 points.
+40 ball set: 75,050 points.
+60 ball set: 400,050 points.
+71 ball set: 1,000,050 points.
+72 ball set: 10,557,336 points.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=1992&amp;o=2</desc>
+		<image>./images/pnickj-image.png</image>
+		<video>./snap/pnickj.mp4</video>
+		<marquee>./images/pnickj-marquee.png</marquee>
+		<thumbnail>./images/pnickj-thumb.png</thumbnail>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle / Drop</genre>
+		<players>2</players>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015048" />
+	</game>
+	<game>
+		<path>./punisher.zip</path>
+		<name>The Punisher (World 930422)</name>
+		<desc>Arcade Video game published 32 years ago:
+
+The Punisher (c) 1993 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "The Punisher [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 91635B-2
+
+- TRIVIA -
+
+In these Export releases, the Super Kick results blood graphics on the enemy instead of blue flames in the original Japanese version.
+
+- PORTS -
+
+* CONSOLES: 
+[US] Sega Genesis (june.1, 1994)
+[EU] Sega Mega Drive (1995)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69771&amp;o=2</desc>
+		<image>./images/punisher-image.png</image>
+		<video>./snap/punisher.mp4</video>
+		<marquee>./images/punisher-marquee.png</marquee>
+		<thumbnail>./images/punisher-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>2</players>
+		<playcount>4</playcount>
+		<lastplayed>20190411T184955</lastplayed>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015114" />
+	</game>
+	<game>
+		<path>./sf2.zip</path>
+		<name>Street Fighter II: The World Warrior (World 910522)</name>
+		<desc>Arcade Video game published 34 years ago:
+
+Street Fighter II - The World Warrior (c) 1991 Capcom Company, Limited. 
+
+Re-release/Updated hardware. For more information about the game itself, please see the original Japanese release entry; "Street Fighter II - The World Warrior [B-Board 90629B]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 90629B-3
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69759&amp;o=2</desc>
+		<image>./images/sf2-image.png</image>
+		<video>./snap/sf2.mp4</video>
+		<marquee>./images/sf2-marquee.png</marquee>
+		<thumbnail>./images/sf2-thumb.png</thumbnail>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>5</playcount>
+		<lastplayed>20190411T183843</lastplayed>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015133" />
+	</game>
+	<game>
+		<path>./sf2ce.zip</path>
+		<name>Street Fighter II': Champion Edition (World 920513)</name>
+		<desc>Arcade Video game published 33 years ago:
+
+Street Fighter II' - Champion Edition (c) 1992 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Street Fighter II' - Champion Edition [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+Capcom Play System hardware (CP-S) 
+B-Board #: 91635B-2
+
+- PORTS -
+
+Here is a list of ports released outside Japan. To see Japanese ports, please see the original Japanese version entry; "Street Fighter II' - Champion Edition [B-Board 91634B-2]".
+
+* CONSOLES: 
+[AU] Nintendo SNES (1993) "Street Fighter II Turbo - Hyper Fighting" 
+[AU] Sega Mega Drive (1993) "Street Fighter II' - Special Champion Edition [Sega Gold Collection]" 
+[BR] Sega Mega Drive (1993) "Street Fighter II' - Special Champion Edition [Model 047020]" by Tec Toy 
+[EU] Nintendo SNES (aug.1993) "Street Fighter II Turbo - Hyper Fighting [Model SNSP-TI-EUR]" 
+[US] Nintendo SNES (aug.1993) "Street Fighter II Turbo - Hyper Fighting [Model SNS-TI-USA]" 
+[US] Sega Genesis (sept.27, 1993) "Street Fighter II' - Special Champion Edition [Model T-12016]" 
+[EU] Sega Mega Drive (oct.1993) "Street Fighter II' - Special Champion Edition [Model 670-4179]" 
+[BR] Sega Master System (1997) "Street Fighter II [Model 030.010]" by Tec Toy 
+[EU] Sony PlayStation (1998) "Street Fighter Collection 2 [Model SLES-01721]" 
+[US] Sony PlayStation (oct.31, 1998) "Street Fighter Collection 2 [Model SLUS-00746]" 
+[US] Microsoft XBOX (sept.27, 2005) "Capcom Classics Collection" 
+[US] Sony PS2 (sept.27, 2005) "Capcom Classics Collection [Model SLUS-21316]" 
+[EU] Microsoft XBOX (nov.18, 2005) "Capcom Classics Collection" 
+[EU] Sony PS2 (nov.18, 2005) "Capcom Classics Collection [Model SLES-53661]" 
+
+* HANDHELDS: 
+[US] Sony PSP (oct.24, 2006) "Capcom Classics Collection Reloaded [Model ULUS-10134]" 
+[EU] Sony PSP (nov.10, 2006) "Capcom Classics Collection Reloaded [Model ULES-00377]" 
+[AU] Sony PSP (nov.16, 2006) "Capcom Classics Collection Reloaded" 
+
+* COMPUTERS: 
+[US] PC [MS Windows, CD-ROM] (2003) "Capcom Arcade Hits Volume 1" 
+
+* OTHERS: 
+[US] Mobile Phones (2008) 
+[US] Apple iPhone/iPad (nov.4, 2010) "Capcom Arcade [Model 397347348]" 
+[US] Apple iPhone/iPod (sept.15, 2011) "Street Fighter II Collection [Model 459660048]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69767&amp;o=2</desc>
+		<image>./images/sf2ce-image.png</image>
+		<video>./snap/sf2ce.mp4</video>
+		<marquee>./images/sf2ce-marquee.png</marquee>
+		<thumbnail>./images/sf2ce-thumb.png</thumbnail>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015214" />
+	</game>
+	<game>
+		<path>./sf2hf.zip</path>
+		<name>Street Fighter II': Hyper Fighting (World 921209)</name>
+		<desc>Arcade Video game published 33 years ago:
+
+Street Fighter II' - Hyper Fighting (c) 1992 Capcom.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Street Fighter II' Turbo - Hyper Fighting [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+Capcom Play System hardware (CP-S) 
+B-Board #: 91635B-2
+
+- TRIVIA -
+
+Street Fighter II' Hyper Fighting was released in December 1992 outside Japan. It is known in Japan as "Street Fighter II' Turbo - Hyper Fighting".
+
+- PORTS -
+
+Here is a list of ports released outside Japan. To see Japanese ports, please see the original Japanese version entry; "Street Fighter II' Turbo - Hyper Fighting [B-Board 91634B-2]".
+
+* CONSOLES: 
+[AU] Nintendo SNES (1993) "Street Fighter II Turbo - Hyper Fighting" 
+Sega Mega Drive [AU] (1993) "Street Fighter II' - Special Champion Edition [Sega Gold Collection]" 
+Sega Mega Drive [BR] (1993) "Street Fighter II' - Special Champion Edition [Model 047020]" by Tec Toy
+[EU] Nintendo SNES (aug.1993) "Street Fighter II Turbo - Hyper Fighting [Model SNSP-TI-EUR]" 
+[US] Nintendo SNES (aug.1993) "Street Fighter II Turbo - Hyper Fighting [Model SNS-TI-USA]" 
+[US] Sega Genesis (sept.27, 1993) "Street Fighter II' - Special Champion Edition [Model 670-4179]" 
+[EU] Sega Mega Drive (oct.1993) "Street Fighter II' - Special Champion Edition [Model 670-4179]" 
+[EU] Sony PlayStation (1998) "Street Fighter Collection 2 [Model SLES-01721]" 
+[US] Sony PlayStation (oct.31, 1998) "Street Fighter Collection 2 [Model SLUS-00746]" 
+[US] Microsoft XBOX (sept.27, 2005) "Capcom Classics Collection" 
+[US] Sony PS2 (sept.27, 2005) "Capcom Classics Collection [Model SLUS-21316]" 
+[EU] Microsoft XBOX (nov.18, 2005) "Capcom Classics Collection" 
+[EU] Sony PS2 (nov.18, 2005) "Capcom Classics Collection [Model SLES-53661]" 
+Microsoft XBOX 360 [XBLA] [EU] [US] (aug.2, 2006) 
+
+* HANDHELDS: 
+[US] Sony PSP (oct.24, 2006) "Capcom Classics Collection Reloaded [Model ULUS-10134]" 
+[EU] Sony PSP (nov.10, 2006) "Capcom Classics Collection Reloaded [Model ULES-00377]" 
+[AU] Sony PSP (nov.16, 2006) "Capcom Classics Collection Reloaded" 
+
+* OTHERS: 
+Apple iPhone/iPad [US] (nov.4, 2010) "Capcom Arcade [Model 397347348]" 
+Apple iPhone/iPod [US] (sept.15, 2011) "Street Fighter II Collection [Model 459660048]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2664&amp;o=2</desc>
+		<image>./images/sf2hf-image.png</image>
+		<video>./snap/sf2hf.mp4</video>
+		<marquee>./images/sf2hf-marquee.png</marquee>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015223" />
+	</game>
+	<game>
+		<path>./sfzch.zip</path>
+		<name>Street Fighter Zero (CPS Changer, Japan 951020)</name>
+		<desc>Capcom CPS Changer game published 30 years ago:
+
+Street Fighter Zero (c) 1995 Capcom Co., Ltd.
+
+CPS Changer release of SFZ. Identical to the Arcade release.
+
+- TIPS AND TRICKS -
+
+OPTION MENU
+Press Start 2 + Pause (F2 in MAME) at same time for 1 second.
+
+It Contains: Game config (difficulty, damage, time and sound test) &amp; Button config (change buttons).
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=60517&amp;o=2</desc>
+		<image>./images/sfzch-image.png</image>
+		<video>./snap/sfzch.mp4</video>
+		<marquee>./images/sfzch-marquee.png</marquee>
+		<thumbnail>./images/sfzch-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Game Console / Home Videogame</genre>
+		<players>2</players>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015307" />
+	</game>
+	<game>
+		<path>./slammast.zip</path>
+		<name>Saturday Night Slam Masters (World 930713)</name>
+		<desc>Arcade Video game published 32 years ago:
+
+Saturday Night Slam Masters (c) 1993 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Muscle Bomber - The Body Explosion [B-Board 91634B-2]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 91635B-2
+
+- TRIVIA -
+
+Saturday Night Slam Masters was released in July 1993 outside Japan. It is known in Japan as "Muscle Bomber - The Body Explosion". 
+
+Certain wrestlers had their names changed from Japanese audiences. They are as follows:
+Biff Slamkovich - Aleksey Zalazof.
+Gunloc - Lucky Colt.
+The Great Oni - Mysterious Budo.
+El Stingray - El Stinger.
+Alexander The Grater - Sheep The Royal.
+King Rasta Mom - Missing IQ Gomes.
+Jumbo Flap Jack - Kimala The Bouncer.
+Scorpion - Astro.
+
+- SERIES -
+
+1. Saturday Night Slam Masters [CP-S No. 27] (1993)
+2. Muscle Bomber Duo - Ultimate Team Battle [CP-S No. 28] (1993)
+3. Ring of Destruction - Slammasters II [CP-S II No. 06] (1994)
+
+- PORTS -
+
+* CONSOLES: 
+[AU] Nintendo SNES (1994) [Model SNSP-ZW] 
+[US] Nintendo SNES (june.1994) [Model SNS-ZW] 
+[EU] Nintendo SNES (sept.1994) [Model SNSP-ZW-EUR] 
+[US] Sega Genesis (1994) 
+[EU] Sega Mega Drive (1994)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2320&amp;o=2</desc>
+		<image>./images/slammast-image.png</image>
+		<video>./snap/slammast.mp4</video>
+		<marquee>./images/slammast-marquee.png</marquee>
+		<thumbnail>./images/slammast-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>4</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015341" />
+	</game>
+	<game>
+		<path>./strider.zip</path>
+		<name>Strider (USA, B-Board 89624B-2)</name>
+		<desc>Arcade Video game published 36 years ago:
+
+Strider (c) 1989 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, see the original Japanese version entry; "Strider Hiryu [B-Board 89625B-2]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-2
+
+- TRIVIA -
+
+On the title screen of these Export versions, Strider is written in English on top of the 'Hiryu' Kanji. The 'Hiryu' kanji are colored with a purple gradient. Instead of in the Japanese version's where Strider is written in katakana to the left of the 'Hiryu' kanji. The 'Hiryu' kanji starts out red, then catches on fire. 
+
+Also, in the US version, Strider Hiryu is missing his yell when swinging his sword. 
+
+The game was soon re-edited as "Strider [B-Board 89624B-3]".
+
+- SERIES -
+
+1. Strider [CP-S No. 03] (1989) 
+2. Strider 2 (1999)
+
+- PORTS -
+
+All released outside Japan are listed here. To see Japanese ports, please see the original Japanese entry of the game; "Strider Hiryu [B-Board 89625B-2]". 
+
+* CONSOLES: 
+[US] Nintendo NES (jul.1989) "Strider [Model NES-HX-USA]" 
+[US] Sega Genesis (1990) "Strider" 
+[BR] Sega Mega Drive (1991) "Strider": by Tec Toy.
+[EU] Sega Mega Drive (1991) "Strider"
+[US] [EU] Sega Master System (1991) "Strider [Model 9005]" 
+[KO] Sega Master System (1993) "Strider": by Samsung.
+[BR] Sega Master System(1993) "Strider": by Tec Toy.
+[US] Sony PlayStation (jul.28, 2000) "Strider 2 [Model SLUS-01163]": Found on disc 2.
+[EU] Sony PlayStation (dec.15, 2000) "Strider 2 [Model SLES-12867]": Found on disc 2.
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+[AU] Sony PlayStation 2 (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (mar.22, 2006) "Capcom Classics Collection Remixed [Model ULUS-10097]" 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]" 
+
+* COMPUTERS: 
+[EU] Amstrad CPC (1989) 
+[EU] Atari ST (1989): Re-released as a Budget edition (1990).
+[EU] [US] Commodore C64 (1989) 
+[EU] Commodore Amiga (1989) 
+[EU] PC [MS-DOS, 5.25"] (1989) 
+[EU] Sinclair ZX Spectrum (1989) 
+[EU] Amstrad CPC (1990): by Kixx.
+[EU] Amstrad CPC (1990) "Les Aventuriers" 
+[EU] Amstrad CPC (1991) "Capcom Collection" 
+[EU] Atari ST (1991) "Capcom Collection" 
+[EU] Commodore C64 (1991) "Capcom Collection" 
+[EU] Commodore Amiga (1991) "Capcom Collection" 
+[EU] Sinclair ZX Spectrum (1991) "Capcom Collection" 
+
+* OTHERS: 
+Tiger Handheld LCD Game [US] (19??)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2678&amp;o=2</desc>
+		<image>./images/strider-image.png</image>
+		<video>./snap/strider.mp4</video>
+		<marquee>./images/strider-marquee.png</marquee>
+		<thumbnail>./images/strider-thumb.png</thumbnail>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20170813T234910</lastplayed>
+		<gametime>39</gametime>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015402" />
+	</game>
+	<game>
+		<path>./unsquad.zip</path>
+		<name>U.N. Squadron (USA)</name>
+		<desc>Arcade Video game published 36 years ago:
+
+U.N. Squadron (c) 1989 Capcom USA, Incorporated.
+
+North American release. For more information on this game itself, refer to the original Japanese entry; "Area 88 [B-Board 88622B-3]".
+
+- TECHNICAL -
+
+Capcom Play System Hardware (CP-S)
+B-Board: 89624B-2
+
+- TRIVIA -
+
+U.N. Squadron was released in August 1989 in North America by Capcom USA. It is known in Japan as "Area 88".
+
+In this version, the special mission is missing.
+
+- SERIES -
+
+1. U.N. Squadron [CP-S No. 06] (1989) 
+2. Carrier Airwing [CP-S No. 12] (1990)
+
+- PORTS -
+
+All ports were listed in USA version including European ports. Please refer to the original Capcom entry for Japanese ports.
+
+* CONSOLES: 
+[US] Nintendo SNES (sept.1991) [Model SNS-E8]
+[EU] Nintendo SNES (dec.10, 1992) [Model SNSP-E8]
+
+* COMPUTERS: 
+[EU] Amstrad CPC (1990)
+[EU] Atari ST (1990)
+[EU] Sinclair ZX Spectrum (1990)
+[US] Commodore C64 [EU] (1990)
+Commodore Amiga [US] (1990)
+[EU] Amstrad CPC (1991) "Capcom Collection" 
+[EU] Atari ST (1991) "Capcom Collection" 
+[EU] Commodore C64 (1991) "Capcom Collection" 
+[EU] Commodore Amiga (1991) "Capcom Collection" 
+[EU] Sinclair ZX Spectrum (1991) "Capcom Collection"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=3012&amp;o=2</desc>
+		<image>./images/unsquad-image.png</image>
+		<video>./snap/unsquad.mp4</video>
+		<marquee>./images/unsquad-marquee.png</marquee>
+		<thumbnail>./images/unsquad-thumb.png</thumbnail>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Flying Horizontal</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015411" />
+	</game>
+	<game>
+		<path>./varth.zip</path>
+		<name>Varth: Operation Thunderstorm (World 920714)</name>
+		<desc>Arcade Video game published 33 years ago:
+
+Varth - Operation Thunderstorm (c) 1992 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Varth - Operation Thunderstorm [B-Board 88622B-3]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board #: 89624B-3
+
+- PORTS -
+
+* CONSOLES: 
+Sony PlayStation 2 [AU] (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[EU] Sony PSP (jul.21, 2006) "Capcom Classics Collection Remixed [Model ULES-00347]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69769&amp;o=2</desc>
+		<image>./images/varth-image.png</image>
+		<video>./snap/varth.mp4</video>
+		<marquee>./images/varth-marquee.png</marquee>
+		<thumbnail>./images/varth-thumb.png</thumbnail>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Flying Vertical</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015442" />
+	</game>
+	<game>
+		<path>./willow.zip</path>
+		<name>Willow (World)</name>
+		<desc>Arcade Video game published 36 years ago:
+
+Willow (c) 1989 Capcom USA, Incorporated.
+
+Export release. Game developed in Japan. For more information about the game itself, see the original Japanese release entry; "Willow [B-Board 88622B-3]".
+
+- TECHNICAL -
+
+Runs on the "CP System" hardware.
+B-Board ID: 89624B-3
+
+- UPDATES -
+
+There is an incorect Japan 'warning' on the first USA releases. Capcom USA soon removed this warning by releasing a new proper revision.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69743&amp;o=2</desc>
+		<image>./images/willow-image.png</image>
+		<video>./snap/willow.mp4</video>
+		<marquee>./images/willow-marquee.png</marquee>
+		<thumbnail>./images/willow-thumb.png</thumbnail>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>2</players>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015515" />
+	</game>
+	<game>
+		<path>./wofsjc.zip</path>
+		<name>019 wofsjc</name>
+		<desc>游戏资源来自网路，仅供交流、演示，请勿用于商业用途。
+当年大陆最常见的盗版，音效比原版还带感。</desc>
+		<image>./snap/三国志 II (三美版).png</image>
+		<video>./snap/wofj.mp4</video>
+		<playcount>5</playcount>
+		<lastplayed>20200203T140958</lastplayed>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T032745" />
+	</game>
+</gameList>

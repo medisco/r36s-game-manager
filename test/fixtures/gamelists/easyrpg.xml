@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<gameList>
+    <game>
+        <path>./menu.ldb</path>
+        <name>menu</name>
+        <playcount>2</playcount>
+        <lastplayed>20230216T121358</lastplayed>
+        <gametime>54</gametime>
+    </game>
+</gameList>

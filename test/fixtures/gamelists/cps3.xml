@@ -1,0 +1,465 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./sfiii.zip</path>
+		<name>001 sfiii</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/街头霸王 III - 新世代.png</image>
+		<video>./snap/sfiii.mp4</video>
+	</game>
+	<game>
+		<path>./jojo.zip</path>
+		<name>004 jojo</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/乔乔的奇妙冒险.png</image>
+		<video>./snap/jojo.mp4</video>
+		<playcount>3</playcount>
+		<lastplayed>20170814T045514</lastplayed>
+		<gametime>13</gametime>
+	</game>
+	<game>
+		<path>./jojoba.zip</path>
+		<name>005 jojoba</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/乔乔的奇妙冒险 - 未来遗产.png</image>
+		<video>./snap/jojoba.mp4</video>
+		<playcount>2</playcount>
+		<lastplayed>20170810T194254</lastplayed>
+		<gametime>46</gametime>
+	</game>
+	<game>
+		<path>./redearth.zip</path>
+		<name>Red Earth (Europe 961121)</name>
+		<desc>Capcom CPS-III kit published 29 years ago:
+
+Red Earth (c) 1996 Capcom Company, Limited.
+
+Export release. Game developed in Japan. See the original for more information; "War-Zard".
+
+- TECHNICAL -
+
+Capcom Play System III Hardware (CP-S III)
+Game ID: CP-S III No. 01
+CD Number: Cap-WZD000
+CD Label: Cap-WZD-5
+
+- TRIVIA -
+
+Red Earth was released in October 1996.
+
+- UPDATES -
+
+* 961023
+* 961121
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=11036&amp;o=2</desc>
+		<image>./images/redearth-image.png</image>
+		<video>./snap/redearth.mp4</video>
+		<marquee>./images/redearth-marquee.png</marquee>
+		<thumbnail>./images/redearth-thumb.png</thumbnail>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus Co-op</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020632" />
+	</game>
+	<game>
+		<path>./sfiii2.zip</path>
+		<name>Street Fighter III 2nd Impact: Giant Attack (USA 970930)</name>
+		<desc>Capcom CPS-III kit published 28 years ago:
+
+Street Fighter III - 2nd Impact: Giant Attack (c) 1997 Capcom Company, Limited.
+
+The sequel to "Street Fighter III - New Generation". Joining the existing Street Fighter III cast are Hugo, Urien and recurring character Akuma (Gouki in the Japanese version). Other improvements include a speed increase, new moves and several damage-related tweaks.
+
+- TECHNICAL -
+
+Capcom Play System III Hardware (CP-S III)
+CD Number: Cap-3GA000
+CD Label: Cap-3GA-1
+
+Players: 2
+Control: 8-Way Joystick
+Buttons: 6
+=&gt; [1] LP (Jab), [2] MP (Short), [3] HP (Firece)
+=&gt; [4] LK (Strong), [5] MK (Forward), [6] HK (Roundhouse)
+
+- TRIVIA -
+
+Street Fighter III 2nd Impact was released on September 30, 1997.
+
+The 'Giant Attack' subtitle refers to the 2 huge characters that are added to the Street Fighter III series with this game: Hugo and Urien. 
+
+This is the only CPS3 game to feature a widescreen mode. 
+
+The character Hugo is based on the late WWF Hall of Famer Andre The Giant. He also made an appearance in "Final Fight" as a non-boss enemy. 
+
+The character Urien is identical in figure and fighting style to the boss character, Gill, except that Urien has much less hair, and his skin is the same color on both sides. 
+
+Gill, the boss character, has added a new Super Art to his arsenal, 'Meteor Strike', which is the only one listed as available in the Vs. screen. However, he does still have access to his 'Resurrection' Super Art.
+
+Firstsmile released a limited-edition soundtrack album for this game (Street Fighter III - 2nd Impact: Giant Attack Original Soundtrack - FSCA-10025) on December 17, 1997.
+
+- UPDATES -
+
+The Asian version has the "Voice Type" set to Off by default in the System Configuration. This causes some Japanese utterances from the characters to be replaced with grunts or silence. Set to Normal to restore the correct voices to the characters.
+
+- TIPS AND TRICKS -
+
+* To enable the widescreen mode, do the following: Go to Test Menu-&gt;Configuration-&gt;Game. Then change Screen Mode to Wide and save your settings.
+
+* Hidden Character: To enable Gouki/Akuma as a playable character go to Test Menu-&gt;Configuration-&gt;Game. Then highlight in this order:
+'Time Count Speed' and press Start x3
+'Event' and press MK x2
+'Screen Mode' and press HK x3
+'Bonus Game' and press Start x1
+'Damage Level' and press LK x4
+If you hear Gouki's/Akuma's voice, the input was correct.
+
+* Second method to play as Gouki/Akuma: At the Character Select Screen, highlight Ryu and press Down, Down, Up -&gt; move to Ken and press Up(x2), Down -&gt; move to Ryu and press UP -&gt; move to Ken and press Down -&gt; move to Sean and press Down(x2), Up, Down, Up(x3). Gouki's/Akuma's portrait should appear above Sean.
+
+* Play Against Hidden Rival: Get at least five super arts finishes and cannot lose a round. If done correctly, "Your rival has
+found you!" appear on the screen and fight his/her rival.
+
+* Play Against Gouki/Akuma: Get at least three perfect finishes without lose a round. If meet this condition, Gouki/Akuma will come up and Shun Goku Satsu on his/her final rival. Then you will fight Gouki/Akuma.
+
+* Play Against Shin Gouki/Shin Akuma: Defeat Gouki/Akuma with one super arts finishes and cannot lose a round. Also you cannot get three more via block damage. If done correctly, he will gets up and you will fight Shin Gouki/Shin Akuma. Defeat him and you will see the alternative ending.
+
+- SERIES -
+
+ORIGINAL
+1. Street Fighter (1987)
+2. Street Fighter II - The World Warrior [B-Board 90629B] (1991)
+3. Street Fighter II' - Champion Edition [B-Board 91634B-2] (1992)
+4. Street Fighter II' Turbo - Hyper Fighting [B-Board 91634B-2] (1992)
+5. Super Street Fighter II - The New Challengers [Green Board] (1993)
+6. Super Street Fighter II X - Grand Master Challenge [Green Board] (1994)
+7. Street Fighter III - New Generation (1997)
+8. Street Fighter III - 2nd Impact: Giant Attack (1997)
+9. Street Fighter III - 3rd Strike: Fight For The Future (1999)
+10. Hyper Street Fighter II - The Anniversary Edition [Green Board] (2003)
+11. Street Fighter IV (2008)
+12. Super Street Fighter IV - Arcade Edition (2010)
+13. Ultra Street Fighter IV (2014)
+14. Street Fighter V - Type Arcade (2016)
+15. Ultra Street Fighter II - The Final Challengers (2017, Switch)
+16. Street Fighter VI - Type Arcade (2023)
+
+ZERO
+1. Street Fighter Zero [Green Board] (1995)
+2. Street Fighter Zero 2 [Green Board] (1996)
+3. Street Fighter Zero 2 Alpha (1996)
+4. Street Fighter Zero 3 [Green Board] (1998)
+5. Street Fighter Zero 3 Upper [Model GDL-0002] (2001)
+
+EX
+1. Street Fighter EX (1996, ARC)
+2. Street Fighter EX Plus (1997, ARC)
+3. Street Fighter EX2 (1998, ARC)
+4. Street Fighter EX2 Plus (1999, ARC)
+5. Street Fighter EX3 [Model SLPS-20003] (2000, PS2)
+
+- STAFF -
+
+Character Designers: Who, D-Kurita, Chimorin Shogun, Shibaki, Chun, Jun Ikawa, Seiji Yano, Yuki Ishikawa, Shinnosuke N.
+Scroll Designers: Hiroshi Sugiyama, Yoko Fukumoto, Hiroyuki Imahori, Ojiji, Naobei, Akemi Kohama, Tama, Yamamoto Koji, Kouichi Takeda
+Original Art Works: Akira Yasuda (Akiman), Kinu Nishimura, NK
+Title Logo Designer: Shoei
+Instruction Designer: Sakomizu
+Programmers: Kazuhito Nakai, Nobuya Yoshizumi (LT1), Yuko Kawamura (Tate), Hiroshi Nakagawa (Raoh), Yosinobu Inada (Ine), Masahito Oh!Ya!, Akihiro Yokoyama
+Sound Effect Designers: Satoshi Ise, Hiroaki Kondo (X68K)
+Music Composers: Hideki Okugawa, Yuki Iwai
+Music Arrangement: Hideki Okugawa
+Planners: Seto Yasuhiro, Neo_G (H. Ishizawa), Numach
+
+* Voice Actors:
+Ryu, Yun Lee, Hugo: Wataru Takagi
+Ken Masters, Yang Lee: Koji Tobe
+Sean Matsuda: Isshin Chiba
+Ibuki, Effie: Yuri Amano
+Elena: Kahoru Fujino
+Oro: Kan Tokumaru
+Urien: Yuji Ueda
+Akuma, Shin Akuma: Tomomichi Nishimura
+Alex, Necro: Michael X. Sommers
+Dudley, Gill, Announcer: Bruce Robertson
+
+Message Translators: Erik Suzuki, Dan Okada, Chris Tang, Yumiko Nishi, Karla Oshiro de Freitas
+Producer: Tomoshi Sadamoto
+General Producers: Noritaka Funamizu, Yoshiki Okamoto
+
+Special Thanks: Tsuyoshi, Mayano, Tomo, Blbon, Takafumi Sagata, M. Aoki, N. Akei, H. Nakamura, H. Ojima, Yoji Mikami (X68K), Takuya Shiraiwa, Rita Rokos, Ryoji Yamamoto, Hard. Yas (-Follow-)
+CS Bug Checkers: Kunishige Matsubara, Manabu Matsumoto, Tomoyuki Yokota, Tetsuya Haze, Katsusuke Miura, Masahiro Kajitani, Takashi Hashimoto, Yoshihiko Kurata, Yoshihiro Tomita, Daisuke Sasaki, Akinori Murata
+Skill Smith - Test Play: TTK-K.S, Hiroshi. Sugimoto-Bug, Gon, Kohsuke-Arai (TKO)
+
+- PORTS -
+
+* CONSOLES: 
+[JP] Sega Dreamcast (Dec.16, 1999) "Street Fighter III W Impact [Model T-1211M]" 
+[US] Sega Dreamcast (june.19, 2000) "Street Fighter III Double Impact [Model T-1210N]" 
+[EU] Sega Dreamcast (Sep.15, 2000) "Street Fighter III Double Impact [Model T-7006D-50]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2667&amp;o=2</desc>
+		<image>./images/sfiii2-image.png</image>
+		<video>./snap/sfiii2.mp4</video>
+		<marquee>./images/sfiii2-marquee.png</marquee>
+		<thumbnail>./images/sfiii2-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>11</playcount>
+		<lastplayed>20230216T121845</lastplayed>
+		<gametime>45</gametime>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020640" />
+	</game>
+	<game>
+		<path>./sfiii3.zip</path>
+		<name>Street Fighter III 3rd Strike: Fight for the Future (Europe 990608)</name>
+		<desc>Capcom CPS-III kit published 26 years ago:
+
+Street Fighter III - 3rd Strike: Fight For The Future (c) 1999 Capcom.
+
+Street Fighter III 3rd Strike is a one-on-one fighting game for one or two players and is the second follow-up to "Street Fighter III", following "Street Fighter III: 2nd Impact". 
+
+3rd Strike increased the character roster by adding five new characters, notably including the legendary Chun-Li. New characters Remy, Makoto, Q, and Twelve were also added, bringing the total number of playable fighters to twenty. Also re-introduced was the fan-favourite 'Destroy the Car' bonus stage. 
+
+One of the new gameplay mechanics introduced in "3rd Strike" is the Guard Parry, also known as the 'Red Parry', which allows players to parry during guard stun, providing the timing is correct. Another new feature is after-match player evaluations in which the winner of a two-person match is graded in Offense, Defence, Tech and Extra. In single-player Arcade mode the player will always be evaluated, even in event of a loss. The grades range from E (lowest) to MSF, or Master Street Fighter (highest).
+
+The single-player mode consists of fighting ten regular opponents, which includes a character-specific rival as the penultimate opponent and 'Gill' as the final boss for each of the characters except for Gill himself, whose final boss is Alex. Despite his status as a regularly selectable character, the CPU version of Q can only be fought in the single-player mode as a secret challenger. Clearing the game with every character, including Gill, unlocks the extra options, including infinite super arts, will be available for toggling on and off. The full roster of playable characters are as follows:
+
+** Returning 2nd Impact characters **
+
+AKUMA
+Appears in 2nd Impact as a secret character and has a non-playable "Shin Akuma" version which can be selected in the Dreamcast version of the game in 2nd Impact. 
+
+ALEX
+The lead character of the Street Fighter III games. He fights with close-range wrestling and quick rushing attacks. His goal is to avenge the defeat of his friend, Tom, at the hands of Gill. 
+
+DUDLEY
+A dandy British boxer who, having been knighted since making a comeback and winning the championship title, enters the tournament to train for a contest that will be held in the presence of the British Royal Family. 
+
+ELENA
+An African princess who uses the fighting style of capoeira. She seeks to make new friends. 
+
+HUGO ANDORE
+A professional wrestler who wants to find a strong tag team partner. He is often accompanied by his manager, Poison. Based on the Andore enemy character from Final Fight, also a direct nod to late professional wrestler André the Giant.
+
+IBUKI
+An aspiring ninja whose fight in the tournament is part of her final exam. She is very quick and agile. 
+
+KEN MASTERS
+Knowing that Ryu has entered the tournament, Ken enters to test his strength against his old friend. 
+
+NECRO
+A Russian man who was kidnapped and experimented on in the Illuminati's "G-Project". In 2nd Impact, he finds a companion named Effie who follows him and mimics his actions. 
+
+ORO
+A hermit who seeks a fighter worthy to inherit his fighting style. He binds one arm while fighting, to keep from accidentally killing his opponent, except when performing specific special arts. 
+
+RYU
+As usual, Ryu enters the tournament to improve his skills and find worthy opponents. 
+
+SEAN MATSUDA
+A young Brazilian fighter who is being trained by Ken, Sean wants to improve his skills and prove his ability. 
+
+URIEN
+Gill's younger, bitter brother who wants to forcibly take the Illuminati from him. He can manipulate electricity and metal. 
+
+YANG LEE
+Yang is a Kung Fu expert from Hong Kong, and the twin brother of Yun Lee.
+
+YUN LEE
+A cocky fighter who, along with his brother, Yang, protects his hometown in Hong Kong. He's a happy-go-lucky person who likes to do things his own way. 
+
+GILL
+The leader of the secret organization known as the Illuminati, he wants to restore balance to the world. He can manipulate fire and ice.
+
+** Additional characters **
+
+CHUN-LI
+Chun-Li once again enters a World Fighting Tournament after the young orphan in her care was kidnapped under mysterious circumstances. 
+
+MAKOTO
+A young Japanese girl, trained in Rindoukan karate. Since her father's death, Makoto's dojo has been floundering, so she finds Ryu and challenges him to restore her dojo to a flourishing state. Her fighting style is suggestive of a more traditional style of karate. 
+
+Q
+A mysterious figure with a featureless facemask and concealing overcoat. While he can be chosen as a playable character, he is also a hidden computer-controlled opponent in the single-player mode. His design is based on K, the main character of the Tokusatsu show, 'Robot Detective K'. 
+
+REMY
+A long-haired French fighter wearing a leather jacket emblazoned with an omega. He bears a grudge against all fighters since his father disappeared and his sister died. His special moves are similar to those used by preceding Street Fighter characters Guile and Charlie as they are mostly charge based specials. 
+
+TWELVE
+One of the first successful soldiers of the Illuminati's "G-Project" experiment, and can shape his body into weapons. Twelve is ordered to hunt down and kill his prototype, Necro, as his first mission.
+
+- TECHNICAL -
+
+Capcom Play System III hardware (CPS III)
+CD Number: CAP-33S000
+CD Label: CAP-33S-1
+
+Players: 2
+Control: 8-way joystick
+Buttons: 6
+=&gt; [1] LP (Jab), [2] MP (Strong), [3] HP (Fierce)
+=&gt; [4] LK (Short), [5] MK (Forward), [6] HK (Roundhouse)
+
+- TRIVIA -
+
+Released in May 1999.
+
+Twelve's name is incorrectly spelt 'Tweleve' on the opponent selection screen. The mistake then appears again when the screen scrolls to display the next opponent choice.
+
+Shin Akuma is present in the game code. Shin Akuma in 3rd Strike differs somewhat from his 2nd Impact guise. For a start, in 2nd Impact Shin Akuma had his own audio samples. In 3rd Strike, he shares Akuma's soundfile. His second Super Art is somewhat glitchy at times, and unlike 2nd Impact, he seems to have only 2 outfits. The blue color outfit is for Player 1, and the white colour outfit for Player 2. Both are hardcoded.
+
+This is also the first Street Fighter game to adopt a rap/hip hop urban theme.
+
+- UPDATES -
+
+VER. 990512
+* Ken Vs. Makoto neutral throw bug: If Ken defeats Makoto with his neutral throw (i.e. knee bash), the game will reset.
+* Chou Denji Storm graphical glitch: P2 Yang has 'Chou Denji Storm' listed as one of his Super Arts instead of 'Tenshin-Senkyutai'.
+* Unblockables: Certain characters (Urien, Oro) have moves/combos which are impossible to block.
+
+VER. 990608
+* Ken Vs. Makoto neutral throw bug has been fixed and doesn't reset the game.
+* Unblockables are no longer unblockable.
+
+- TIPS AND TRICKS -
+
+* 6 Costume Colors: Highlight a fighter at the character selection screen and press one of the 6 buttons for the standard outfits (button 1 aka LP is the original color).
+
+* Secret Colour: Highlight a fighter at the character selection screen and press LP+MK+HP.
+
+* Play Against Q: Get at least five super art finishes and you cannot lose any rounds. However, you can get the grade at least D or above, and at least two special points needed. If done correctly, Q will appear and you will fight him on the stage you fought in (Also now Q's theme is playing).
+
+- SERIES -
+
+ORIGINAL
+1. Street Fighter (1987)
+2. Street Fighter II - The World Warrior [B-Board 90629B] (1991)
+3. Street Fighter II' - Champion Edition [B-Board 91634B-2] (1992)
+4. Street Fighter II' Turbo - Hyper Fighting [B-Board 91634B-2] (1992)
+5. Super Street Fighter II - The New Challengers [Green Board] (1993)
+6. Super Street Fighter II X - Grand Master Challenge [Green Board] (1994)
+7. Street Fighter III - New Generation (1997)
+8. Street Fighter III - 2nd Impact: Giant Attack (1997)
+9. Street Fighter III - 3rd Strike: Fight For The Future (1999)
+10. Hyper Street Fighter II - The Anniversary Edition [Green Board] (2003)
+11. Street Fighter IV (2008)
+12. Super Street Fighter IV - Arcade Edition (2010)
+13. Ultra Street Fighter IV (2014)
+14. Street Fighter V - Type Arcade (2016)
+15. Ultra Street Fighter II - The Final Challengers (2017, Switch)
+16. Street Fighter VI - Type Arcade (2023)
+
+ZERO
+1. Street Fighter Zero [Green Board] (1995)
+2. Street Fighter Zero 2 [Green Board] (1996)
+3. Street Fighter Zero 2 Alpha (1996)
+4. Street Fighter Zero 3 [Green Board] (1998)
+5. Street Fighter Zero 3 Upper [Model GDL-0002] (2001)
+
+EX
+1. Street Fighter EX (1996, ARC)
+2. Street Fighter EX Plus (1997, ARC)
+3. Street Fighter EX2 (1998, ARC)
+4. Street Fighter EX2 Plus (1999, ARC)
+5. Street Fighter EX3 [Model SLPS-20003] (2000, PS2)
+
+- STAFF -
+
+Character Designers: Who, Ikusan Z, D-Kurita, Chimorin Shogun, Sibaki, Chunzenji &amp; Rute, Tsuyoshi, Jun-Ikawa, Toshihiro Suzuki, Noya-T, Seiji Yano, Naoi Ryosuke (Hell), Tomo, Hirano=Daichi, Izumi. N, Akira Yasuda (Akiman) 
+Scroll Designers: Imahori 75%, Sugiyama 50%, Youko Fukumoto, Yuki Kyotani, Sawatch, Atsushi, Ryo Uno, Yusuke Saiwai, Kenichi Yamahashi 
+Original Artwork: Daigoro, Harumaru 
+Title Logo Designer: Y. Uchida 
+Instruction Designer: Sakomizu 
+Programmers: Kazuhito Nakai, Nobuya Yoshizumi (LT1), Yuko Kawamura (Tate), Hiroshi Nakagawa (Raoh), Y&amp;M.Inada (Ine), Masahito Oh!Ya!, Akihiro (Star) Yokoyama 
+Sound Effect Designers: Satoshi Ise, Yoshiki Sandou 
+Music Composer: Hideki Okugawa 
+Sound Designer: Kazuya Takimoto 
+Sound Management Director: Yoshinori Ono 
+Song Writers for Third Strike, Let's Get It On and Moving On: Infinite/Hideki Okugawa 
+Song Arrangement: Hideki Okugawa 
+Vocals: Infinite (Courtesy of Lock Down Entertainment Inc.) 
+Recording Engineer: Yutaka Shinoyama (Victor St.) (Lock Down Entertainment Inc.) 
+Mix Engineer: Paul Shubat (Lock Down Entertainment Inc.) 
+Assistant Engineer: Vladimir Nikolic (Lock Down Entertainment Inc.) 
+Artist Management: Cain (Lock Down Entertainment Inc.) 
+Planning: Hidetoshi Ishizawa (Neo_G), Haruo Murata, Numach (T.O), Yasunori Ichinose, Sada 36 
+Message Translators: Erik Suzuki, Dan Okada, Chris Tang 
+Producers: Noritaka Funamizu, Kouji Nakajima 
+General Producer: Yoshiki Okamoto 
+
+* Voice Actors: 
+Ryu: Touru Ohkawa 
+Ken Masters: Yuji Kishi 
+Sean Matsuda: Mitsuo Iwata 
+Yun Lee: Kentaro Itou 
+Yang Lee: Masakazu Suzuki 
+Ibuki/Effie: Yuri Amano 
+Elena: Mie Midori 
+Oro: Takashi Matsuyama 
+Akuma: Tomomichi Nishimura 
+Makoto: Makoto Tsumura 
+Remy: Eiji Sekiguchi 
+Chun-Li, Poison: Atsuko Tanaka 
+Urien, Necro, Twelve, Gill, Announcer: Lawrence Bayne
+Alex: Patrick Gallagan 
+Dudley: Francis Diakewsky 
+Q, Hugo: Len Carlson 
+
+Special Thanks: Youichi Egawa, Takuya Shiraiwa, Abu, Tomoaki Tsuji, Tobuto Dezaki (Mam2), Mitsuaki Araki (Tim2), Takechan, Oni-Suzuki, Hiroshi.Sugimoto-Bug, K. Shinano, Gon, Syachi (S. Ohoka), Yng. J. Matsubara, Miura Cuberick, Tetsuya Haze, Yoshihiro Tomita, Hmx-12 Hamada, Masayasu Mukai, Punch Kubozono, Tetsuya Iijima, Lisa E. Jones, Masayuki Fukumoto, Lance Luu, Nate Williams
+
+- PORTS -
+
+* CONSOLES: 
+[JP] Sega Dreamcast (june.29, 2000) "Street Fighter III - 3rd Strike: Fight for the Future [Model T-1209M]"
+[JP] Sega Dreamcast (Oct.4, 2000) "Street Fighter III - 3rd Strike: Fight for the Future [Model T-1213N]" 
+[JP] Sony PS2 (jul.22, 2004) "Street Fighter III - 3rd Strike: Fight for the Future [Model SLPM-65621]" 
+[JP] Sony PS2 (jul.22, 2004) "Street Fighter III - 3rd Strike [The Limited Edition] [Model CPCS-01009]" 
+[US] Sony PS2 (Aug.31, 2004) "Street Fighter Anniversary Collection" [Model SLUS-20949]
+[KO] Sony PlayStation 2 (Sep.3, 2008) "Street Fighter Anniversary Collection [PlayStation 2 Big Hit] [Model SLKA-25437]" 
+[EU] Sony PS2 (Oct.30, 2004) "Street Fighter Anniversary Collection" 
+[JP] Microsoft XBOX (Oct.28, 2004) "Street Fighter Anniversary Collection [Model STJ-00001]"
+[EU] Microsoft XBOX (Oct.29, 2004) "Street Fighter Anniversary Collection" 
+[AU] Microsoft XBOX (2004) "Street Fighter Anniversary Collection" 
+[US] Microsoft XBOX (Feb. 22, 2005) "Street Fighter Anniversary Collection [Model STJ-00001]" 
+[JP] Sony PS2 (Dec.14, 2006) "Street Fighter III - 3rd Strike [CapKore] [Model SLPM-66639]" 
+[JP] Sony PS2 (Sep.18, 2008) "Capcom vs SNK 2 Millionaire Fighting 2001 + Street Fighter III 3rd Strike Fight for the Future Value Pack [Model CPCS-01040]" 
+Sony Playstation 3 (Aug.23, 2011) "Street Fighter III - 3rd Strike" Online Edition 
+Microsoft XBOX 360 (Aug.24, 2011) "Street Fighter III - 3rd Strike" Online Edition
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2668&amp;o=2</desc>
+		<image>./images/sfiii3-image.png</image>
+		<video>./snap/sfiii3.mp4</video>
+		<marquee>./images/sfiii3-marquee.png</marquee>
+		<thumbnail>./images/sfiii3-thumb.png</thumbnail>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>8</playcount>
+		<lastplayed>20230216T121304</lastplayed>
+		<gametime>48</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020650" />
+	</game>
+</gameList>

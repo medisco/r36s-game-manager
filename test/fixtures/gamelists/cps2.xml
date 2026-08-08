@@ -1,0 +1,2274 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./19xx.zip</path>
+		<name>002 19XX - 命运否决战</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/19XX - 命运否决战.png</image>
+		<video>./snap/19xx.mp4</video>
+	</game>
+	<game>
+		<path>./avsp.zip</path>
+		<name>036 avsp</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/异形怼铁血战士.png</image>
+		<video>./snap/avsp.mp4</video>
+	</game>
+	<game>
+		<path>./1944.zip</path>
+		<name>001 1944</name>
+		<desc>游 戏 资 源 来 自 网 路， 仅 供 交 流、 演 示， 请 勿 用 于 商 业 用 途。</desc>
+		<image>./snap/1944 - 征服世界.png</image>
+		<video>./snap/1944.mp4</video>
+		<playcount>7</playcount>
+		<lastplayed>20190411T184232</lastplayed>
+	</game>
+	<game>
+		<path>./armwar.zip</path>
+		<name>Armored Warriors (Europe 941024)</name>
+		<desc>Capcom CPS-II cart. published 31 years ago:
+
+Armored Warriors (c) 1994 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Powered Gear - Strategic Variant Armor Equipment [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board releases: 
+
+NOTE: US releases also cover Canada.
+
+REVISION 1: 
+* Build date: 940920
+* US release
+
+REVISION 2: 
+* Build date: 941011
+* EUROPE release
+
+REVISION 3: 
+* Build date: 941024
+* US and EUROPE release
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=115&amp;o=2</desc>
+		<image>./images/armwar-image.png</image>
+		<video>./snap/armwar.mp4</video>
+		<marquee>./images/armwar-marquee.png</marquee>
+		<thumbnail>./images/armwar-thumb.png</thumbnail>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>3</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015552" />
+	</game>
+	<game>
+		<path>./batcir.zip</path>
+		<name>Battle Circuit (Europe 970319)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Battle Circuit (c) 1997 Capcom Company, Limited.
+
+European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Battle Circuit [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [Europe]
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69628&amp;o=2</desc>
+		<image>./images/batcir-image.png</image>
+		<video>./snap/batcir.mp4</video>
+		<marquee>./images/batcir-marquee.png</marquee>
+		<thumbnail>./images/batcir-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>4</players>
+		<playcount>1</playcount>
+		<lastplayed>20170805T053126</lastplayed>
+		<gametime>18</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015625" />
+	</game>
+	<game>
+		<path>./csclub.zip</path>
+		<name>Capcom Sports Club (Europe 971017)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Capcom Sports Club (c) 1997 Capcom Company, Limited.
+
+European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Capcom Sports Club [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [Europe]
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69630&amp;o=2</desc>
+		<image>./images/csclub-image.png</image>
+		<video>./snap/csclub.mp4</video>
+		<marquee>./images/csclub-marquee.png</marquee>
+		<thumbnail>./images/csclub-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Multiplay</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015643" />
+	</game>
+	<game>
+		<path>./cybots.zip</path>
+		<name>Cyberbots: Fullmetal Madness (Europe 950424)</name>
+		<desc>Capcom CPS-II cart. published 30 years ago:
+
+Cyberbots - Fullmetal Madness (c) 1995 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Cyberbots - Fullmetal Madness [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+In the original Japanese version's Vs. screen, a chapter title is displayed as well as the model number of each players' VA. The titles and model numbers are missing from these Export versions.
+
+After a 1P vs 2P match in the original Japanese version, the winning character speaks his (or her) victory quote and it is written on screen as well. In the export versions, the victory quote is just written on screen (without the voice sample).
+
+There is a POWEREDGEAR HIGHSCORE CAMPAIGN sequence after the staff credits missing on the export versions.
+
+Devilotte's servants, Dr. Shutain and Jigoku Daishi, are renamed Xavier and Gary.
+
+Gawaine's sword is called 'Magnablade' in the Japanese version. It is not referred to by name in the Export versions.
+
+- UPDATES -
+
+The USA version has the Winners Don't Use Drugs screen.
+
+- PORTS -
+
+Non-Japanese ports only.
+
+* CONSOLES:
+[US] Sony PlayStation 3 (sept.13, 2011) "Cyberbots: Fullmetal Madness [PSOne Classics] [Model NPJJ00510]"
+
+* HANDHELDS: 
+[US] Sony PlayStation Portable (sept.13, 2011) "Cyberbots: Fullmetal Madness [PSOne Classics] [Model NPJJ00510]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69632&amp;o=2</desc>
+		<image>./images/cybots-image.png</image>
+		<video>./snap/cybots.mp4</video>
+		<marquee>./images/cybots-marquee.png</marquee>
+		<thumbnail>./images/cybots-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015734" />
+	</game>
+	<game>
+		<path>./ddsom.zip</path>
+		<name>Dungeons &amp; Dragons: Shadow over Mystara (Europe 960619)</name>
+		<desc>Capcom CPS-II cart. published 29 years ago:
+
+Dungeons &amp; Dragons - Shadow Over Mystara (c) 1996 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Dungeons &amp; Dragons - Shadow Over Mystara [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build date: 960208
+* EUROPE release
+
+REVISION 2:
+* Build date: 960209
+* US and EUROPE releases
+
+REVISION 3:
+* Build date: 960223
+* EUROPE release
+
+REVISION 4: 
+* Build date: 960619
+* US and EUROPE releases
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69634&amp;o=2</desc>
+		<image>./images/ddsom-image.png</image>
+		<video>./snap/ddsom.mp4</video>
+		<marquee>./images/ddsom-marquee.png</marquee>
+		<thumbnail>./images/ddsom-thumb.png</thumbnail>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>4</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015818" />
+	</game>
+	<game>
+		<path>./ddtod.zip</path>
+		<name>Dungeons &amp; Dragons: Tower of Doom (Europe 940412)</name>
+		<desc>Capcom CPS-II cart. published 31 years ago:
+
+Dungeons &amp; Dragons - Tower of Doom (c) 1994 Capcom USA.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Dungeons &amp; Dragons - Tower of Doom [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1 
+* Build date: 940113
+* US and EUROPE releases
+
+REVISION 2
+* Build date: 940125
+* US release
+
+REVISION 3
+* Build date: 940412
+* EUROPE release
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69636&amp;o=2</desc>
+		<image>./images/ddtod-image.png</image>
+		<video>./snap/ddtod.mp4</video>
+		<marquee>./images/ddtod-marquee.png</marquee>
+		<thumbnail>./images/ddtod-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / 2.5D</genre>
+		<players>4</players>
+		<playcount>2</playcount>
+		<lastplayed>20170809T084451</lastplayed>
+		<gametime>58</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015904" />
+	</game>
+	<game>
+		<path>./dimahoo.zip</path>
+		<name>Dimahoo (Europe 000121)</name>
+		<desc>Capcom CPS-II cart. published 25 years ago:
+
+Dimahoo (c) 2000 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Great Mahou Daisakusen [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- SERIES -
+
+1. Sorcer Striker (1993)
+2. Kingdom Grandprix (1994)
+3. Dimahoo [Blue Board] (2000)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=640&amp;o=2</desc>
+		<image>./images/dimahoo-image.png</image>
+		<video>./snap/dimahoo.mp4</video>
+		<marquee>./images/dimahoo-marquee.png</marquee>
+		<thumbnail>./images/dimahoo-thumb.png</thumbnail>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Eighting / Raizing (Capcom license)</developer>
+		<publisher>Eighting / Raizing (Capcom license)</publisher>
+		<genre>Shooter / Flying Vertical</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20190411T190341</lastplayed>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015913" />
+	</game>
+	<game>
+		<path>./dstlk.zip</path>
+		<name>Darkstalkers: The Night Warriors (Europe 940705)</name>
+		<desc>Capcom CPS-II cart. published 31 years ago:
+
+Darkstalkers - The Night Warriors (c) 1994 Capcom.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Vampire - The Night Warriors [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+Darkstalkers - The Night Warriors was released in July 1994 outside Japan. It is known in Japan as "Vampire - The Night Warriors".
+
+In these export versions:
+- Gallon is named Jon Talbain.
+- Zabel Zarock is named Lord Raptor.
+- Aulbath is named Rikuo.
+- Phobos is named Huitzil.
+
+Huitzil is the diminutive of 'Huitzilopochtli' (which means 'Blue Hummingbird on the Left'). He was the chief god of the great Aztec city Tenochtitlan and after his death became the Aztec god of the Sun and War.
+
+Justin Wong holds the official record for this game with 687800 points on May 30, 2008.
+
+A Darkstalkers unit appears in the 1995 movie 'The Net'.
+
+Michael Jackson used to own this game (Serial number: 305260). It was sold at the official Michael Jackson Auction on Apr. 24th, 2009.
+
+- UPDATES -
+
+Blue Board releases: 
+
+REVISION 1
+* Build date: 940705
+* US and EUROPE releases.
+
+REVISION 2
+* Build date: 940818
+* US release.
+
+- SERIES -
+
+1. Darkstalkers - The Night Warriors [Blue Board] (1994)
+2. Night Warriors - Darkstalkers' Revenge [Blue Board] (1995)
+3. Vampire Savior - The Lord of Vampire [CP-S II No. 22] (1997)
+4. Vampire Savior 2 - The Lord of Vampire [CP-S II No. 26] (1997)
+5. Vampire Hunter 2 - Darkstalkers' Revenge [CP-S II No. 27] (1997)
+6. Darkstalkers 3 - Vampire Savior (1999, Sony PlayStation)
+7. Darkstalkers Chronicles - The Chaos Tower (2005, Sony PSP)
+
+- PORTS -
+
+Here is a list of ports released in North America and Europe.
+
+* CONSOLES: 
+Sega 32X: Unreleased prototype.
+[US] Sony PlayStation (mar.28, 1996) "Darkstalkers - The Night Warriors [Model SLUS-00036]" 
+[EU] Sony PlayStation (nov.1996) "Darkstalkers - The Night Warriors [Model SLES-00251]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=595&amp;o=2</desc>
+		<image>./images/dstlk-image.png</image>
+		<video>./snap/dstlk.mp4</video>
+		<marquee>./images/dstlk-marquee.png</marquee>
+		<thumbnail>./images/dstlk-thumb.png</thumbnail>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T015946" />
+	</game>
+	<game>
+		<path>./ecofghtr.zip</path>
+		<name>Eco Fighters (World 931203)</name>
+		<desc>Capcom CPS-II cart. published 32 years ago:
+
+Eco Fighters (c) 1993 Capcom Company, Limited.
+
+North American &amp; World release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Ultimate Ecology [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Etc.]
+
+- UPDATES -
+
+Blue Board revisions:
+
+REVISION 1
+* Build date: 931203
+* WORLD and US releases.
+
+REVISION 2
+* Build date: 940215
+* US release.
+
+- PORTS -
+
+* CONSOLES: 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+Sony PlayStation 2 [AU] (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+
+* HANDHELDS: 
+[US] Sony PSP (oct.24, 2006) "Capcom Classics Collection Reloaded [Model ULUS-10134]" 
+[EU] Sony PSP (nov.10, 2006) "Capcom Classics Collection Reloaded [Model ULES-00377]" 
+[AU] Sony PSP (nov.16, 2006) "Capcom Classics Collection Reloaded"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=737&amp;o=2</desc>
+		<image>./images/ecofghtr-image.png</image>
+		<video>./snap/ecofghtr.mp4</video>
+		<marquee>./images/ecofghtr-marquee.png</marquee>
+		<thumbnail>./images/ecofghtr-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Flying Horizontal</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020040" />
+	</game>
+	<game>
+		<path>./gigawing.zip</path>
+		<name>Giga Wing (USA 990222)</name>
+		<desc>Capcom CPS-II cart. published 26 years ago:
+
+Giga Wing (c) 1999 Capcom Ent., Inc.
+
+North American release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Giga Wing [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA]
+
+- PORTS -
+
+* CONSOLES: 
+[US] Sega Dreamcast (jul.19, 2000) [Model T-1209N] 
+Sega Dreamcast [EU] (oct.20, 2000) [Model T-7008D-50]
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69639&amp;o=2</desc>
+		<image>./images/gigawing-image.png</image>
+		<video>./snap/gigawing.mp4</video>
+		<marquee>./images/gigawing-marquee.png</marquee>
+		<thumbnail>./images/gigawing-thumb.png</thumbnail>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Takumi (Capcom license)</developer>
+		<publisher>Takumi (Capcom license)</publisher>
+		<genre>Shooter / Flying Vertical</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020117" />
+	</game>
+	<game>
+		<path>./hsf2.zip</path>
+		<name>Hyper Street Fighter II: The Anniversary Edition (USA 040202)</name>
+		<desc>Capcom CPS-II cart. published 21 years ago:
+
+Hyper Street Fighter II - The Anniversary Edition (c) 2004 Capcom Ent., Inc. [Capcom USA sub.]
+
+North American release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Hyper Street Fighter II - The Anniversary Edition [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA]
+
+- PORTS -
+
+Here is a list of ports released in North America, Europe, and Australia.
+
+* CONSOLES: 
+Microsoft XBOX [AU] (2004) "Street Fighter Anniversary Collection" 
+[EU] Sony PS2 (may.28, 2004) "Hyper Street Fighter II - The Anniversary Edition [Model SLES-52444]" 
+[US] Sony PS2 (aug.31, 2004) "Street Fighter Anniversary Collection [Model SLUS-20949]" 
+[EU] Microsoft XBOX (oct.29, 2004) "Street Fighter Anniversary Collection" 
+[EU] Sony PS2 (oct.30, 2004) "Street Fighter Anniversary Collection" 
+[US] Microsoft XBOX (feb.22, 2005) "Street Fighter Anniversary Collection"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69644&amp;o=2</desc>
+		<image>./images/hsf2-image.png</image>
+		<video>./snap/hsf2.mp4</video>
+		<marquee>./images/hsf2-marquee.png</marquee>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020127" />
+	</game>
+	<game>
+		<path>./jyangoku.zip</path>
+		<name>Jyangokushi: Haoh no Saihai (Japan 990527)</name>
+		<desc>Capcom CPS-II cart. published 26 years ago:
+
+Jangokushi - Haou no Saihai (c) 1999 Capcom.
+
+A mahjong game from Capcom.
+
+- TECHNICAL -
+
+Main CPU: Motorola 68000 (@ 11.8 Mhz), Zilog Z80 (@ 8 Mhz)
+Sound Chips: Q-Sound (@ 4 Mhz)
+
+Players: 2
+Buttons: 6
+
+- TRIVIA -
+
+Jangokushi Haou no Saihai was released in May 1999
+
+The title of this game translates from Japanese as 'Jong Countries' Intentions - Supreme Ruler's Dice and Tiles'.
+
+The title 'Jangokushi' is a pun on 'Sangokushi', the saga of the Three Kingdoms, which this game is based on.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=8456&amp;o=2</desc>
+		<image>./images/jyangoku-image.png</image>
+		<video>./snap/jyangoku.mp4</video>
+		<thumbnail>./images/jyangoku-thumb.png</thumbnail>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Tabletop / Mahjong</genre>
+		<players>1</players>
+		<playcount>2</playcount>
+		<lastplayed>20200203T101618</lastplayed>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020154" />
+	</game>
+	<game>
+		<path>./megaman2.zip</path>
+		<name>Mega Man 2: The Power Fighters (USA 960708)</name>
+		<desc>Capcom CPS-II cart. published 29 years ago:
+
+Mega Man 2 - The Power Fighters (c) 1996 Capcom.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Rockman 2 - The Power Fighters [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- SERIES -
+
+1. Mega Man - The Power Battle [CP-S No. 31] (1995)
+2. Mega Man 2 - The Power Fighters [CP-S II No. 17] (1996)
+
+- PORTS -
+
+* CONSOLES:
+[US] Nintendo GBA: Release cancelled.
+Nintendo GameCube [US] (2004) "Mega Man Anniversary Collection [Player's Choice] [Model DOLG60E]"
+Nintendo GameCube [US] (june.22, 2004) "Mega Man Anniversary Collection [Model DOLG60E]"
+Sony PS2 [US] (june.22, 2004) "Mega Man Anniversary Collection [Model SLUS-20833]"
+[US] Microsoft XBOX (mar.15, 2005) "Mega Man Anniversary Collection"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=1602&amp;o=2</desc>
+		<image>./images/megaman2-image.png</image>
+		<video>./snap/megaman2.mp4</video>
+		<marquee>./images/megaman2-marquee.png</marquee>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus Co-op</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20190411T190936</lastplayed>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020204" />
+	</game>
+	<game>
+		<path>./mmatrix.zip</path>
+		<name>Mars Matrix: Hyper Solid Shooting (USA 000412)</name>
+		<desc>Capcom CPS-II cart. published 25 years ago:
+
+Mars Matrix - Hyper Solid Shooting (c) 2000 Capcom Ent., Inc.
+
+North American release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Mars Matrix - Hyper Solid Shooting [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA]
+
+- PORTS -
+
+* CONSOLES:
+[JP] Sega Dreamcast (nov.09, 2000) "Mars Matrix [Model T-1238N]"
+[US] Sega Dreamcast (apr.25, 2001) "Mars Matrix [Model T-1221N]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69646&amp;o=2</desc>
+		<image>./images/mmatrix-image.png</image>
+		<video>./snap/mmatrix.mp4</video>
+		<marquee>./images/mmatrix-marquee.png</marquee>
+		<thumbnail>./images/mmatrix-thumb.png</thumbnail>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Takumi (Capcom license)</developer>
+		<publisher>Takumi (Capcom license)</publisher>
+		<genre>Shooter / Flying Vertical</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020257" />
+	</game>
+	<game>
+		<path>./mpang.zip</path>
+		<name>Mighty! Pang (Europe 001010)</name>
+		<desc>Capcom CPS-II cart. published 25 years ago:
+
+Mighty! Pang (c) 2000 Mitchell Corp.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Mighty! Pang [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69658&amp;o=2</desc>
+		<image>./images/mpang-image.png</image>
+		<video>./snap/mpang.mp4</video>
+		<marquee>./images/mpang-marquee.png</marquee>
+		<thumbnail>./images/mpang-thumb.png</thumbnail>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Mitchell (Capcom license)</developer>
+		<publisher>Mitchell (Capcom license)</publisher>
+		<genre>Shooter / 3rd Person</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020317" />
+	</game>
+	<game>
+		<path>./msh.zip</path>
+		<name>Marvel Super Heroes (Europe 951024)</name>
+		<desc>Capcom CPS-II cart. published 30 years ago:
+
+Marvel Super Heroes (c) 1995 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Marvel Super Heroes [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- PORTS -
+
+* CONSOLES: 
+[US] Sega Saturn (sept.30, 1997) "Marvel Super Heroes [Model T-1214H]" 
+[EU] Sega Saturn (dec.1997) "Marvel Super Heroes [Model T-7032H-50]" 
+[US] Sony PlayStation (sept.24, 1997) "Marvel Super Heroes [Model SLUS-00257]" 
+[EU] Sony PlayStation (dec.1997) "Marvel Super Heroes [Model SLES-00932]" 
+Sony PlayStation 3 [PSN] [US] (sept.25, 2012) "Marvel vs. Capcom Origins" 
+Microsoft XBOX 360 [XBLA] [US] [EU] [AU] (sept.26, 2012) "Marvel vs. Capcom Origins" 
+Sony PlayStation 3 [PSN] [EU] (oct.10, 2012) "Marvel vs. Capcom Origins"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69647&amp;o=2</desc>
+		<image>./images/msh-image.png</image>
+		<video>./snap/msh.mp4</video>
+		<marquee>./images/msh-marquee.png</marquee>
+		<thumbnail>./images/msh-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020410" />
+	</game>
+	<game>
+		<path>./mshvsf.zip</path>
+		<name>Marvel Super Heroes Vs. Street Fighter (Europe 970625)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Marvel Super Heroes vs. Street Fighter (c) 1997 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Marvel Super Heroes vs. Street Fighter [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board revisions:
+
+REVISION 1:
+* Build date: 970625
+* US &amp; EUROPE releases.
+
+REVISION 2:
+* Build date: 970827
+* US release.
+
+- PORTS -
+
+* CONSOLES: 
+[EU] Sony PlayStation (1999) "Marvel Super Heroes vs. Street Fighter [Model SLES-01792]" 
+[US] Sony PlayStation (feb.23, 1999) "Marvel Super Heroes vs. Street Fighter [Model SLUS-00793]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69650&amp;o=2</desc>
+		<image>./images/mshvsf-image.png</image>
+		<video>./snap/mshvsf.mp4</video>
+		<marquee>./images/mshvsf-marquee.png</marquee>
+		<thumbnail>./images/mshvsf-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020420" />
+	</game>
+	<game>
+		<path>./mvsc.zip</path>
+		<name>Marvel Vs. Capcom: Clash of Super Heroes (Europe 980123)</name>
+		<desc>Capcom CPS-II cart. published 27 years ago:
+
+Marvel vs. Capcom - Clash of Super Heroes (c) 1998 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Marvel vs. Capcom - Clash of Super Heroes [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+Most people probably already know that some of the characters' names were changed in the export versions (e.g., Rockman was changed to Megaman, etc.). 
+
+When they recorded the announcer's voice, she had to say both the original names and the 'Export' ones during the recording. But for some of the characters' names that were NOT changed, there were alternate pronunciations recorded.
+For example, when you select Chun-Li in the original Japanese version, the way the announcer pronounces 'Chun' rhymes with 'noon'. 
+In the Export versions, the way she pronounces 'Chun' rhymes with 'fun'. There is also an unused alternate pronunciation of Zangief (which sounds like 'Zain-geef') that can be heard in the Sound Test. 
+
+Megaman's 'Rock Upper' move in the original Japanese version is called 'Mega Upper' in the Export versions, simply because the name of the character is different in Japan and Worldwide.
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build date: 971222
+* US release.
+
+REVISION 2:
+* Build date: 980112
+* EUROPE release.
+
+REVISION 3:
+* Build date: 980123
+* US &amp; EUROPE releases.
+
+- PORTS -
+
+* CONSOLES:
+[US] Sega Dreamcast (sept.30, 1999) "Marvel vs. Capcom - Clash of Super Heroes [Model T-1202N]": Re-released as Sega All Stars edition (2000)
+[US] Sony PlayStation (jan.27, 2000) "Marvel vs. Capcom - Clash of Super Heroes [Model SLUS-01059]" 
+[EU] Sony PlayStation (jan.31, 2000) "Marvel vs. Capcom - Clash of Super Heroes [Model SLES-02305]" 
+[EU] Sega Dreamcast (june.23, 2000) "Marvel vs. Capcom - Clash of Super Heroes [Model T-7002D-61]"
+[US] Sony PlayStation 3 [PSN] (sept.25, 2012) "Marvel vs. Capcom Origins" 
+[US] [EU] [AU] Microsoft XBOX 360 [XBLA] (sept.26, 2012) "Marvel vs. Capcom Origins" 
+[EU] Sony PlayStation 3 [PSN] (oct.10, 2012) "Marvel vs. Capcom Origins"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69653&amp;o=2</desc>
+		<image>./images/mvsc-image.png</image>
+		<video>./snap/mvsc.mp4</video>
+		<marquee>./images/mvsc-marquee.png</marquee>
+		<thumbnail>./images/mvsc-thumb.png</thumbnail>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020430" />
+	</game>
+	<game>
+		<path>./nwarr.zip</path>
+		<name>Night Warriors: Darkstalkers' Revenge (Europe 950316)</name>
+		<desc>Capcom CPS-II cart. published 30 years ago:
+
+Night Warriors - Darkstalkers' Revenge (c) 1995 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Vampire Hunter - Darkstalkers' Revenge [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+The original Japanese version featured an expanded epilogue on each character's ending. This was removed in the Export releases and only features the character art in the background. 
+
+Also in these Export versions: 
+* Gallon is named Jon Talbain.
+* Zabel Zarock is named Lord Raptor. 
+* Aulbath is named Rikuo.
+* Phobos is named Huitzil.
+* Lei-Lei is named Hsien-Ko.
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build Date: 950316
+* EUROPE release
+
+REVISION 2:
+* Build Date: 950406
+* US release
+
+- PORTS -
+
+(North American and European releases only) 
+
+* CONSOLES: 
+[EU] Sega Saturn (1996) "Night Warriors - Darkstalkers' Revenge [Model T-7009H-50]" 
+[US] Sega Saturn (feb.22, 1996) "Night Warriors - Darkstalkers' Revenge [Model T-1208H]" 
+Sony PlayStation 3 [PSN] [US] (mar.12, 2013) "Darkstalkers Resurrection" 
+Microsoft XBOX 360 [XBLA] [US] (mar.13, 2013) "Darkstalkers Resurrection" 
+Sony PlayStation 3 [PSN] [EU] (mar.13, 2013) "Darkstalkers Resurrection"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=1774&amp;o=2</desc>
+		<image>./images/nwarr-image.png</image>
+		<video>./snap/nwarr.mp4</video>
+		<marquee>./images/nwarr-marquee.png</marquee>
+		<thumbnail>./images/nwarr-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020438" />
+	</game>
+	<game>
+		<path>./progear.zip</path>
+		<name>Progear (USA 010117)</name>
+		<desc>Capcom CPS-II cart. published 24 years ago:
+
+Progear (c) 2001 Capcom Ent., Inc.
+
+North American release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Progear no Arashi [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA]
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=3838&amp;o=2</desc>
+		<image>./images/progear-image.png</image>
+		<video>./snap/progear.mp4</video>
+		<marquee>./images/progear-marquee.png</marquee>
+		<thumbnail>./images/progear-thumb.png</thumbnail>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Cave (Capcom license)</developer>
+		<publisher>Cave (Capcom license)</publisher>
+		<genre>Shooter / Flying Horizontal</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020446" />
+	</game>
+	<game>
+		<path>./pzloop2.zip</path>
+		<name>Puzz Loop 2 (Europe 010302)</name>
+		<desc>Capcom CPS-II cart. published 24 years ago:
+
+Puzz Loop 2 (c) 2001 Mitchell Corp.
+
+European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Puzz Loop 2 [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [Europe]
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69663&amp;o=2</desc>
+		<image>./images/pzloop2-image.png</image>
+		<video>./snap/pzloop2.mp4</video>
+		<thumbnail>./images/pzloop2-thumb.png</thumbnail>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Mitchell (Capcom license)</developer>
+		<publisher>Mitchell (Capcom license)</publisher>
+		<genre>Puzzle / Toss</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020450" />
+	</game>
+	<game>
+		<path>./ringdest.zip</path>
+		<name>Ring of Destruction: Slammasters II (Europe 940902)</name>
+		<desc>Capcom CPS-II cart. published 31 years ago:
+
+Ring of Destruction - Slammasters II (c) 1994 Capcom Company, Limited.
+
+European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Super Muscle Bomber - The International Blowout [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [Europe]
+
+- TRIVIA -
+
+The names of several characters and the name of the game itself were changed in the Export releases. These changes re not reflected in the Tokyo stage, however. In this stage there is a jumbo monitor in the background which displays the original names of the characters who are fighting (in Japanese) and then displays the Super Muscle Bomber logo. Below is a list of the name changes.
+(Japanese name - Export version name)
+Alexei Zalazof - Biff Slamkovich 'The Rocking Ruskie'
+Mysterious Budo - Great Oni
+El Stinger - El Stingray
+Sheep The Royal - Alexander 'The Grater'
+Kimala The Bouncer - Jumbo 'Flap' Jack
+Lucky Colt - Gunlock
+Titan The Great - Titanic Tim
+'Missing IQ' Gomes - King Rasta 'Mon'
+Astro - The Scorpion
+
+- SERIES -
+
+1. Saturday Night Slam Masters [CP-S No. 27] (1993)
+2. Muscle Bomber Duo - Ultimate Team Battle [CP-S No. 28] (1993)
+3. Ring of Destruction - Slammasters II [CP-S II No. 06] (1994)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2225&amp;o=2</desc>
+		<image>./images/ringdest-image.png</image>
+		<video>./snap/ringdest.mp4</video>
+		<thumbnail>./images/ringdest-thumb.png</thumbnail>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020450" />
+	</game>
+	<game>
+		<path>./sfa.zip</path>
+		<name>Street Fighter Alpha: Warriors' Dreams (Europe 950727)</name>
+		<desc>Capcom CPS-II cart. published 30 years ago:
+
+Street Fighter Alpha - Warriors' Dreams (c) 1995 Capcom USA.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Street Fighter Zero [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+Street Fighter Alpha - Warriors' Dreams was released in June 1995 in North America and Europe.
+
+In these export versions, to maintain consistency with the previous games: 
+* Nash is named Charlie.
+* Gouki is named Akuma.
+* Vega is named M. Bison.
+
+Also, the original Japanese version plays an instrumental version of 'Itoshisato Setsunasato Kokorotsuyosato' during Dramatic Battle mode, the song which is played in the animated SFII movie during the 2-on-1 battle between Ryu and Ken with Vega (M. Bison in the export versions). It was not only changed in the export versions, but also in the home ports.
+
+- UPDATES -
+
+Blue Board revisions:
+
+NOTE: US releases also cover Canada. 
+
+REVISION 1:
+* Build date: 950605
+* EUROPE release. 
+
+REVISION 2:
+* Build date: 950627
+* US and EUROPE releases.
+
+REVISION 3:
+* Build date: 950718
+* EUROPE release. 
+
+REVISION 4:
+* Build date: 950727
+* EUROPE release.
+
+- PORTS -
+
+Here is a list of ports released in North America, Europe, and Australia.
+
+* CONSOLES: 
+[US] Sony PlayStation (dec.21, 1995) "Street Fighter Alpha - Warriors' Dreams [Model SLUS-00197]" 
+[EU] Sony PlayStation (may.1996) "Street Fighter Alpha - Warriors' Dreams [Model SLES-00199]" 
+[US] Sega Saturn (1996) "Street Fighter Alpha - Warriors' Dreams [Model T-1206H]"  
+[EU] Sega Saturn (jan.25, 1996) "Street Fighter Alpha - Warriors' Dreams [Model T-7008H-50]" 
+Sony PlayStation 2 [AU] (2006) "Street Fighter Alpha Anthology" by THQ
+[US] Sony PS2 (june.13, 2006) "Street Fighter Alpha Anthology [Model SLUS-21317]" 
+[EU] Sony PS2 (jul.7, 2006) "Street Fighter Alpha Anthology [Model SLES-54085]" 
+
+* HANDHELDS: 
+Nintendo Game Boy Color [EU] (1999) "Street Fighter Alpha - Warriors' Dreams [Model CGB-AFZP-EUR]" 
+Nintendo Game Boy Color [US] (mar.2000) "Street Fighter Alpha - Warriors' Dreams [Model CGB-AFZE-USA]" 
+
+* COMPUTERS: 
+PC [Windows 9x, CD-ROM] [US] (june.14, 2000) 
+
+* OTHERS: 
+Mobile Phones [US] (apr.2, 2005) "Street Fighter Alpha - Rapid Battle" 
+Windows Mobile [US] (dec.16, 2009)
+BlackBerry [US] (dec.21, 2009) "Street Fighter Alpha [Model 5342]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2649&amp;o=2</desc>
+		<image>./images/sfa-image.png</image>
+		<video>./snap/sfa.mp4</video>
+		<marquee>./images/sfa-marquee.png</marquee>
+		<thumbnail>./images/sfa-thumb.png</thumbnail>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020500" />
+	</game>
+	<game>
+		<path>./sfa2.zip</path>
+		<name>Street Fighter Alpha 2 (Europe 960229)</name>
+		<desc>Capcom CPS-II cart. published 29 years ago:
+
+Street Fighter Alpha 2 (c) 1996 Capcom.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Street Fighter Zero 2 [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+Street Fighter Alpha 2 was released in February 1996 in Europe and in March 1996 in the USA.
+
+In these export releases: 
+Nash is named Charlie.
+Vega is named M. Bison. 
+Gouki is named Akuma.
+Shin Gouki is named Shin Akuma.
+Satsui no Hadou ni Mezameta Ryu is named Evil Ryu.
+
+In the original Japanese version, specific locations are displayed on the 'next stage' screen. All export versions just tell you which country the stage is in. Perhaps someone at Capcom USA was too lazy to translate the location-specific text (which is in Japanese) and just used the country name (which is in English). Below are the place names that were left out of the non-Japanese versions, translated into English... 
+(Character: Stage location) 
+Ryu: Suzaku Castle, Japan 
+(Sagat vs.) Ryu: a big prairie, Australia 
+Ken: San Francisco Bay, USA 
+Chun-Li: Beijing, China 
+Sagat: Ayuthaya Temple Ruins, Thailand 
+Adon: Bank of the Chao Phraya River, Thailand 
+Birdie: London Station Underground, England 
+Charlie ('Nash' in Japan): Detroit Highway, USA 
+Guy: Metro City, USA 
+Rose: Genova City Port, Italy 
+Sodom: Arizona Desert, USA 
+M. Bison ('Vega' in Japan): Atop the VTOL, Brazil 
+(Charlie vs.) M. Bison: Guiana Highlands - Great Waterfalls, Venezuela 
+Akuma ('Gouki' in Japan): Gokuentou, Japan 
+Dan: Temple Street, Hong Kong 
+Dhalsim: Bank of the Ganges River, India 
+Zangief: Bilsk Steelworks, USSR 
+Gen: Shanghai, China 
+Rolento: New York, USA 
+Sakura: Setagaya-ku, 2-Choume, Tokyo, Japan
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1
+* Build date: 960229
+* EUROPE release
+
+REVISION 2
+* Build date: 960306
+* US release
+
+REVISION 3
+* Build date: 960430
+* US release
+
+- PORTS -
+
+These are ports released in North America, Europe, and Australia.
+
+* CONSOLES: 
+[EU] Sega Saturn (1996) "Street Fighter Alpha 2 [Model T-7026H-50]" 
+[US] Sega Saturn (sept.30, 1996) "Street Fighter Alpha 2 [Model T-1213H]" 
+[US] Sony PlayStation (sept.30, 1996) "Street Fighter Alpha 2 [Model SLUS-00258]"  
+[US] Nintendo SNES (nov.1996) "Street Fighter Alpha 2 [Model SNS-AUZE-USA]" 
+[EU] Sony PlayStation (dec.1996) "Street Fighter Alpha 2 [Model SLES-00496]" 
+[EU] Nintendo SNES (dec.19, 1996) "Street Fighter Alpha 2 [Model SNSP-AUZP-EUR]" 
+Sony PlayStation 2 [AU] (2006) "Street Fighter Alpha Anthology" by THQ
+[US] Sony PS2 (june.13, 2006) "Street Fighter Alpha Anthology [Model SLUS-21317]" 
+[EU] Sony PS2 (jul.7, 2006) "Street Fighter Alpha Anthology [Model SLES-54085]" 
+
+* COMPUTERS: 
+PC [MS Windows 9x, CD-ROM] [US] (nov.1, 1997) 
+PC [MS Windows 9x, CD-ROM] [EU] (1998)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2650&amp;o=2</desc>
+		<image>./images/sfa2-image.png</image>
+		<video>./snap/sfa2.mp4</video>
+		<marquee>./images/sfa2-marquee.png</marquee>
+		<thumbnail>./images/sfa2-thumb.png</thumbnail>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>2</playcount>
+		<lastplayed>20200203T101239</lastplayed>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020507" />
+	</game>
+	<game>
+		<path>./sfa3.zip</path>
+		<name>Street Fighter Alpha 3 (Europe 980904)</name>
+		<desc>Capcom CPS-II cart. published 27 years ago:
+
+Street Fighter Alpha 3 (c) 1998 Capcom.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, see the original Japanese release entry; "Street Fighter Zero 3 [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+Bam Margera of MTV's 'Jackass' and 'Viva La Bam' has owned this game before in his house. In the episode of 'Viva La Bam' called "Uncivil War", one of the arcade cabinets in Bam's laundry room running "Street Fighter Alpha 3" can be briefly shown for a second.
+
+In all Export releases: 
+- Gouki is named Akuma.
+- M. Bison is named Balrog.
+- Nash is named Charlie. 
+- Vega is named M. Bison.
+- Shin Vega is named Final Bison.
+- Balrog is named Vega.
+
+In Europe and the Western Hemisphere: 
+- The Z-ISM is called A-ISM (representing Alpha).
+
+In the original Japanese version, specific locations were given for each stage (in Japanese) along with the name of the country (in English). Only the country name is given in all Export versions, with the more specific info being removed instead of being translated. Here is the list:
+Adon: Khmer Historic Ruins, Thailand 
+Akuma ('Gouki' in Japan): Oni Fang Cave, Japan 
+Balrog ('M. Bison' in Japan), M. Bison ('Vega' in Japan), Juni &amp; Juli: Secret Point 48106 (since there was no country given for 'Secret Point 48106', its name is left completely blank in the Export versions)
+Birdie: Train Cemetery, England 
+Blanka: Madeira River branch - swampland, Brazil 
+Cammy: Mikonos Island, Greece 
+Charlie ('Nash' in Japan): Frankfort Hangar, U.S.A. 
+Chun-Li: Zhidan Plaza, China 
+Cody: Metro City - City Police Detention Center, U.S.A. 
+Dan: Hinode Park (translated from Japanese as 'Sunrise Park'), Japan 
+Dhalsim: In front of Jaunpur Monument, India 
+E. Honda: Higashikomagata - Katomi kontou, Japan 
+Gen: Victoria Harbor, Hong Kong 
+Guy: Under 22nd Street overhead, U.S.A. 
+Karin, Sakura: Flower Shoutengai (translated from Japanese as Flower Shopping Street), Japan (NOTE: In Sakura's version, the sky is daylight; in Karin's version, night has fallen.) 
+Ken: Hotel Masters, U.S.A. 
+R. Mika: Sardine Beach Special Ring, Japan 
+Rolento: New York Camouflaged Subway, U.S.A. 
+Rose: Palazzo Mistero (Translated from Italian as Palace of Mystery), Italy 
+Ryu: Genbugahara (translated from Japanese as 'Genbu Plain'), Japan 
+Sagat: Nagpa Resting Shakyamuni the Buddha Statue, Thailand 
+Sodom: Manhattan Building 49 F, U.S.A. 
+Vega ('Balrog' in Japan): Requena Spiral Tower, Spain 
+Zangief: Akademu Gorodowa blast furnace, U.S.S.R.
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build date: 980629
+* US release
+
+REVISION 2:
+* Build date: 980904
+* US and EUROPE releases
+
+- PORTS -
+
+NOTE: These are only ports released in North America, Europe, and Australia. For further details, please see the "Street Fighter Zero 3 Upper" entry.
+
+* CONSOLES:
+[US] Sony PlayStation (apr.30, 1999) "Street Fighter Alpha 3 [Model SLUS-00821]" 
+[EU] Sony PlayStation (2000) "Street Fighter Alpha 3 [Model SLES-01863]" 
+[US] Sony PlayStation (2000) "Street Fighter Alpha 3 [Greatest Hits] [Model SLUS-00821GH]" 
+[US] Sega Dreamcast (may.31, 2000) "Street Fighter Alpha 3 [Model T-1203N]" 
+[EU] Sega Dreamcast (sept.29, 2000) "Street Fighter Alpha 3 [Model T-7005D-50]" 
+[AU] Sony PlayStation 2 (2006) "Street Fighter Alpha Anthology" 
+[US] Sony PS2 (june.13, 2006) "Street Fighter Alpha Anthology [Model SLUS-21317]" 
+[EU] Sony PS2 (jul.7, 2006) "Street Fighter Alpha Anthology [Model SLES-54085]" 
+
+* HANDHELDS: 
+[EU] Nintendo GBA (nov.29, 2002) "Street Fighter Alpha 3 [Model AGB-AZUP-EUR]"  
+[US] Nintendo GBA (dec.1, 2002) "Street Fighter Alpha 3 [Model AGB-AZUE-USA]" 
+[AU] Sony PSP (2006) "Street Fighter Alpha 3 MAX" by THQ
+[US] Sony PSP (feb.7, 2006) "Street Fighter Alpha 3 MAX [Model ULUS-10062]" 
+[EU] Sony PSP (mar.10, 2006) "Street Fighter Alpha 3 MAX [Model ULES-00235]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2651&amp;o=2</desc>
+		<image>./images/sfa3-image.png</image>
+		<video>./snap/sfa3.mp4</video>
+		<marquee>./images/sfa3-marquee.png</marquee>
+		<thumbnail>./images/sfa3-thumb.png</thumbnail>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020513" />
+	</game>
+	<game>
+		<path>./sfz2al.zip</path>
+		<name>Street Fighter Zero 2 Alpha (Asia 960826)</name>
+		<desc>Capcom CPS-II cart. published 29 years ago:
+
+Street Fighter Zero 2 Alpha (c) 1996 Capcom Company, Limited.
+
+An enhanced version of "Street Fighter Zero 2" released in arcades in Japan, southeast Asia, Brazil, and Hispanic regions. In North America and Europe, where its predecessor is known as "Street Fighter Alpha 2", this enhanced version appears on home consoles only.
+
+- TECHNICAL -
+
+Capcom Play System II hardware (CPS II)
+Game ID: CP-S II No. 18
+
+Main CPU: Motorola 68000 (@ 11.8 Mhz), Zilog Z80 (@ 8 Mhz)
+Sound Chips: Q-Sound (@ 4 Mhz)
+
+Players: 2
+Control: 8-way joystick
+Buttons: 6
+= &gt; [1] LP, [2] MP, [3] HP
+= &gt; [4] LK, [5] MK, [6] HK
+
+- TRIVIA -
+
+Street Fighter Zero 2 Alpha was released in August 1996. 
+
+This game is very similar to it's predecessor, "Street Fighter Zero 2". It is slightly enhanced, giving some of the characters a new move or two. There are also additional game modes added, such as 'Dramatic Battle' (2 vs. 1), 'Shin Akuma Mode' and 'Survival'.
+
+- UPDATES -
+
+Here is the list of all versions: 
+
+960805
+* Green Board [Japan] release.
+
+960813
+* Orange Board [South America] and Pink Board [Brazil] releases.
+
+960826
+* Grey Board [Asia] release.
+
+Unlike most other CPS2 titles, this one never had a Blue Board release in the arcades.
+
+ADDITIONAL NOTES: 
+
+In the Green Board [Japan] release: 
+* Charlie is called 'Nash' 
+* M. Bison is called 'Vega' 
+* Akuma is called 'Gouki' 
+* Evil Ryu is called 'Satsui No Hadou Ni Mezameta Ryu' (translated as "Ryu in which the surge of the intent to kill has awakened")
+
+- TIPS AND TRICKS -
+
+* Two vs. One Battle:
+Hold LK+MK+HK and press Start at the start screen. 
+
+* Fight Your Mid Boss:
+Win five rounds with a Super finish or Custom Combo finish, and don't lose a round before the sixth match.
+
+* Fight Shin Akuma:
+Hold MK+MP and press Start at the start screen. 
+
+* Survival Battle:
+Hold LP+MP+HP and press Start at the start screen. 
+
+* SFII' Versions Of Ryu, Ken, Sagat, M. Bison, Dhalsim, Zangief:
+Highlight the character and press Start. 
+
+* Evil Ryu:
+Highlight Ryu and press Start twice. 
+
+* SFII Costume Chun Li, SFII' Chun Li:
+Highlight Chun Li and press Start once for SFII costume Chun Li, twice for SFII' Chun Li. 
+
+* Choose A Win Pose:
+Hold Start + any attack button after winning a round to determine your win pose.
+
+* Alternate Colors For Sakura:
+Highlight Sakura and press Start(x5). 
+
+* Stage Select:
+Can only be done when a second player enters the game, therefore the message "Here Comes A New Challenger!!" must appear before returning to the select screen. On the select screen, highlight a character icon and hold Start for 2 seconds. Then choose your fighter. If you want the grassy Australia stage (the tall grass), hold Start on Sagat's icon for 2 seconds then select your character (do not let go of Start). To select the Venezuela stage (the waterfall), do the same steps you would do to select Australia, except hold Start on Charlie's icon instead of Sagat's.
+
+- SERIES -
+
+ORIGINAL
+1. Street Fighter (1987)
+2. Street Fighter II - The World Warrior [B-Board 90629B] (1991)
+3. Street Fighter II' - Champion Edition [B-Board 91634B-2] (1992)
+4. Street Fighter II' Turbo - Hyper Fighting [B-Board 91634B-2] (1992)
+5. Super Street Fighter II - The New Challengers [Green Board] (1993)
+6. Super Street Fighter II X - Grand Master Challenge [Green Board] (1994)
+7. Street Fighter III - New Generation (1997)
+8. Street Fighter III - 2nd Impact: Giant Attack (1997)
+9. Street Fighter III - 3rd Strike: Fight For The Future (1999)
+10. Hyper Street Fighter II - The Anniversary Edition [Green Board] (2003)
+11. Street Fighter IV (2008)
+12. Super Street Fighter IV - Arcade Edition (2010)
+13. Ultra Street Fighter IV (2014)
+14. Street Fighter V - Type Arcade (2016)
+15. Ultra Street Fighter II - The Final Challengers (2017, Switch)
+16. Street Fighter VI - Type Arcade (2023)
+
+ZERO
+1. Street Fighter Zero [Green Board] (1995)
+2. Street Fighter Zero 2 [Green Board] (1996)
+3. Street Fighter Zero 2 Alpha (1996)
+4. Street Fighter Zero 3 [Green Board] (1998)
+5. Street Fighter Zero 3 Upper [Model GDL-0002] (2001)
+
+EX
+1. Street Fighter EX (1996, ARC)
+2. Street Fighter EX Plus (1997, ARC)
+3. Street Fighter EX2 (1998, ARC)
+4. Street Fighter EX2 Plus (1999, ARC)
+5. Street Fighter EX3 [Model SLPS-20003] (2000, PS2)
+
+- STAFF -
+
+Planner: Noritaka Funamizu (Poo), Neo_G, Kanetaka 
+Programmers: Cham Cho Choy, Pon, Arikichi Kiyoko, Hard.Yas (-Becret Player-), Shinchan (as 'Hyper Shinchan'), Super Sailor (Birdie) 
+Scroll designers: Konomi, Shibata Kayoko, Daisuke Nakagawa, Y. Kyo, Kisabon, Ohnishi, Tama, M. Chiezou, Kazu.T, Takapon, Yoichi Tanoue (Tanopu), Yamamoto.K, Megu Megu, Buchi, Hirokazu Yonezuka, Kanno, Inoyan, Shinnosuke, Hooly, Fukumoyan, Otsuki Teikoku 
+Object designers: Eripyon.N (Eri_Eri), Ball Boy, Yu_Suke, Makoto Ishi, A. Iwasaki, Arahi Juf, Seigo Kawakami (Ushi), K.Takechan, Alien Pole, Kuri Geruge, Nasaaki, Masayo Tsujimoto, Shinya Miyamoto, Rumi-Yamaguchi, Chimorin Shogun, H.I = rassi, Takayuki Kosaka, Reiko Komatsu, Sagata 
+Visual planner: Haruo Murata (as "Mucchi") 
+Original artwork: Holyhomerun 
+Sound &amp; voices: Hiroaki Kondo (X68K) 
+Music compose &amp; Arrange: Syun Nishigaki, Setsuo Yamamoto, Tatsuro Zuzuki (Tatsuro-) 
+All sound produced by Arcade Sound Team. 
+Producer: Noritaka Funamizu (Poo) 
+
+* Voice Actors: 
+Ryu: Katashi Ishizuka 
+Adon, Gen, Zangief, Birdie, Sodom: Wataru Takagi 
+Chun Li: Yuko Miyamura 
+Ken Masters, Guy: Tetsuya Iwanaga 
+Dhalsim: Yoshiharu Yamada 
+Sakura Kasugano: Yuko Sasamoto 
+Rolento Schugerg: Jin Yamanoi 
+Charlie: Toshiyuki Morikawa 
+Rose: Yuko Miyamura 
+Sagat: Miki Shinichiro 
+Akuma, Major Bison: Tomomichi Nishimura 
+Dan Hibiki: Osamu Hosoi
+
+- PORTS -
+
+Home versions have three different titles: 
+[JP] Street Fighter Zero 2 Dash
+[EU] Street Fighter Alpha 2 Dash
+[US] Street Fighter Alpha 2 Gold
+
+* CONSOLES: 
+[EU] Sega Saturn (1997) "Street Fighter Collection [Model T-7033H-50]": Disc 2
+[JP] Sega Saturn (sept.18, 1997) "Street Fighter Collection [Model T-1223G]": Disc 2
+[JP] Sony PlayStation (oct.23, 1997) "Street Fighter Collection [Model SLPS-00801]" 
+[US] Sega Saturn (nov.30, 1997) "Street Fighter Collection [Model T-1222H]": Disc 2
+[US] Sony PlayStation (nov.30, 1997) "Street Fighter Collection [Model SLUS-00584]" 
+[EU] Sony PlayStation (jul.1998) "Street Fighter Collection [Model SLES-10998]" 
+[AU] Sony PlayStation 2 (2006) "Street Fighter Alpha Anthology": by THQ
+[JP] Sony PS2 (may.25, 2006) "Street Fighter Zero - Fighters Generation [Model SLPS-66409]" 
+[US] Sony PS2 (june.13, 2006) "Street Fighter Alpha Anthology [Model SLUS-21317]" 
+[EU] Sony PS2 (jul.7, 2006) "Street Fighter Alpha Anthology [Model SLES-54085]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2671&amp;o=2</desc>
+		<image>./images/sfz2al-image.png</image>
+		<video>./snap/sfz2al.mp4</video>
+		<marquee>./images/sfz2al-marquee.png</marquee>
+		<thumbnail>./images/sfz2al-thumb.png</thumbnail>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020519" />
+	</game>
+	<game>
+		<path>./sgemf.zip</path>
+		<name>Super Gem Fighter: Mini Mix (USA 970904)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Super Gem Fighter - Mini Mix (c) 1997 Capcom.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Pocket Fighter [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- PORTS -
+
+* CONSOLES: 
+[EU] Sony PlayStation (1998) [Model SLES-01378] 
+[US] Sony PlayStation (1998) [Model SLUS-00653] 
+[AU] Sony PlayStation 2 (2006) "Street Fighter Alpha Anthology" 
+[US] Sony PS2 (june.13, 2006) "Street Fighter Alpha Anthology [Model SLUS-21317]" 
+[EU] Sony PS2 (jul.7, 2006) "Street Fighter Alpha Anthology [Model SLES-54085]" 
+[US] Sony PlayStation (feb.8, 2011): PSOne Classics
+
+* OTHERS: 
+[US] Apple iPhone/iPod (jul.7, 2012) "Pocket Fighter [Model 472112905]": released under the Japanese title.
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2722&amp;o=2</desc>
+		<image>./images/sgemf-image.png</image>
+		<video>./snap/sgemf.mp4</video>
+		<marquee>./images/sgemf-marquee.png</marquee>
+		<thumbnail>./images/sgemf-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>3</playcount>
+		<lastplayed>20170808T075653</lastplayed>
+		<gametime>50</gametime>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020525" />
+	</game>
+	<game>
+		<path>./spf2t.zip</path>
+		<name>Super Puzzle Fighter II Turbo (Europe 960529)</name>
+		<desc>Capcom CPS-II cart. published 29 years ago:
+
+Super Puzzle Fighter II Turbo (c) 1996 Capcom.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese version entry; "Super Puzzle Fighter 2 II [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board releases: 
+
+REVISION 1:
+* Build date: 960529
+* EUROPE release
+
+REVISION 2:
+* Build date: 960620
+* US release
+
+- PORTS -
+
+Here is a list of ports released in regions where the arcade version was released as a Blue Board.
+
+* CONSOLES:
+[EU] Sega Saturn (1997) "Super Puzzle Fighter II Turbo [Model T-7030H-50]" 
+[US] Sega Saturn (feb.28, 1997) "Super Puzzle Fighter II Turbo [Model T-1215H]" 
+[US] Sony PlayStation (nov.30, 1996) "Super Puzzle Fighter II Turbo [Model SLUS-00418]" 
+[EU] Sony PlayStation (jul.1997) "Super Puzzle Fighter II Turbo [Model SLES-00605]" 
+Microsoft XBOX 360 [XBLA] [US] [EU] (aug.29, 2007) "Super Puzzle Fighter II Turbo HD Remix" 
+Sony PlayStation 3 [PSN] [US] (aug.29, 2007) "Super Puzzle Fighter II Turbo HD Remix" 
+Sony PlayStation 3 [PSN] [EU] (may.29, 2008) "Super Puzzle Fighter II Turbo HD Remix" 
+Microsoft XBOX 360 [US] (mar.27, 2012) "Capcom Digital Collection" - XBLA version 
+[AU] Microsoft XBOX 360 (mar.29, 2012) "Capcom Digital Collection" - XBLA version 
+[EU] Microsoft XBOX 360 (mar.30, 2012) "Capcom Digital Collection" - XBLA version
+
+* HANDHELDS: 
+[EU] Nintendo GBA (mar.28, 2003) "Super Puzzle Fighter II [Model AGB-AZ8P-EUR]" 
+[US] Nintendo GBA (mar.31, 2003) "Super Puzzle Fighter II [Model AGB-AZ8E-USA]" 
+
+* COMPUTERS:
+PC [MS Windows 9x, CD-ROM] [US] (1998)
+
+* OTHERS: 
+Mobile Phones [US] (june.2006) "Super Puzzle Fighter II: Network Battle" 
+BlackBerry [US] (mar.3, 2010) "Super Puzzle Fighter II [Model 6466]" by Beeline Interactive, Inc.
+Apple iPhone/iPad [US] (nov.4, 2010) "Capcom Arcade [Model 397347348]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2742&amp;o=2</desc>
+		<image>./images/spf2t-image.png</image>
+		<video>./snap/spf2t.mp4</video>
+		<marquee>./images/spf2t-marquee.png</marquee>
+		<thumbnail>./images/spf2t-thumb.png</thumbnail>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle / Drop</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020529" />
+	</game>
+	<game>
+		<path>./ssf2.zip</path>
+		<name>Super Street Fighter II: The New Challengers (World 931005)</name>
+		<desc>Capcom CPS-II cart. published 32 years ago:
+
+Super Street Fighter II - The New Challengers (c) 1993 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese version entry; "Super Street Fighter II - The New Challengers [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Etc.]
+
+- TRIVIA -
+
+In M. Bison's ending in the Export versions, Bison says 'Not even the 'Ancient One' dared to challenge me!'. In the original Japanese version, where he's known as Vega, he doesn't say anything like this.
+
+Localizations liberties were taken with Cammy's and Fei-Long's endings in the Export versions of SSFII, changing their whole context.
+
+Some of the voice samples of Cammy and Dee Jay were changed from the original version:
+(Japanese version quote - Export version quote.)
+* Cammy: 'Spiral Arrow' - 'Cannon Drill'
+* Cammy: 'Cannon Spike' - 'Thrust Kick'
+* Dee Jay: 'Slash' - 'Max Out'
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build date: 930911
+* WORLD and USA releases
+
+REVISION 2:
+* Build date: 931005
+* WORLD release
+
+- PORTS -
+
+Here is a list of ports released in regions where the arcade version was released as a Blue Board.
+
+* CONSOLES: 
+[EU] Nintendo SNES (sept.1994) "Super Street Fighter II - The New Challengers [Model SNSP-XW-EUR]" 
+[US] Nintendo SNES (june.1994) "Super Street Fighter II - The New Challengers [Model SNS-XW-USA]" 
+[US] Sega Genesis (1994) "Super Street Fighter II - The New Challengers [Model T-12056]" 
+[EU] Sega Mega Drive (june.1994) "Super Street Fighter II - The New Challengers [Model 670-5448-50]" 
+[EU] Sega Saturn (1997) "Street Fighter Collection [Model T-7033H-50]": Disc 1
+[US] Sega Saturn (nov.30, 1997) "Street Fighter Collection [Model T-1222H]": Disc 1
+[US] Sony PlayStation (nov.30, 1997) "Street Fighter Collection [Model SLUS-00423]" 
+[EU] Sony PlayStation (jul.1998) "Street Fighter Collection [Model SLES-00998]" 
+
+* COMPUTERS: 
+[EU] Commodore Amiga (1995)
+[US] [EU] PC [MS-DOS, CD-ROM] (1996)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69673&amp;o=2</desc>
+		<image>./images/ssf2-image.png</image>
+		<video>./snap/ssf2.mp4</video>
+		<marquee>./images/ssf2-marquee.png</marquee>
+		<thumbnail>./images/ssf2-thumb.png</thumbnail>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>3</playcount>
+		<lastplayed>20190411T190034</lastplayed>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020535" />
+	</game>
+	<game>
+		<path>./ssf2t.zip</path>
+		<name>Super Street Fighter II Turbo (World 940223)</name>
+		<desc>Capcom CPS-II cart. published 31 years ago:
+
+Super Street Fighter II Turbo (c) 1994 Capcom Company, Limited.
+
+Export release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Super Street Fighter II X - Grand Master Challenge [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; World]
+
+- TRIVIA -
+
+Super Street Fighter II Turbo was released in February 1994 outside Japan. It is known in Japan as "Super Street Fighter II X - Grand Master Challege".
+
+In these Export versions, Gouki is named Akuma and all of Akuma's dialogue was removed instead of being translated. If Akuma wins a battle in SSF2 Turbo, he has no victory quotes.
+
+Akuma's ending was all completely removed from the Export versions, with only a credit roll if you beat the game with him, along with pictures of his defeated opponents.
+
+Some characters' endings are translated inaccurately.
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build date: 940223
+* WORLD and USA releases
+
+REVISION 2:
+* Build date: 940323
+* USA release
+
+- SERIES -
+
+ORIGINAL
+1. Street Fighter (1987)
+2. Street Fighter II - The World Warrior [B-Board 90629B] (1991)
+3. Street Fighter II' - Champion Edition [B-Board 91634B-2] (1992)
+4. Street Fighter II' Turbo - Hyper Fighting [B-Board 91634B-2] (1992)
+5. Super Street Fighter II - The New Challengers [Green Board] (1993)
+6. Super Street Fighter II X - Grand Master Challenge [Green Board] (1994)
+7. Street Fighter III - New Generation (1997)
+8. Street Fighter III - 2nd Impact: Giant Attack (1997)
+9. Street Fighter III - 3rd Strike: Fight For The Future (1999)
+10. Hyper Street Fighter II - The Anniversary Edition [Green Board] (2003)
+11. Street Fighter IV (2008)
+12. Super Street Fighter IV - Arcade Edition (2010)
+13. Ultra Street Fighter IV (2014)
+14. Street Fighter V - Type Arcade (2016)
+15. Ultra Street Fighter II - The Final Challengers (2017, Switch)
+16. Street Fighter VI - Type Arcade (2023)
+
+ZERO
+1. Street Fighter Zero [Green Board] (1995)
+2. Street Fighter Zero 2 [Green Board] (1996)
+3. Street Fighter Zero 2 Alpha (1996)
+4. Street Fighter Zero 3 [Green Board] (1998)
+5. Street Fighter Zero 3 Upper [Model GDL-0002] (2001)
+
+EX
+1. Street Fighter EX (1996, ARC)
+2. Street Fighter EX Plus (1997, ARC)
+3. Street Fighter EX2 (1998, ARC)
+4. Street Fighter EX2 Plus (1999, ARC)
+5. Street Fighter EX3 [Model SLPS-20003] (2000, PS2)
+
+- PORTS -
+
+Here is a list of ports released in regions where the arcade version was released as a Blue Board.
+
+* CONSOLES: 
+[US] Panasonic 3DO (1994) "Super Street Fighter II Turbo [Model FZ-SM3851]" 
+[EU] Panasonic 3DO (1994) "Super Street Fighter II Turbo [Model FZ-SE3851]" 
+[EU] Commodore Amiga CD32 (1996) 
+[EU] Sega Saturn (1997) "Street Fighter Collection [Model T-7033H-50]": Disc 1
+[US] Sega Saturn (nov.30, 1997) "Street Fighter Collection [Model T-1222H]": Disc 1
+[US] Sony PlayStation (nov.30, 1997) "Street Fighter Collection [Model SLUS-00423]" 
+[EU] Sony PlayStation (jul.1998) "Street Fighter Collection [Model SLES-00998]" 
+[US] Microsoft XBOX (nov.24, 2006) "Capcom Classics Collection Vol. 2" 
+[US] Sony PS2 (nov.24, 2006) "Capcom Classics Collection Vol. 2 [Model SLUS-21473]" 
+[AU] Sony PlayStation 2 (apr.11, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[EU] Sony PS2 (apr.13, 2007) "Capcom Classics Collection Vol. 2 [Model SLES-54561]" 
+[US] [EU] Microsoft XBOX 360 [XBLA] (nov.26, 2008) "Super Street Fighter II Turbo HD Remix" 
+[US] Sony PlayStation 3 [PSN] (nov.25, 2008) "Super Street Fighter II Turbo HD Remix" 
+[EU] Sony PlayStation 3 [PSN] (feb.19, 2009) "Super Street Fighter II Turbo HD Remix" 
+
+* HANDHELDS: 
+[US] Nintendo GBA (oct.30, 2001) "Super Street Fighter II Turbo Revival [Model AGB-AG5E-USA]" 
+[EU] Nintendo GBA (nov.2, 2001) "Super Street Fighter II Turbo Revival [Model NTR-AXRP]" 
+
+* COMPUTERS: 
+[US] Commodore Amiga (1995) 
+[EU] Commodore Amiga (1996) 
+[US] PC [MS-DOS, CD-ROM] (may.1995) by GameTek
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=2766&amp;o=2</desc>
+		<image>./images/ssf2t-image.png</image>
+		<video>./snap/ssf2t.mp4</video>
+		<marquee>./images/ssf2t-marquee.png</marquee>
+		<thumbnail>./images/ssf2t-thumb.png</thumbnail>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20190411T184342</lastplayed>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020542" />
+	</game>
+	<game>
+		<path>./vhunt2.zip</path>
+		<name>Vampire Hunter 2: Darkstalkers Revenge (Japan 970929)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Vampire Hunter 2 - Darkstalkers' Revenge (c) 1997 Capcom Company, Limited.
+
+Fourteen well-animated creatures from Hell rip, tear and otherwise fight for control of the nether-realms.
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Green Board [Japan]
+
+Players: Up to 2.
+Control: 8-way joystick per player.
+Buttons: 6 per player.
+= &gt; [1] LP, [2] MP, [3] HP
+= &gt; [4] LK, [5] MK, [6] HK
+
+- TRIVIA -
+
+Vampire Hunter 2 was released in September 1997 only in Japan. It was known there as the 27th video game released for the CPS2 hardware.
+
+This game is not a actual sequel, but rather a redesigned version, using the newest Darkstalkers engine. It even includes a reworked version of "Vampire Savior 2"'s intro, which removes all references to Jedah, Bulleta, Q-Bee and Lilith.
+
+Capcom cheated with Vampire Hunter 2, since, chronologically, Anita would be in her teens by the time of Vampire Savior, but they removed Donovan from "Vampire Savior"'s storyline, bringing in Bulleta, instead.
+
+Huitzil (Phobos' name outside of Japan) is the diminutive of 'Huitzilopochtli' (which means 'Blue Hummingbird on the Left'). He was the chief god of the great Aztec city Tenochtitlan and became after his death the Aztec god of the Sun and War.
+
+- UPDATES -
+
+Green Board revisions: 
+
+REVISION 1:
+* Build date: 970913
+
+REVISION 2:
+* Build date: 970929
+
+- TIPS AND TRICKS -
+
+* Hidden Warriors: The first will appear if you make 3 'DARK FORCE' or 3 'EX FINISH' without losing a round. The second will appear after 6 'EX FINISH' without losing a round.
+
+* Shoul Mode: On the character select screen, go to the [?] box, press Start 5 times, then push any punch or kick button.
+
+* Alternate Shoul Mode: on the character select screen, go to the character whom you would like to use first stage, then press Start 3 times, after that go to the [?] box, press Start 5 times, then push any punch or kick button.
+
+* Marionette Mode: On the character select screen, go to the [?] box, press Start 7 times, then push any punch or kick button.
+
+* Priest Bishamon: On the character select screen, go to Bishamon, hold Start and press any punch or kick button.
+
+- SERIES -
+
+1. Vampire - The Night Warriors [Green Board] (1994, Arcade)
+2. Vampire Hunter - Darkstalkers' Revenge [Green Board] (1995, Arcade)
+3. Vampire Savior - The Lord of Vampire [Green Board] (1997, Arcade)
+4. Vampire Savior 2 - The Lord of Vampire [Green Board] (1997, Arcade)
+5. Vampire Hunter 2 - Darkstalkers' Revenge [Green Board] (1997, Arcade)
+6. Darkstalkers 3 - Vampire Savior (1999, PlayStation)
+7. Darkstalkers Chronicles - The Chaos Tower (2005, PSP)
+
+- STAFF -
+
+* Voice Actors:
+Demitri, Donovan, Pyron: Nobuyuki Hiyama
+Gallon, Zabel Zarock, Aulbath: Yuuji Ueda
+Morrigan: Yayoi Jinguji
+Felicia: Kae Araki
+Victor, Bishamon, Sasquatch, Anakaris: Kan Tokumaru
+Lei Lei: Michiko Neya
+Phobos: Jyurouta Kosugi
+Cecil: Kyoko Hikami
+
+- PORTS -
+
+* CONSOLES: 
+[JP] Sony PS2 (may.19, 2005) "Vampire - Darkstalkers Collection [Model SLPM-65998]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=3045&amp;o=2</desc>
+		<image>./images/vhunt2-image.png</image>
+		<video>./snap/vhunt2.mp4</video>
+		<marquee>./images/vhunt2-marquee.png</marquee>
+		<thumbnail>./images/vhunt2-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20170814T045240</lastplayed>
+		<gametime>23</gametime>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020550" />
+	</game>
+	<game>
+		<path>./vsav.zip</path>
+		<name>Vampire Savior: The Lord of Vampire (Europe 970519)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Vampire Savior - The Lord of Vampire (c) 1997 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese release entry; "Vampire Savior - The Lord of Vampire [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- TRIVIA -
+
+In the Export versions: 
+Bulleta is named B. B. Hood (Baby Bonnie Hood).
+Lei-Lei is named Hsien-Ko.
+Gallon is named Jon Talbain.
+Zabel Zarock is named Lord Raptor.
+Aulbath is named Rikuo.
+
+- PORTS -
+
+(North American and European ports only)
+
+* CONSOLES: 
+[EU] Sony PlayStation (nov.18, 1998) "Darkstalkers 3 [Model SLES-01719]" 
+[US] Sony PlayStation (nov.30, 1998) "Darkstalkers 3 [Model SLUS-00745]" 
+Sony PlayStation 3 [PSN] [US] (mar.12, 2013) "Darkstalkers Resurrection" 
+Microsoft XBOX 360 [XBLA] [US] (mar.13, 2013) "Darkstalkers Resurrection" 
+Sony PlayStation 3 [PSN] [EU] (mar.13, 2013) "Darkstalkers Resurrection"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69678&amp;o=2</desc>
+		<image>./images/vsav-image.png</image>
+		<video>./snap/vsav.mp4</video>
+		<marquee>./images/vsav-marquee.png</marquee>
+		<thumbnail>./images/vsav-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020558" />
+	</game>
+	<game>
+		<path>./vsav2.zip</path>
+		<name>Vampire Savior 2: The Lord of Vampire (Japan 970913)</name>
+		<desc>Capcom CPS-II cart. published 28 years ago:
+
+Vampire Savior 2 - The Lord of Vampire (c) 1997 Capcom Company, Limited.
+
+Fifteen characters fight to end the reign of Jedah, the Vampire Savior and save their own souls!
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Green Board [Japan]
+
+Players: Up to 2.
+Control: 8-way joystick per player.
+Buttons: 6 per player.
+= &gt; [1] LP, [2] MP, [3] HP
+= &gt; [4] LK, [5] MK, [6] HK
+
+- TRIVIA -
+
+Vampire Savior 2 was released in September 1997 in the Japanese arcades. It was known there as the 26th video game released for the CPS2 hardware.
+
+During the intro, a fast montage of images appears in a snap second. If you slow down the emulation, you'll find that the images are actually sketches of various characters from the game (Notably, "Vampire Hunter 2" had a fast montage too, at the same point in the intro, but with different artwork).
+
+Donovan's appearance in this game is part of a lie by Capcom: In the original draft for Vampire Savior, Donovan would have been turned into a type of demon, while Anita, now in her teens, would be added to the roster, most likely as a 'new' character. However, instead, both characters were cut, and only restored, suddenly ageless, for Vampire Savior 2, without the changes.
+
+This game is not canon due to the above errata, and other chronological faults, like the inclusion of Pyron, who was destroyed in the original tournament.
+
+- TIPS AND TRICKS -
+
+* Hidden Warriors: the first will appear if you make 3 'DARK FORCE' or 3 'EX FINISH' without losing a round. The second will appear after 6 'EX FINISH' without losing a round. 
+
+* Shoul Mode: on the character select screen, go to the [?] box, press Start 5 times, then push any punch or kick button. 
+
+* Alternate Shoul Mode: on the character select screen, go to the character whom you would like to use in the first stage, press Start 3 times, after that go to the [?] box, press Start 5 times, then push any punch or kick button. 
+
+* Marionette Mode: on the character select screen, go to the [?] box, press Start 7 times, then push any punch or kick button. 
+
+* Priest Bishamon: on the character select screen, go to Bishamon, hold Start and press any punch or kick button. 
+
+* Vampire Hunter 2 Phobos: Hold start and select Phobos. He will have the gameplay of Vampire Hunter 2. 
+
+* EX MOVES 
+
+Anakaris: 
+1) (3/4 max) In the Sarcophage: Left, DownLeft, Down, DownRight, Right + 2 Punches 
+2) (1/2 max) Pharao Magic I: MK, LP, Down, LK, MP 
+3) [Need 2 powers] (1/2 max) Pharao Magic II: HK, MP, Down, MK, HP 
+4) [Need 3 powers] (1/2 max) Pharao Magic III: HK, MP, LK, Down, LP, MK, HP 
+
+Baby Bonnie Hood ('Bulleta' in Japan): 
+1) (Anywhere) Hunt the Duck: Left, DownLeft, Down, DownRight, Right + 2 Punches 
+2) (Near) Beautiful Memory: Left, DownLeft, Down, DownRight, Right + 2 Kicks 
+3) (Close) Apple Blast: Right, DownRight, Down, DownLeft, Left + 2 Kicks 
+
+Bishamon: 
+1) (Close) Oni Kubi Hineri: Right, DownRight, Down, DownLeft, Left + 2 Punches 
+2) (Anywhere) Enma Seki: Left, DownLeft, Down, DownRight + 2 Kicks 
+
+Demitri: 
+1) (3/4 max) Demon Pillion: Down, Right, DownRight + 2 Kicks 
+2) (Sweep distance) Sucking the Blood: Right, Down, DownRight + 2 Punches 
+3) [Need 2 powers] (Sweep Distance) Midnight Pleasure: LP, MP, Right, MK, MK 
+
+Donovan: 
+1) (Anywhere) Immortal Transformation: MP, LP, Left, LK, MK 
+2) (Anywhere) Breath of Death: Left, DownLeft, Down, DownRight, Right + Kick (LK = close, MK = medium, HK = far) 
+
+Felicia: 
+1) (3/4 max) Weapon X - 11 hit: Left, DownLeft, Down, DownRight, Right + 2 Punches 
+2) (Anywhere) Help Me, Please - 34 hit: Left, DownLeft, Down, DownRight, Right + 2 Kicks 
+
+Hsein Ko ('Lei Lei' in Japan): 
+1) (Anywhere) The Blast: Left, DownLeft, Down, DownRight, Right + 2 Punches 
+2) (Anywhere) Chireitou: Left, DownLeft, Down, DownRight, Right + 2 Kicks 
+3) (Anywhere) Tenraiha: LK, HK, MP, MP, Up 
+
+Huitzil ('Phobos' in Japan): 
+1)(Anywhere) Big Laser: Left, DownLeft, Down, DownRight, Right + 2 Punches 
+2)(Anywhere) Confusioner: Right, Down, DownRight + 3 Kicks 
+3)(Anywhere) Final Guardian: Left, DownRight, Down, DownLeft + 2 Kicks 
+
+Jedah: 
+1) (Anywhere) Finale Rosso: Down (x2) + 2 Punches 
+2) (Anywhere) Plova Di Selbo: Left, DownLeft, Down, DownRight, Right + 2 Kicks, Tap MK to grap opponent 
+
+Lilith: 
+1) (near) Bats: Right, Down, DownRight + 2 Kicks 
+2) (near) Luminous Vision: LP, LP, Right, LK, HP 
+3) [Need 2 powers] (Far) Gloomy Puppet Show: Down, DownRight, Right + 2 Kicks 
+
+Lord Raptor ('Zabel Zarock' in Japan): 
+1) (1/2 max) Evil Scream: Right, Left + 2 Punches 
+2) (1/2 max) Death Voltage: Right, DownRight, Down, DownLeft + 2 Kicks 
+3) (Anywhere) Hell Dunk: Right, Down, DownRight + 2 Punches 
+
+Pyron: 
+1)(Anywhere) Cosmo Disruption: Left, DownLeft, Down, DownRight, Right + 2 Punches or 2 Kicks 
+
+Q-Bee: 
+1) (3/4 max) Chrysalid: Right, Down, DownRight + 2 Punches 
+2) (Anywhere) Bee attack: Left, DownLeft, Down, DownRight, Right + 2 Kicks 
+
+Morrigan: 
+1) (Sweep distance) Darkness Illusion: LP, LP, Right, LK, HP 
+2) (Anywhere) Valkyrie Turn: Right, RightDown, Down, DownLeft, Left, (any) Kick, then LK (close), or MK (medium), or HK (far) 
+3) (Anywhere) Shocked: Right, HP, MP, LP, Right 
+4) (Anywhere) Finishing Shower: MP, LP, Left, LK, MK 
+
+Victor: 
+1) (Anywhere) Thunder Break: Down (2s), Up + 2 Kicks 
+2) (Corps to corps) MEGA Gerdenheim: 720 degrees + 2 Kicks
+
+- SERIES -
+
+1. Vampire - The Night Warriors [Green Board] (1994, Arcade)
+2. Vampire Hunter - Darkstalkers' Revenge [Green Board] (1995, Arcade)
+3. Vampire Savior - The Lord of Vampire [Green Board] (1997, Arcade)
+4. Vampire Savior 2 - The Lord of Vampire [Green Board] (1997, Arcade)
+5. Vampire Hunter 2 - Darkstalkers' Revenge [Green Board] (1997, Arcade)
+6. Darkstalkers 3 - Vampire Savior (1999, PlayStation)
+7. Darkstalkers Chronicles - The Chaos Tower (2005, PSP)
+
+- STAFF -
+
+Producer: Noritaka Funamizu 
+General producers: Noritaka Funamizu, Yoshiki Okamoto 
+Main music composers: Takayuki Iwai (Anarchy Takapon) 
+Sub music composers: Tetsuya Shibata (Cyber-T) 
+Sound effects &amp; Voice edit: Moe.T (Cipher) 
+Sound drivers: Yasushi Ikeda" A!Ohana" 
+Sound tool: Tomohiro Masuda (Q~CVE) 
+Sound "Q_64M" hardware: Ida~~~~~~~N 
+Character designers: Eripyon.N (Eripyonsuke), Makoto Ishii, Fujihara, Ari, Takemoto, Rumi Chan, Takayuki Kosaka, Reiko Komatsu, Masarusan-N, Kuri, Tanuki, Kitasan, Ball Boy, Mizuho, Q, Who, Kimo Kimo, N_Labo, You-Ten Nakano, Mizupyon, Kaname, Tsuyoshi, Fuzii &amp; Peliko, G.Kamina, Yoshioka, Isi-B Gao, Hitoshi Igarashi, Kozuchi, Shisui 
+Scroll designers: Yuki Kyotani, Yumiko Nakatsuka, Tamachan, Morisaki Chie, Goro Suzuki (1996), Kanno, Yuugen, Pokkemon 
+Program designers: Shinchan (as 'Hyper Shinchan'), Cham Cho Choy, Pon, Min, Ittetsu, 24 (nishi), Tomo &amp; Moto May!, Teruaki Hirokado, Hard.Yas (-Savior2-) 
+Planners: S. Obata, Neo_G H.Ishizawa, Malachie, Nohah, Kanetaka (Kinta) 
+
+* Voice Actors: 
+Jedah: Isshin Chiba 
+Q-Bee, Bulleta: Miyuki Matsushita 
+Lilith: Hiroko Konishi 
+Demitri, Donovan, Pyron: Nobuyuki Hiyama 
+Zabel Zarock: Yuuji Ueda 
+Morrigan: Yayoi Jinguji 
+Felicia: Kae Araki 
+Victor, Bishamon, Anakaris: Kan Tokumaru 
+Lei Lei: Michiko Neya 
+Phobos: Jyurouta Kosugi 
+Cecil: Kyoko Hikami 
+Emily: Kozue Yoshizumi
+
+- PORTS -
+
+* CONSOLES: 
+[JP] Sony PS2 (may.19, 2005) "Vampire - Darkstalkers Collection [Model SLPM-65998]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=3047&amp;o=2</desc>
+		<image>./images/vsav2-image.png</image>
+		<video>./snap/vsav2.mp4</video>
+		<marquee>./images/vsav2-marquee.png</marquee>
+		<thumbnail>./images/vsav2-thumb.png</thumbnail>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20170814T045031</lastplayed>
+		<gametime>42</gametime>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020608" />
+	</game>
+	<game>
+		<path>./xmcota.zip</path>
+		<name>X-Men: Children of the Atom (Europe 950331)</name>
+		<desc>Capcom CPS-II cart. published 31 years ago:
+
+X-Men - Children of the Atom (c) 1994 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese version entry; "X-Men - Children of the Atom [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board revisions: 
+
+REVISION 1:
+* Build date: 950105
+* US and EUROPE releases.
+
+REVISION 2:
+* Build date: 950331
+* EUROPE release.
+
+- PORTS -
+
+(North American and European ports only)
+
+* CONSOLES: 
+[EU] Sega Saturn (1996) "X-Men - Children of the Atom [Model T-8108H-50]" 
+[US] Sega Saturn (1996) "X-Men - Children of the Atom [Model T-8108H]" 
+[EU] Sony PlayStation (1998) "X-Men - Children of the Atom [Model SLES-00198]" 
+[US] Sony PlayStation (feb.1998) "X-Men - Children of the Atom [Model SLUS-00044]" 
+
+* COMPUTERS: 
+PC [MS-DOS] [US] (may.31, 1997) 
+PC [MS-DOS] [EU] (1997)
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69681&amp;o=2</desc>
+		<image>./images/xmcota-image.png</image>
+		<video>./snap/xmcota.mp4</video>
+		<marquee>./images/xmcota-marquee.png</marquee>
+		<thumbnail>./images/xmcota-thumb.png</thumbnail>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020616" />
+	</game>
+	<game>
+		<path>./xmvsf.zip</path>
+		<name>X-Men Vs. Street Fighter (Europe 961004)</name>
+		<desc>Capcom CPS-II cart. published 29 years ago:
+
+X-Men vs. Street Fighter (c) 1996 Capcom Company, Limited.
+
+North American &amp; European release. Game developed in Japan. For more information about the game itself, please see the original Japanese version entry; "X-Men vs. Street Fighter [Green Board]".
+
+- TECHNICAL -
+
+Runs on the "CP System II" hardware.
+Blue Board [USA &amp; Europe]
+
+- UPDATES -
+
+Blue Board releases: 
+
+REVISION 1:
+* Build date: 960910
+* US and EUROPE releases
+* Version 1
+
+REVISION 2:
+* Build date: 961004
+* US and EUROPE releases
+* Version 2
+
+REVISION 3:
+* Build date: 961023
+* US release
+* Version 3
+
+- PORTS -
+
+* CONSOLES: 
+[US] Sony PlayStation (1998) "X-Men vs. Street Fighter [Model SLUS-00627]" 
+[EU] Sony PlayStation (nov.1998) "X-Men vs. Street Fighter [Model SLES-01247]"
+
+- CONTRIBUTE -
+
+Edit this entry: https://www.arcade-history.com/?&amp;page=detail&amp;id=69685&amp;o=2</desc>
+		<image>./images/xmvsf-image.png</image>
+		<video>./snap/xmvsf.mp4</video>
+		<marquee>./images/xmvsf-marquee.png</marquee>
+		<thumbnail>./images/xmvsf-thumb.png</thumbnail>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighter / Versus</genre>
+		<players>2</players>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="HfsDB" date="20250117T032836" />
+		<scrap name="ArcadeDB" date="20250117T020624" />
+	</game>
+</gameList>
